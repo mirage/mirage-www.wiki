@@ -8,6 +8,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 #### 29 Apr ####
 - Mirage Tutorial day (Amir)
+- Releases workflow (Anil)
 
 #### 13 May ####
 - TBC
