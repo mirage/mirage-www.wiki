@@ -7,8 +7,14 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 ------
 
 #### 29 Apr ####
-- Mirage Tutorial day (Amir)
+
+- gsoc/opw
+- conduit
+- vchan
+- Irminsule status
+- arm ports
 - Releases workflow (Anil)
+- Mirage Tutorial day (Amir)
 
 #### 13 May ####
 - TBC
@@ -18,4 +24,3 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 #### 6 Jun ####
 - TBC
-
