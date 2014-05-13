@@ -8,7 +8,8 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 
 #### 13 May - postponed ####
-- TBC
+
+*Probably shift to next week*
 
 #### 27 May ####
 - TBC
