@@ -7,9 +7,10 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 ------
 
 
-#### 13 May - postponed ####
+#### 20 May? ####
 
-*Probably shift to next week*
+- Mirage/ARM progress
+- Summer projects
 
 #### 27 May ####
 - TBC
