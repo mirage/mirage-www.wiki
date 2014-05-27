@@ -13,7 +13,9 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Summer projects
 
 #### 27 May ####
-- TBC
+- Mirage/ARM progress
+- Summer projects
+- quick xenstore/irminsule update (Dave)
 
 #### 6 Jun ####
 - TBC
