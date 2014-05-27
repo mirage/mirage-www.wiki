@@ -11,6 +11,9 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Mirage/ARM progress
 - Summer projects
 - quick xenstore/irminsule update (Dave)
+- OCaml-Conduit/ctypes
+- vchan
+- Xen hackathon?
 
 #### 10 Jun ####
 - TBC
