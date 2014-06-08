@@ -6,17 +6,8 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-
-#### 27 May ####
-- Mirage/ARM progress
-- Summer projects
-- quick xenstore/irminsule update (Dave)
-- OCaml-Conduit/ctypes
-- vchan
-- Xen hackathon?
-
 #### 10 Jun ####
-- TBC
+- Unikernel deployment (bytemark machines)
 
 #### 24 Jun ####
 - TBC
