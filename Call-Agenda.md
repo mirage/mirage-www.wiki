@@ -8,6 +8,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 #### 10 Jun ####
 - Unikernel deployment (bytemark machines)
+- Lots of fist pumping because of [this](https://twitter.com/ID_AA_Carmack/status/476046680698003458)
 
 #### 24 Jun ####
 - TBC
