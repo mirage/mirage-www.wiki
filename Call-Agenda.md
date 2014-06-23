@@ -7,7 +7,9 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 ------
 
 #### 24 Jun ####
-- ARM update
+- Mirage 1.2 release
+  - repo liveness
+- ARM update  
 - Blog posts pre-OSCON
 - Bytemark machines
 
