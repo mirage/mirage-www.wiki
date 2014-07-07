@@ -12,6 +12,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Comments on news release
  - co-ordinated stories?
 - OSCON prep
+- ARM integration
 
 #### 22 Jul ####
 - OSCON this week
