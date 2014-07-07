@@ -6,15 +6,12 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-#### 24 Jun ####
-- Mirage 1.2 release
-  - repo liveness
-- ARM update  
-- Blog posts pre-OSCON
-- Bytemark machines
-
 #### 8 Jul ####
-- TBC
+- Mirage 1.2 release
+- Blog post progress
+- Comments on news release
+ - co-ordinated stories?
+- OSCON prep
 
 #### 22 Jul ####
 - OSCON this week
