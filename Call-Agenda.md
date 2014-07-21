@@ -6,7 +6,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-#### 22 Jul ####
+#### 23 Jul ####
 - OSCON prep
 - 2.0 release
 - ARM integration
