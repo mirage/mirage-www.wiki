@@ -6,16 +6,14 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-#### 23 Jul ####
-- OSCON prep
-- 2.0 release
+#### 5 Aug ####
+
+- 2.0 release summary
+  - Blog posts
 - ARM integration
 - zeroing out cstruct/memory
 - duplicated code in mirage platform
-- Blog posts
-
-#### 5 Aug ####
-- TBC
+- Mirage Docs day (cf Xen Docs Day
 
 #### 19 Aug ####
 - TBC
