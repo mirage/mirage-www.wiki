@@ -13,7 +13,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - ARM integration
 - zeroing out cstruct/memory
 - duplicated code in mirage platform
-- Mirage Docs day (cf Xen Docs Day
+- Mirage Docs day (sync w Xen Docs Day)
 
 #### 19 Aug ####
 - TBC
