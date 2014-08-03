@@ -11,10 +11,13 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - 2.0 release summary
   - Blog posts
 - ARM integration
-- 0Install wrapper for deploying unikernels
-- zeroing out cstruct/memory
-- duplicated code in mirage platform
+- 0Install distribution
+  - Wrapper for deploying Unikernels
 - Mirage Docs day (sync w Xen Docs Day)
+- Carried over
+  - zeroing out cstruct/memory
+  - duplicated code in mirage platform
+
 
 #### 19 Aug ####
 - TBC
