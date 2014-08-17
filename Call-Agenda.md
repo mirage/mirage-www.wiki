@@ -6,21 +6,8 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-#### 7 Aug ####
-
-- 2.0 release summary
-  - Blog posts
-- ARM integration
-- 0Install distribution
-  - Wrapper for deploying Unikernels
-- Mirage Docs day (sync w Xen Docs Day)
-- Carried over
-  - zeroing out cstruct/memory
-  - duplicated code in mirage platform
-
-
 #### 19 Aug ####
-- TBC
+- XenSummit Talk
 
 #### 2 Sep ####
 *ICFP/CUFP/OCaml2014*
