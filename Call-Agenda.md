@@ -21,3 +21,23 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 #### 19 Aug ####
 - TBC
+
+#### 2 Sep ####
+*ICFP/CUFP/OCaml2014*
+
+- TBC
+
+#### 16 Sep ####
+- TBC
+
+#### 30 Sep ####
+- TBC
+
+#### 7 Oct ####
+- TBC
+
+#### 21 Oct ####
+- TBC
+
+#### 4 Nov ####
+- TBC
