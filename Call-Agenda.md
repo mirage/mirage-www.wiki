@@ -7,8 +7,9 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 ------
 
 #### 20 Aug ####
-- XenSummit Talk
-- Irmin status update
+- XenSummit Talk (Anil)
+- Conduit merge (Anil)
+- Irmin status update (ThomasG)
 - Xen-ARM vs Xen-x86 (Amir)
 - Profiling ARM (ThomasL)
 
