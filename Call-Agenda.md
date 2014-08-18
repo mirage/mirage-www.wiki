@@ -6,8 +6,10 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-#### 19 Aug ####
+#### 20 Aug ####
 - XenSummit Talk
+- Irmin status update
+- Xen-ARM vs Xen-x86 (Amir)
 
 #### 2 Sep ####
 *ICFP/CUFP/OCaml2014*
