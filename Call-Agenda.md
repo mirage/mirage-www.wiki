@@ -10,6 +10,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - XenSummit Talk
 - Irmin status update
 - Xen-ARM vs Xen-x86 (Amir)
+- Profiling ARM (ThomasL)
 
 #### 2 Sep ####
 *ICFP/CUFP/OCaml2014*
