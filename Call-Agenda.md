@@ -6,17 +6,10 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-#### 20 Aug ####
-- XenSummit Talk (Anil)
-- Conduit merge (Anil)
-- Irmin status update (ThomasG)
-- Xen-ARM vs Xen-x86 (Amir)
-- Profiling ARM (ThomasL)
-
 #### 2 Sep ####
 *ICFP/CUFP/OCaml2014*
 
-- TBC
+- Mirage doc day (end of sept?)
 
 #### 16 Sep ####
 - TBC
