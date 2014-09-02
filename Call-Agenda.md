@@ -14,7 +14,8 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - TLS merge
 
 #### 16 Sep ####
-- TBC
+
+- Reminder: xen doc day on the 24th!
 
 #### 30 Sep ####
 - TBC
