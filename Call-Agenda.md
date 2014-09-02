@@ -10,6 +10,8 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 *ICFP/CUFP/OCaml2014*
 
 - Mirage doc day (end of sept?)
+- Conduit merge and tests
+- TLS merge
 
 #### 16 Sep ####
 - TBC
