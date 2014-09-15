@@ -15,6 +15,8 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 #### 16 Sep ####
 
+- Mirage 2.0 status
+- OCaml 4.02.0
 - Reminder: xen doc day on the 24th!
 
 #### 30 Sep ####
