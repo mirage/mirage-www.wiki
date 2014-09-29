@@ -6,15 +6,8 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-#### 16 Sep ####
-
-- Releasing cohttp point release
-- Mirage 2.0 status
-- OCaml 4.02.0: adding support
-- Reminder: Xen doc day on the 24th!
-
 #### 30 Sep ####
-- TBC
+- Xen/ARM and Jitsu eval (cf NSDI submission)
 
 #### 7 Oct ####
 - TBC
