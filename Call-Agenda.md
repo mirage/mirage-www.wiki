@@ -7,6 +7,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 ------
 
 #### 30 Sep ####
+- Mirage 2.0 libs (status update)
 - Xen/ARM and Jitsu eval (cf NSDI submission)
 - Unix dependency in Calendar? ([Cumulus/Syndic/issues#23](https://github.com/Cumulus/Syndic/issues/23#issuecomment-56914187))
 
