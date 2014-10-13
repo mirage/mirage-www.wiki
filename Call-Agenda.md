@@ -9,7 +9,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 #### 14 Oct ####
 - Vchan/Conduit code review
 - SSL/XMPP
-- \[check items from last week\]
+- \[check items from last time\]
 
 #### 28 Oct ####
 - TBC
