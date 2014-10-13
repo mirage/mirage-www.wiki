@@ -12,7 +12,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Unix dependency in Calendar? ([Cumulus/Syndic/issues#23](https://github.com/Cumulus/Syndic/issues/23#issuecomment-56914187))
 
 #### 7 Oct ####
-- TBC
+- Vchan/Conduit code review
 
 #### 21 Oct ####
 - TBC
