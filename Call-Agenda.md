@@ -10,6 +10,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Vchan/Conduit code review
 - SSL/XMPP
 - Irmin
+- Tracing
 - \[check items from last time\]
 
 #### 28 Oct ####
