@@ -13,6 +13,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 #### 7 Oct ####
 - Vchan/Conduit code review
+- SSL/XMPP
 
 #### 21 Oct ####
 - TBC
