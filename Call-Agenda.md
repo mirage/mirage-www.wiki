@@ -10,6 +10,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - is-mirage-broken and Docker
 - `mirage-dev` releases
 - Tracing
+- `mirage-tc` release
 
 #### 11 Nov ####
 - TBC
