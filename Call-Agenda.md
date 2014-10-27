@@ -7,6 +7,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 ------
 
 #### 28 Oct ####
+- is-mirage-broken and Docker
 - `mirage-dev` releases
 - Tracing
 
