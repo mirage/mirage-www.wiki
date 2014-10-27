@@ -6,17 +6,23 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-#### 14 Oct ####
-- `mirage-dev` releases
-- Vchan/Conduit code review
-- SSL/XMPP
-- TLS on Xen [post on mailing list](http://lists.xenproject.org/archives/html/mirageos-devel/2014-10/msg00001.html)
-- Irmin
-- Tracing
-- \[check items from last time\]
-
 #### 28 Oct ####
+- `mirage-dev` releases
+- Tracing
+
+#### 11 Nov ####
 - TBC
 
-#### 4 Nov ####
+#### 18 Nov ####
+- TBC
+
+#### 2 Dec ####
+- TBC
+
+#### 16 Dec ####
+- TBC
+
+#### Merry Christmas and Happy New Year! ####
+
+#### 13 Jan ####
 - TBC
