@@ -13,13 +13,10 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 #### 11 Nov ####
 - TBC
 
-#### 18 Nov ####
+#### 25 Nov ####
 - TBC
 
-#### 2 Dec ####
-- TBC
-
-#### 16 Dec ####
+#### 9 Dec ####
 - TBC
 
 #### Merry Christmas and Happy New Year! ####
