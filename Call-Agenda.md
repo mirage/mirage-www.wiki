@@ -15,6 +15,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Mirage tasks list for newcomers
 
 #### 11 Nov ####
+- Review previous notes
 - TBC
 
 #### 25 Nov ####
