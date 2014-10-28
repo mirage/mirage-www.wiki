@@ -11,6 +11,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - `mirage-dev` releases
 - Tracing
 - `mirage-tc` release
+- (good?) use of custom configure and make scripts
 
 #### 11 Nov ####
 - TBC
