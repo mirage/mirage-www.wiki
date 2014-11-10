@@ -14,8 +14,10 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - (good?) use of custom configure and make scripts
 - Mirage tasks list for newcomers
 
-#### 11 Nov ####
+#### 12 Nov ####
 - Review previous notes
+- `mirage-dev` releases (and future thereof)
+- Preliminary thoughts  for 3.0
 - TBC
 
 #### 25 Nov ####
