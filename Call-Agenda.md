@@ -18,6 +18,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Review previous notes
 - `mirage-dev` releases (and future thereof)
 - Preliminary thoughts  for 3.0
+- `mirage-vagrant-vms`
 - TBC
 
 #### 25 Nov ####
