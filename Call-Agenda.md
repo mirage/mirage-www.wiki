@@ -17,9 +17,13 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 #### 12 Nov ####
 - Review previous notes
 - `mirage-dev` releases (and future thereof)
-- Preliminary thoughts  for 3.0
+- TLS integration into conduit
+- IPv6 patchset
+- Xenstore TNG
+- 4.02 support
 - `mirage-vagrant-vms`
-- TBC
+- Preliminary thoughts for 3.0
+
 
 #### 25 Nov ####
 - TBC
