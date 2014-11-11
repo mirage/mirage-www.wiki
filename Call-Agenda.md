@@ -22,6 +22,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Xenstore TNG
 - 4.02 support
 - `mirage-vagrant-vms`
+- [mirage-profile](https://github.com/mirage/mirage-profile) status
 - Preliminary thoughts for 3.0
 
 
