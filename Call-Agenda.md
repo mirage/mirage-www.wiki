@@ -6,13 +6,16 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-#### 25 Nov ####
+#### 26 Nov ####
 - Configuration Modularity (c.f [email thread](http://lists.xenproject.org/archives/html/mirageos-devel/2014-11/msg00094.html))
 
-#### 9 Dec ####
+#### 10 Dec ####
 - TBC
 
 #### Merry Christmas and Happy New Year! ####
 
-#### 13 Jan ####
+#### 14 Jan ####
+- TBC
+
+#### 28 Jan ####
 - TBC
