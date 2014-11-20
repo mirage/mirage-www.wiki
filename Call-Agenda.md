@@ -6,28 +6,8 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-#### 28 Oct ####
-- is-mirage-broken and Docker
-- `mirage-dev` releases
-- Tracing
-- `mirage-tc` release
-- (good?) use of custom configure and make scripts
-- Mirage tasks list for newcomers
-
-#### 12 Nov ####
-- Review previous notes
-- `mirage-dev` releases (and future thereof)
-- TLS integration into conduit
-- IPv6 patchset
-- Xenstore TNG
-- 4.02 support
-- `mirage-vagrant-vms`
-- [mirage-profile](https://github.com/mirage/mirage-profile) status
-- Preliminary thoughts for 3.0
-
-
 #### 25 Nov ####
-- TBC
+- Configuration Modularity (c.f [email thread](http://lists.xenproject.org/archives/html/mirageos-devel/2014-11/msg00094.html))
 
 #### 9 Dec ####
 - TBC
