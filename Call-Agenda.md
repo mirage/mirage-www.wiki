@@ -8,6 +8,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 #### 26 Nov ####
 - Configuration Modularity (c.f [email thread](http://lists.xenproject.org/archives/html/mirageos-devel/2014-11/msg00094.html))
+- Entropy for Mirage/TLS
 
 #### 10 Dec ####
 - TBC
