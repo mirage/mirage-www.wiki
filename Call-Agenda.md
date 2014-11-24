@@ -10,6 +10,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Configuration Modularity (c.f [email thread](http://lists.xenproject.org/archives/html/mirageos-devel/2014-11/msg00094.html))
 - Entropy for Mirage/TLS
 - Conduit lives!
+- Pioneer Projects
 
 #### 10 Dec ####
 - TBC
