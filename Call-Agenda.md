@@ -8,7 +8,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 #### 26 Nov ####
 - Configuration Modularity (c.f [email thread](http://lists.xenproject.org/archives/html/mirageos-devel/2014-11/msg00094.html))
-- Entropy for Mirage/TLS
+- Entropy for Mirage/TLS (c.f [summary of email thread](http://lists.xenproject.org/archives/html/mirageos-devel/2014-11/msg00146.html))
 - Conduit lives!
 - Pioneer Projects
 - Merging IPv6
