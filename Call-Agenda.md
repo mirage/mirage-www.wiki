@@ -11,6 +11,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Entropy for Mirage/TLS
 - Conduit lives!
 - Pioneer Projects
+- Merging IPv6
 
 #### 10 Dec ####
 - TBC
