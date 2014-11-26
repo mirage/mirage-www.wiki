@@ -9,3 +9,11 @@ This is an area to gather suggestions for projects involving Mirage, suitable fo
 An OCaml equivalent that uses Cstruct under the hood to do zero-copy parsing would permit a big speed boost in Mirage's protocol stacks.
 
 Difficulty: ★★★★☆
+
+### Smart HTTP Git Protocol
+
+[ocaml-git](https://github.com/mirage/ocaml-git) is an implementation of OCaml in pure OCaml. It currently supports only a subset of the Git protocols. It would be nice to extend it to support the [smart HTTP](http://git-scm.com/blog/2010/03/04/smart-http.html) protocol, which is actually quite easy to add with the current codebase.
+
+Mentor: [Thomas Gazagnaire](https://github.com/samoht)
+
+Difficulty: ★★☆☆☆
