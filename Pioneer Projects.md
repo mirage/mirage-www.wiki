@@ -18,6 +18,8 @@ Difficulty: ★★★★☆
 
 [Irmin](https://github.com/mirage/ocaml-git) is a library for creating Git-like stores. It provides a nice abstraction on top of various lower-level backend (such as the Git format) and it is (relatively) easy to add new ones. It would be nice to design a new backend to support encryption.
 
+Related issue: [mirage/irmin#96](https://github.com/mirage/irmin/issues/96)
+
 Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Difficulty: ★★★☆☆
@@ -26,6 +28,8 @@ Difficulty: ★★★☆☆
 
 [ocaml-git](https://github.com/mirage/ocaml-git) is an implementation of OCaml in pure OCaml. It currently supports only a subset of the Git protocols. It would be nice to extend it to support the [smart HTTP](http://git-scm.com/blog/2010/03/04/smart-http.html) protocol, which is actually quite easy to add with the current codebase.
 
+Related issue: [mirage/irmin#26](https://github.com/mirage/ocaml-git/issues/26)
+
 Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Difficulty: ★★☆☆☆
@@ -33,6 +37,8 @@ Difficulty: ★★☆☆☆
 ### Local synchronisation between Git repositories
 
 [ocaml-git](https://github.com/mirage/ocaml-git) is an implementation of OCaml in pure OCaml. It currently supports only a subset of the Git protocols. It would be nice to extend it to support synchronisation between local repositories.
+
+Related issue: [mirage/irmin#27](https://github.com/mirage/ocaml-git/issues/27)
 
 Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
