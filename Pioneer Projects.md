@@ -8,6 +8,8 @@ This is an area to gather suggestions for projects involving Mirage, suitable fo
 
 An OCaml equivalent that uses Cstruct under the hood to do zero-copy parsing would permit a big speed boost in Mirage's protocol stacks.
 
+Mentor: Rudi Grinberg or Anil Madhavapeddy
+
 Difficulty: ★★★★☆
 
 ### Smart-HTTP Git protocol
@@ -25,3 +27,13 @@ Difficulty: ★★☆☆☆
 Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Difficulty: ★☆☆☆☆
+
+### HTTP Performance and Profiling Harness
+
+Cohttp is a very flexible implementation of the HTTP protocol, but we lack confidence in some of the edges of the implementation when it comes to clients and servers issuing odd requests.  It would be useful to use some existing projects to issue a sequence of bad requests or responses and ensure that our Cohttp logic does something sensible.
+
+Related issue: [mirage/ocaml-cohttp#206](https://github.com/mirage/ocaml-cohttp/issues/206)
+
+Mentor: Anil Madhavapeddy
+
+Difficulty: ★★☆☆☆
