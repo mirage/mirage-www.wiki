@@ -11,6 +11,8 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Entropy progress
 - MacOSX vmnet support, `ocaml-vmnet` and `mirage-net-macosx`
 - Pioneer Projects (add some!)
+- Tracing progress
+- Xen C stub compilation progress
 
 #### Merry Christmas and Happy New Year! ####
 
