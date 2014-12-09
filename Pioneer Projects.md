@@ -10,6 +10,8 @@ Related issue: [samoht/assemblage#151](https://github.com/samoht/assemblage/issu
 
 Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
+Difficulty: ★★★☆☆
+
 ### Fix warnings in Xen C code
 
 [mirage-platform](https://github.com/mirage/mirage-platform/) contains C code that produces various warnings when compiled (`make xen-build`). An easy but useful way to increase our 
