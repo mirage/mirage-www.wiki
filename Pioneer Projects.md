@@ -57,7 +57,7 @@ Difficulty: ★★☆☆☆
 
 ### Local synchronisation between Git repositories
 
-[ocaml-git](https://github.com/mirage/ocaml-git) is an implementation of OCaml in pure OCaml. It currently supports only a subset of the Git protocols. It would be nice to extend it to support synchronisation between local repositories.
+[ocaml-git](https://github.com/mirage/ocaml-git) is an implementation of Git in pure OCaml. It currently supports only a subset of the Git protocols. It would be nice to extend it to support synchronisation between local repositories.
 
 Related issue: [mirage/ocaml-git#27](https://github.com/mirage/ocaml-git/issues/27)
 
