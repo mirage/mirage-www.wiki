@@ -17,6 +17,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 #### Merry Christmas and Happy New Year! ####
 
 #### 14 Jan ####
+- "Mirage OS" or "MirageOS"?
 - TBC
 
 #### 28 Jan ####
