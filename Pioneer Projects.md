@@ -85,13 +85,17 @@ Bindings to C code written using ctypes are independent of the OCaml value repre
 
 [This message](http://lists.ocaml.org/pipermail/ctypes/2014-October/000109.html) outlines what needs to be done to extend ctypes with OCaml-Java support.
 
+Mentor: [Jeremy Yallop](https://www.github.com/yallop)
+
 Difficulty: ★★★☆☆
 
 ### Multi-process/vm support for ocaml-ctypes
 
-Difficulty: ★★★★☆
-
 OCaml code that interfaces with C typically involves combining two runtimes in a single process.  This weakens OCaml's safety guarantees, since a rogue C pointer can corrupt the OCaml heap.  The high-level programming model available with ctypes makes it possible to switch between linking strategies without changing binding code; one such strategy is to run all foreign (C) code in a separate process or separate VM, limiting the damage it can do.  We have a prototype of this multi-process linking strategy, but work is needed to turn it into a fully usable system which supports easy switching between IPC mechanisms, robust error handling, etc.
+
+Mentor: [Jeremy Yallop](https://www.github.com/yallop)
+
+Difficulty: ★★★★☆
 
 ## Metaprogramming
 
@@ -100,5 +104,7 @@ OCaml code that interfaces with C typically involves combining two runtimes in a
 There are currently two ways of generating OCaml code from within OCaml programs: camlp4 (and its successor, ppx), which produces untyped syntax, and MetaOCaml, which produces typed code.
 
 We have a design for an OCaml extension which combines advantages of the two approaches.  The system will allow users to write type MetaOCaml-style code generators that both interact cleanly with the language abstractions like modules and run entirely during compilation.  There are various applications within Mirage and more widely, including generic programming, HTML templates, foreign function interface generation and embedded DSLs.
+
+Mentor: [Jeremy Yallop](https://www.github.com/yallop)
 
 Difficulty: ★★★★☆
