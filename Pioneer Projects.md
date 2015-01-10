@@ -45,16 +45,6 @@ Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Difficulty: ★★★☆☆
 
-### Smart-HTTP Git protocol
-
-[ocaml-git](https://github.com/mirage/ocaml-git) is an implementation of OCaml in pure OCaml. It currently supports only a subset of the Git protocols. It would be nice to extend it to support the [smart HTTP](http://git-scm.com/blog/2010/03/04/smart-http.html) protocol, which is actually quite easy to add with the current codebase.
-
-Related issue: [mirage/ocaml-git#26](https://github.com/mirage/ocaml-git/issues/26)
-
-Mentor: [Thomas Gazagnaire](https://github.com/samoht)
-
-Difficulty: ★★☆☆☆
-
 ### Local synchronisation between Git repositories
 
 [ocaml-git](https://github.com/mirage/ocaml-git) is an implementation of Git in pure OCaml. It currently supports only a subset of the Git protocols. It would be nice to extend it to support synchronisation between local repositories.
