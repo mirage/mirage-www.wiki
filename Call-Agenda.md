@@ -8,7 +8,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 #### 14 Jan ####
 - "Mirage OS" or "MirageOS"?
-- TBC
+- Pull OCaml runtime/bindings into packages
 
 #### 28 Jan ####
 - TBC
