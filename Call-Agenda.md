@@ -6,19 +6,22 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-#### 10 Dec ####
-- IPv6 Merging
-- Entropy progress
-- MacOSX vmnet support, `ocaml-vmnet` and `mirage-net-macosx`
-- Pioneer Projects (add some!)
-- Tracing progress
-- Xen C stub compilation progress
-
-#### Merry Christmas and Happy New Year! ####
-
 #### 14 Jan ####
 - "Mirage OS" or "MirageOS"?
 - TBC
 
 #### 28 Jan ####
 - TBC
+
+#### 11 Feb ####
+- TBC
+
+#### 25 Feb ####
+- TBC
+
+#### 11 Mar ####
+- TBC
+
+#### 25 Mar ####
+- TBC
+
