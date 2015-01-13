@@ -9,6 +9,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 #### 14 Jan ####
 - "Mirage OS" or "MirageOS"?
 - Pull OCaml runtime/bindings into packages / OCaml 4.02.1 support
+- TLS on Xen
 - Planning for 3.0
 
 #### 28 Jan ####
