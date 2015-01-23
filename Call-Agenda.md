@@ -6,15 +6,11 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-#### 14 Jan ####
-- "Mirage OS" or "MirageOS"?
-- Pull OCaml runtime/bindings into packages / OCaml 4.02.1 support
-- TLS on Xen
-- Error handling in Mirage
-- Planning for 3.0
-
 #### 28 Jan ####
-- TBC
+- FOSDEM demo (Amir)
+- Jitsu Status
+- Turning on mirage.io?
+- Planning for 3.0
 
 #### 11 Feb ####
 - TBC
