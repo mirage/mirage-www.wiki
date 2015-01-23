@@ -9,6 +9,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 #### 28 Jan ####
 - FOSDEM demo (Amir)
 - Jitsu Status
+- SSL merge progress
 - Turning on mirage.io?
 - Planning for 3.0
 
