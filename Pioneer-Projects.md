@@ -55,6 +55,22 @@ Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Difficulty: ★★☆☆☆
 
+### Semantics of mergeable data-structures
+
+See [online](http://gazagnaire.org/pub/merge-semantics.pdf)
+
+Mentor: [Thomas Gazagnaire](https://github.com/samoht)
+
+Difficulty: ★★★★☆
+
+### Garbage collector for Irmin
+
+`git gc` is an efficient command which compress "live" objects in Git repositories and remove unused ones. It consists at going through the graph of object in one go to find the live objects (the roots being pointed out byt the references) and then use an efficient sliding-window compression method to generate a pack file. It would be nice to (i) re-implement the same algorithm to be used on any kind of Irmin store (not only Git ones) and evaluate it against `git gc`; and (ii) explore alternative GC strategies with different trade-offs.
+
+Mentor: [Thomas Gazagnaire](https://github.com/samoht)
+
+Difficulty: ★★★★☆
+
 ### Local synchronisation between Git repositories
 
 [ocaml-git](https://github.com/mirage/ocaml-git) is an implementation of Git in pure OCaml. It currently supports only a subset of the Git protocols. It would be nice to extend it to support synchronisation between local repositories.
