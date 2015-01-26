@@ -67,6 +67,8 @@ Difficulty: ★★★★☆
 
 `git gc` is an efficient command which compress "live" objects in Git repositories and remove unused ones. It consists at going through the graph of object in one go to find the live objects (the roots being pointed out byt the references) and then use an efficient sliding-window compression method to generate a pack file. It would be nice to (i) re-implement the same algorithm to be used on any kind of Irmin store (not only Git ones) and evaluate it against `git gc`; and (ii) explore alternative GC strategies with different trade-offs.
 
+Related issue: [mirage/irmin#96](https://github.com/mirage/irmin/issues/71)
+
 Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Difficulty: ★★★★☆
