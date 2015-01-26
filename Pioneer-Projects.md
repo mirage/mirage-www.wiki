@@ -45,7 +45,7 @@ Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Difficulty: ★★★☆☆
 
-### Irmin in browers' local storages
+### Irmin inside the browser
 
 [Irmin](https://github.com/mirage/ocaml-git) is a library for creating Git-like stores. It is written in pure OCaml and it should be possible to compile to it JavaScript to run in a browser (modulo implementing in Javascript the few missing external symbols). But someone has to try it and fix the inevitable glitches will will happen. The ultimate goal is to have a version controlled local-storage, with asynchronous synchronisation between the browser and the server via Git over websockets.
 
