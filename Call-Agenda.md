@@ -7,6 +7,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 ------
 
 #### 28 Jan ####
+- Move to only OPAM 1.2
 - FOSDEM demo (Amir)
 - Jitsu Status
 - SSL merge progress
