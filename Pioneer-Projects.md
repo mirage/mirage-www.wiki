@@ -128,3 +128,35 @@ We have a design for an OCaml extension which combines advantages of the two app
 Mentor: [Jeremy Yallop](https://www.github.com/yallop)
 
 Difficulty: ★★★★☆
+
+## Testing
+
+### Create a tiny VM for easy load testing
+
+The goal of this project is to create a specific unikernel that can be configured to generate a specific I/O pattern, and to create configurations that mimic the boot sequence of Linux and Windows guests. The resulting unikernel will then enable cheap system load testing. The first task is to generate an I/O trace from a VM. For this we could use 'xen-disk', a userspace Mirage application which acts as a block backend for xen guests (see http://openmirage.org/wiki/xen-synthesize-virtual-disk). Following the wiki instructions we could modify a 'file' backend to log the request timestamps, offsets, buffer lengths. The second task is to create a simple kernel based on one of the MirageOS examples (see http://github.com/mirage/mirage-skeleton). The 'block' example shows how reads and writes are done. The previously-generated log could be statically compiled into the kernel and executed to generate load.  Outcomes would be (1) a repository containing a unikernel (see http://github.com/mirage/mirage-skeleton) and (2) at least 2 I/O traces, one for Windows boot and one for Linux boot (any version).
+
+Mentor: [David Scott](https://github.com/djs55)
+
+Difficulty: ★★★☆☆
+
+
+### Web stack testing
+
+MirageOS has an emerging web toolstack that's broken up as a series of libraries -- for example, Cohttp, Uri, Cow, Ipaddr, RSS and Cowabloga. This project will get you familiar with them by building a protocol testing framework that can generate traffic using off-the-shelf tools such as httperf, and evaluate the results vs applications such as Apache or Nginx. Outcomes would be (1) a test harness for HTTP and (2) some results of the evaluation using the test harness.
+
+Mentor: [Anil Madhavapeddy](https://github.com/avsm)
+
+Difficulty: ★★★☆☆
+
+
+### Fuzz testing Xen with Mirage
+
+We would like to use the Mirage/Xen libraries to fuzz test all levels of a typical cloud toolstack. Mirage has low-level bindings for Xen hypercalls, mid-level bindings for domain management, and high-level bindings to XCP for cluster management. This project would build a QuickCheck-style fuzzing mechanism that would perform millions of random operations against a real cluster, and identify bugs with useful backtraces.
+The first task would be to become familiar with a specification-based testing tool like Kaputt (see http://kaputt.x9c.fr/). The second task would be to choose an interface for testing; perhaps one of the hypercall ones. Outcomes would be (1) a repo containing a fuzz testing tool and (2) some unexpected behaviour with a backtrace (NB it's not required that we find a critical bug, we just need to show the approach works).
+
+See also: http://wiki.xenproject.org/wiki/GSoC_2013#fuzz-testing-mirage
+
+Mentor: [Anil Madhavapeddy](https://github.com/avsm)
+
+Difficulty: ★★★☆☆
+
