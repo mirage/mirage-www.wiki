@@ -15,6 +15,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Planning for 3.0
 
 #### 11 Feb ####
+- Quality
 - [Error Handling RFC](http://lists.xenproject.org/archives/html/mirageos-devel/2015-01/msg00143.html)
 - TLS merge progress
 - FOSDEM demo
