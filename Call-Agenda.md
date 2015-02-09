@@ -15,7 +15,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Planning for 3.0
 
 #### 11 Feb ####
-- TSL merge progress
+- TLS merge progress
 - GSoC Projects
 
 #### 25 Feb ####
