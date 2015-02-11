@@ -39,7 +39,7 @@ Difficulty: ★★★★☆
 
 Macaroons was initially implemented in C and projects are underway to implement it in Java, JavaScript, Go, and Python. We would like an OCaml implementation of macaroons based on [ocaml-sodium](https://github.com/dsheets/ocaml-sodium) to use in Mirage.
 
-Mentor: David Sheets
+Mentor: [David Sheets](https://github.com/dsheets/)
 
 Difficulty: ★★★★☆
 
