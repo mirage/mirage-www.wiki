@@ -6,14 +6,6 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-#### 28 Jan ####
-- Move to only OPAM 1.2
-- FOSDEM demo (Amir)
-- Jitsu Status
-- SSL merge progress
-- Turning on mirage.io?
-- Planning for 3.0
-
 #### 11 Feb ####
 - Quality
 - [Error Handling RFC](http://lists.xenproject.org/archives/html/mirageos-devel/2015-01/msg00143.html)
