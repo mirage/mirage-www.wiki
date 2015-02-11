@@ -105,6 +105,12 @@ Mentor: Anil Madhavapeddy
 
 Difficulty: ★★☆☆☆
 
+### DHCP Server
+
+[DHCP](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol) is a common protocol for automatically discovering and managing network settings.  Mirage already includes a minimal DHCP client in the `mirage-tcpip` repository (for configuring network settings on unikernels on networks that have a working DHCP server), but currently there is no implementation which allows Mirage to serve and manage DHCP leases for other hosts on a network.  Even a minimal IPv4 implementation would be helpful for demonstration purposes.
+
+Difficulty: ★★☆☆☆
+
 ## Foreign function interface
 
 ### Java backend for ocaml-ctypes
