@@ -111,6 +111,22 @@ Difficulty: ★★☆☆☆
 
 Difficulty: ★★☆☆☆
 
+### SSH Server
+
+[SSH](https://tools.ietf.org/html/rfc4251) is a common protocol used for secure shell access to remote machines. It would be very useful to have an implementation for Mirage, enabling unikernels to provide simple, secure command-line access. An early implementation by @avsm exists at @avsm/ocaml-ssh but requires considerable updating: swapping out `ounix` for `Lwt`, removing the MPL extensions in favour of `Cstruct`, using modules in preference to objects, and a number of other items.
+
+Mentor: Richard Mortier
+
+Difficulty: ★★★★★
+
+### Syslogd Unikernel
+
+[Syslog](https://tools.ietf.org/html/rfc5424) is a standard protocol used to convey event notification messages. It would be nice to have a unikernel that could act as a `syslogd` receiver. The unikernel would listen appropriately (initially in cleartext though SSL/TLS support is also desirable), receive and verify syslog messages, and then write them into an Irmin store.
+
+Mentor: Richard Mortier
+
+Difficulty: ★★☆☆☆
+
 ## Foreign function interface
 
 ### Java backend for ocaml-ctypes
@@ -175,4 +191,3 @@ See also: http://wiki.xenproject.org/wiki/GSoC_2013#fuzz-testing-mirage
 Mentor: [Anil Madhavapeddy](https://github.com/avsm)
 
 Difficulty: ★★★☆☆
-
