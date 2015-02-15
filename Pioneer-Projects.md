@@ -33,16 +33,6 @@ Mentor: Rudi Grinberg or Anil Madhavapeddy
 
 Difficulty: ★★★★☆
 
-### OCaml Implementation of libmacaroons
-
-[libmacaroons](https://github.com/rescrv/libmacaroons) is an implementation of [macaroons](http://research.google.com/pubs/pub41892.html) which is a cryptographic bearer token construct (like cookies) that can be attenuated by third-parties. Macaroons provide a decentralized authorization framework for access control which excels at delegation. The system is based on the [libsodium](https://github.com/jedisct1/libsodium) library which wraps djb's [NaCl](http://nacl.cr.yp.to/).
-
-Macaroons was initially implemented in C and projects are underway to implement it in Java, JavaScript, Go, and Python. We would like an OCaml implementation of macaroons based on [ocaml-sodium](https://github.com/dsheets/ocaml-sodium) to use in Mirage.
-
-Mentor: [David Sheets](https://github.com/dsheets/)
-
-Difficulty: ★★★★☆
-
 ## Storage
 
 ### Encryption layer for Irmin
