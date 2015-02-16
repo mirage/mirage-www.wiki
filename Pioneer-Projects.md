@@ -233,6 +233,8 @@ Difficulty: ★★★☆☆
 
 ## Completed projects!
 
+Below is a list of projects that we've marked as 'completed'. However, as these are driven by real and ongoing needs there is likely to be scope to continue the work (and we simply haven't gotten around to defining a follow-on project).  If you're interested in working on the continuation of any of these, please send a note to <mirageos-devel@lists.xenproject.org>.
+
 ### OCaml Implementation of libmacaroons
 
 [libmacaroons](https://github.com/rescrv/libmacaroons) is an implementation of [macaroons](http://research.google.com/pubs/pub41892.html) which is a cryptographic bearer token construct (like cookies) that can be attenuated by third-parties. Macaroons provide a decentralized authorization framework for access control which excels at delegation. The system is based on the [libsodium](https://github.com/jedisct1/libsodium) library which wraps djb's [NaCl](http://nacl.cr.yp.to/).
