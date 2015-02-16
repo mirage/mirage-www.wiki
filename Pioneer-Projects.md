@@ -58,6 +58,31 @@ Mentor: [David Sheets](https://github.com/dsheets/)
 
 Difficulty: ★★★★☆
 
+### Blog and OPAM-aware static website generator
+
+Static websites are sufficient for most of our needs as they are lightweight,
+easy to deploy/maintain and trivial to
+[compile into unikernels](http://amirchaudhry.com/from-jekyll-to-unikernel-in-fifty-lines/).
+[Jekyll](http://jekyllrb.com) is one example of a static site generator (made
+popular by GitHub pages) and it would be extremely useful to have similar
+generator in OCaml. Such a generator would come with sensible defaults such
+that creating a site would be quick (cf.
+[Jekyll-Bootstrap](http://jekyllbootstrap.com)) and allow blog posts and pages
+to be written in Markdown. It would also make it easy for anyone who maintains
+OPAM packages to build pages that represent their libraries without much
+additional effort. The goal would be to achieve something as simple to set up
+and run as Jekyll. It's likely that this project would involve the creation of
+different libraries to deal with different aspects of the work and a number of
+libraries already exist.  The specific approach can be discussed with those
+interested in this project and the difficulty arises from getting the *design*
+correct, rather than just the writing of code. Use-cases for this tool (once
+it exists) would be for personal websites, project websites and the components
+would be useful for more substantive sites like OCaml.org or MirageOS.
+
+Mentor: [Amir Chaudhry](https://github.com/amirmc) and
+[David Sheets](https://github.com/dsheets)
+
+Difficulty: ★★★★☆
 
 ## Storage
 
