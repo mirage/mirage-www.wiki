@@ -119,7 +119,7 @@ Difficulty: ★★☆☆☆
 
 ### XMPP Server
 
-[XMPP](http://xmpp.org/ is the extensible messaging and presence protocol. A privacy-preserving robust server implementation purely in OCaml should be developed. As a basis, the streaming XML parser [xmlm](http://erratique.ch/software/xmlm) and the unicode library [uutf](http://erratique.ch/software/uutf/doc/Uutf) should be used. Only selected parts of the enhancement proposals are needed (look at some initial requirements [here](http://xmpp.org/extensions/xep-0212.html)). Relies on the SASL library mentioned below.
+[XMPP](http://xmpp.org/) is the extensible messaging and presence protocol. A privacy-preserving robust server implementation purely in OCaml should be developed. As a basis, the streaming XML parser [xmlm](http://erratique.ch/software/xmlm) and the unicode library [uutf](http://erratique.ch/software/uutf/doc/Uutf) should be used. Only selected parts of the enhancement proposals are needed (look at some initial requirements [here](http://xmpp.org/extensions/xep-0212.html)). Relies on the SASL library mentioned below.
 
 Mentor: [Hannes Mehnert](https://github.com/hannesm)
 
