@@ -33,6 +33,32 @@ Mentor: Rudi Grinberg or Anil Madhavapeddy
 
 Difficulty: ★★★★☆
 
+### WebIDL
+
+The modern web is becoming an application platform in addition to its
+function as a distributed document store. Instead of native operating
+system interfaces, the web browser exposes JavaScript APIs with
+various restrictions. We would like OCaml software to be able to
+easily transition between a native application and a web application.
+To accomplish this, a representation for browser interfaces is
+required.
+
+This project would involve the development of a parser of WebIDL, a
+W3C standard interface specification language
+<http://www.w3.org/TR/WebIDL/>, and a set of rules for mapping WebIDL
+signatures to OCaml interfaces. Further work could include the
+development of a js_of_ocaml binding generator or generated interface
+constraint assertions. These developments would help the OCaml
+community keep our interfaces up-to-date with the latest web API
+advancements and provide universal interfaces for common device
+capabilities like hardware-accelerated 3D rendering and device sensor
+support.
+
+Mentor: [David Sheets](https://github.com/dsheets/)
+
+Difficulty: ★★★★☆
+
+
 ## Storage
 
 ### Encryption layer for Irmin
@@ -201,6 +227,8 @@ Mentor: [Hannes Mehnert](https://github.com/hannesm)
 
 Difficulty: ★★★☆☆
 
+****
+
 ## Completed projects!
 
 ### OCaml Implementation of libmacaroons
@@ -213,4 +241,4 @@ Mentor: [David Sheets](https://github.com/dsheets/)
 
 Difficulty: ★★★★☆
 
-Pull request for [macaroons 0.1.0](https://github.com/ocaml/opam-repository/pull/3571)
+**Pull request for [macaroons 0.1.0](https://github.com/ocaml/opam-repository/pull/3571)**
