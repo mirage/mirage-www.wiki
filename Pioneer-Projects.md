@@ -56,7 +56,7 @@ support.
 
 Mentor: [David Sheets](https://github.com/dsheets/)
 
-Difficulty: ★★★★☆
+Difficulty: ★★★☆☆
 
 ### Blog and OPAM-aware static website generator
 
@@ -82,7 +82,7 @@ would be useful for more substantive sites like OCaml.org or MirageOS.
 Mentor: [Amir Chaudhry](https://github.com/amirmc) and
 [David Sheets](https://github.com/dsheets)
 
-Difficulty: ★★★★☆
+Difficulty: ★★★☆☆
 
 ## Storage
 
