@@ -9,6 +9,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 #### 25 Feb ####
 - Quality and Test Infra
 - Automate all the things
+- Mirage.io
 - 3.0 Planning
 
 #### 11 Mar ####
