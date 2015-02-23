@@ -10,6 +10,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Quality and Test Infra
 - Automate all the things
 - Mirage.io
+- Irmin progress
 - 3.0 Planning
 
 #### 11 Mar ####
