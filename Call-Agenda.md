@@ -7,7 +7,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 ------
 
 #### 25 Feb ####
-- mirage-xen-net bug
+- mirage-net-xen dead-lock/race [issue](https://github.com/mirage/mirage-net-xen/issues/20)
 - Quality and Test Infra
 - Automate all the things
 - Mirage.io
