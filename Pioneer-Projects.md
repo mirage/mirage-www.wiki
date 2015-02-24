@@ -96,16 +96,6 @@ Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Difficulty: ★★★☆☆
 
-### Irmin inside the browser
-
-[Irmin](https://github.com/mirage/ocaml-git) is a library for creating Git-like stores. It is written in pure OCaml and it should be possible to compile to it JavaScript to run in a browser (modulo implementing in Javascript the few missing external symbols). But someone has to try it and fix the inevitable glitches will will happen. The ultimate goal is to have a version controlled local-storage, with asynchronous synchronisation between the browser and the server via Git over websockets.
-
-Related issue: [mirage/irmin#96](https://github.com/mirage/irmin/issues/117)
-
-Mentor: [Thomas Gazagnaire](https://github.com/samoht)
-
-Difficulty: ★★☆☆☆
-
 ### Semantics of mergeable data-structures
 
 See [online](http://gazagnaire.org/pub/merge-semantics.pdf)
@@ -271,3 +261,15 @@ Mentor: [David Sheets](https://github.com/dsheets/)
 Difficulty: ★★★★☆
 
 **Pull request for [macaroons 0.1.0](https://github.com/ocaml/opam-repository/pull/3571)**
+
+### Irmin inside the browser
+
+[Irmin](https://github.com/mirage/ocaml-git) is a library for creating Git-like stores. It is written in pure OCaml and it should be possible to compile to it JavaScript to run in a browser (modulo implementing in Javascript the few missing external symbols). But someone has to try it and fix the inevitable glitches will will happen. The ultimate goal is to have a version controlled local-storage, with asynchronous synchronisation between the browser and the server via Git over websockets.
+
+Related issue: [mirage/irmin#96](https://github.com/mirage/irmin/issues/117)
+
+Mentor: [Thomas Gazagnaire](https://github.com/samoht)
+
+Difficulty: ★★☆☆☆
+
+See Thomas Leonard's **[email to the list](http://lists.xenproject.org/archives/html/mirageos-devel/2015-02/msg00108.html)**
