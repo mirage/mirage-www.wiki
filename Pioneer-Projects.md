@@ -10,7 +10,7 @@ Related issue: [samoht/assemblage#151](https://github.com/samoht/assemblage/issu
 
 Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
-Difficulty: ★★★☆☆
+Difficulty: ★★★★☆
 
 ### Fix warnings in Xen C code
 
@@ -83,6 +83,14 @@ Mentor: [Amir Chaudhry](https://github.com/amirmc) and
 [David Sheets](https://github.com/dsheets)
 
 Difficulty: ★★★☆☆
+
+### Deflate (zlib) in pure OCaml
+
+There exists multiple implementation of the `zlib` inflate algorithm (in [extlib](https://github.com/ygrek/ocaml-extlib/blob/master/src/unzip.ml) or [here](http://www.elliottoti.com/code/zlib/zlib.ml.html)) and an implementation in [Haskell](https://github.com/GaloisInc/pure-zlib) of both inflate and deflate. What is missing is a non-blocking, streaming implementation of both inflate and deflate, in a style similar to [jsonm](http://erratique.ch/software/jsonm) or [ocaml-imap](https://github.com/nojb/ocaml-imap). This is an independent project which will be useful on its own and it will allow to use `lzip` in the browser with `js_of_ocaml`.
+
+Mentor: [Thomas Gazagnaire](https://github.com/samoht)
+
+Difficulty: ★★☆☆☆
 
 ## Storage
 
