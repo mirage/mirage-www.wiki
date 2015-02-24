@@ -86,7 +86,7 @@ Difficulty: ★★★☆☆
 
 ### Deflate (zlib) in pure OCaml
 
-There exists multiple implementation of the `zlib` inflate algorithm (in [extlib](https://github.com/ygrek/ocaml-extlib/blob/master/src/unzip.ml) or [here](http://www.elliottoti.com/code/zlib/zlib.ml.html)) and an implementation in [Haskell](https://github.com/GaloisInc/pure-zlib) of both inflate and deflate. What is missing is a non-blocking, streaming implementation of both inflate and deflate, in a style similar to [jsonm](http://erratique.ch/software/jsonm) or [ocaml-imap](https://github.com/nojb/ocaml-imap). This is an independent project which will be useful on its own and it will allow to use `lzip` in the browser with `js_of_ocaml`.
+Multiple pure-OCaml implementations of the `zlib` inflate algorithm already exist: for instance, in [extlib](https://github.com/ygrek/ocaml-extlib/blob/master/src/unzip.ml) or [here](http://www.elliottoti.com/code/zlib/zlib.ml.html). A pure implementation in Haskell of both inflate and deflate also exists and is available [here](https://github.com/GaloisInc/pure-zlib). What is missing is a non-blocking, streaming implementation of both inflate and deflate in pure OCaml, in a style similar to [jsonm](http://erratique.ch/software/jsonm) and [ocaml-imap](https://github.com/nojb/ocaml-imap). This is an independent project which will be useful on its own -- it will also allow to use `lzip` in the browser with `js_of_ocaml`.
 
 Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
