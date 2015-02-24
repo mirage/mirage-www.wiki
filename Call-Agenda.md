@@ -7,6 +7,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 ------
 
 #### 25 Feb ####
+- mirage-xen-net bug
 - Quality and Test Infra
 - Automate all the things
 - Mirage.io
