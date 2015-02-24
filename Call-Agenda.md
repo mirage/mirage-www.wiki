@@ -11,6 +11,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Automate all the things
 - Mirage.io
 - Irmin progress
+- Pioneer Projects
 - 3.0 Planning
 
 #### 11 Mar ####
