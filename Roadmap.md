@@ -1,8 +1,5 @@
 This page attempts to capture and categorise the larger efforts that will be
-part of future MirageOS releases.
-
-The plan is that we use this document to capture the larger features and goals
-we'd like to target in major releases of MirageOS.  These can be described
+part of future MirageOS releases.  These can be described
 here and then broken down into discrete collections of issues, which can then
 find their way onto relevant repos (linked to from here).
 
