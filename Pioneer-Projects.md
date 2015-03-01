@@ -92,6 +92,14 @@ Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Difficulty: ★★☆☆☆
 
+### Command-line utilities
+
+Basically all the utilities known from `openssl` (being it `s_client`, `s_server`, `asn1parse`, `dgst`, `enc`, and `verify`) should be implemented using the mirleft libraries (tls, asn.1, nocrypto, x.509) as standalone Unix executables (using [cmdliner](http://erratique.ch/software/cmdliner)).  Plus points for drop-in replacement (full argument compatibility where applicable).
+
+Mentor: [Hannes Mehnert](https://github.com/hannesm)
+
+Difficulty: ★☆☆☆☆
+
 ## Storage
 
 ### Encryption layer for Irmin
