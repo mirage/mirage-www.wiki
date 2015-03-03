@@ -16,6 +16,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - 3.0 Planning
 
 #### 11 Mar ####
+- Networking stack
 - GitHub Org cleanup
 - Improve documentation
 
