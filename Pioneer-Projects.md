@@ -2,6 +2,15 @@ This is an area to gather suggestions for projects involving Mirage and OCaml, s
 
 ## Build and Project Description
 
+### Fix warnings in Xen C code
+
+[mirage-platform](https://github.com/mirage/mirage-platform/) contains C code that produces various warnings when compiled (`make xen-build`). An easy but useful way to increase our 
+confidence in the code would be to go through these and fix them.
+
+Mentor: [Thomas Leonard](https://github.com/talex5/)
+
+Difficulty: ★☆☆☆☆
+
 ### Assemblage
 
 The Assemblage toolbox provides an API and a set of binaries to setup, manage, and use OCaml projects. The goal is to have a simple yet powerful tool to package Mirage libraries. We already done quite a bit of work with Assemblage: most of the core projection description API is complete but we are still missing a good build-system driver to build the projects. The task would be to improve the current Makefile driver to make it usable.
@@ -12,26 +21,24 @@ Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Difficulty: ★★★★☆
 
-### Fix warnings in Xen C code
-
-[mirage-platform](https://github.com/mirage/mirage-platform/) contains C code that produces various warnings when compiled (`make xen-build`). An easy but useful way to increase our 
-confidence in the code would be to go through these and fix them.
-
-Mentor: [Thomas Leonard](https://github.com/talex5/)
-
-Difficulty: ★☆☆☆☆
 
 ## New Libraries
 
-### Bigarray parser generator
+### Command-line utilities
 
-[FastParsers](https://github.com/begeric/FastParsers) is a Scala parser library which uses macros to transform easy-to-write parser combinators into efficient recursive-descent backtracking parsers. The generated parsers are about 20x faster than Scala's parser combinator library even though its interface stay about the same.
+Basically all the utilities known from `openssl` (being it `s_client`, `s_server`, `asn1parse`, `dgst`, `enc`, and `verify`) should be implemented using the [mirleft](https://github.com/mirleft) libraries (tls, asn.1, nocrypto, x.509) as standalone Unix executables (using [cmdliner](http://erratique.ch/software/cmdliner)).  Plus points for drop-in replacement (full argument compatibility where applicable).  This is also applicable for other, non-security, libraries as well (e.g. [Syndic](https://github.com/Cumulus/Syndic)), please contact the mailing-list if you'd like to work on any of these.
 
-An OCaml equivalent that uses Cstruct under the hood to do zero-copy parsing would permit a big speed boost in Mirage's protocol stacks.
+Mentor: [Hannes Mehnert](https://github.com/hannesm)
 
-Mentor: [Rudi Grinberg](https://github.com/rgrinberg) or [Anil Madhavapeddy](https://github.com/avsm/)
+Difficulty: ★☆☆☆☆
 
-Difficulty: ★★★★☆
+### Deflate (zlib) in pure OCaml
+
+Multiple pure-OCaml implementations of the `zlib` inflate algorithm already exist: for instance, in [extlib](https://github.com/ygrek/ocaml-extlib/blob/master/src/unzip.ml) or [here](http://www.elliottoti.com/code/zlib/zlib.ml.html). A pure implementation in Haskell of both inflate and deflate also exists and is available [here](https://github.com/GaloisInc/pure-zlib). What is missing is a non-blocking, streaming implementation of both inflate and deflate in pure OCaml, in a style similar to [jsonm](http://erratique.ch/software/jsonm) and [ocaml-imap](https://github.com/nojb/ocaml-imap). This is an independent project which will be useful on its own -- it will also allow to use `lzip` in the browser with `js_of_ocaml`.
+
+Mentor: [Thomas Gazagnaire](https://github.com/samoht)
+
+Difficulty: ★★☆☆☆
 
 ### WebIDL
 
@@ -84,23 +91,27 @@ Mentor: [Amir Chaudhry](https://github.com/amirmc) and
 
 Difficulty: ★★★☆☆
 
-### Deflate (zlib) in pure OCaml
+### Bigarray parser generator
 
-Multiple pure-OCaml implementations of the `zlib` inflate algorithm already exist: for instance, in [extlib](https://github.com/ygrek/ocaml-extlib/blob/master/src/unzip.ml) or [here](http://www.elliottoti.com/code/zlib/zlib.ml.html). A pure implementation in Haskell of both inflate and deflate also exists and is available [here](https://github.com/GaloisInc/pure-zlib). What is missing is a non-blocking, streaming implementation of both inflate and deflate in pure OCaml, in a style similar to [jsonm](http://erratique.ch/software/jsonm) and [ocaml-imap](https://github.com/nojb/ocaml-imap). This is an independent project which will be useful on its own -- it will also allow to use `lzip` in the browser with `js_of_ocaml`.
+[FastParsers](https://github.com/begeric/FastParsers) is a Scala parser library which uses macros to transform easy-to-write parser combinators into efficient recursive-descent backtracking parsers. The generated parsers are about 20x faster than Scala's parser combinator library even though its interface stay about the same.
+
+An OCaml equivalent that uses Cstruct under the hood to do zero-copy parsing would permit a big speed boost in Mirage's protocol stacks.
+
+Mentor: [Rudi Grinberg](https://github.com/rgrinberg) or [Anil Madhavapeddy](https://github.com/avsm/)
+
+Difficulty: ★★★★☆
+
+## Storage
+
+### Local synchronisation between Git repositories
+
+[ocaml-git](https://github.com/mirage/ocaml-git) is an implementation of Git in pure OCaml. It currently supports only a subset of the Git protocols. It would be nice to extend it to support synchronisation between local repositories.
+
+Related issue: [mirage/ocaml-git#27](https://github.com/mirage/ocaml-git/issues/27)
 
 Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
-Difficulty: ★★☆☆☆
-
-### Command-line utilities
-
-Basically all the utilities known from `openssl` (being it `s_client`, `s_server`, `asn1parse`, `dgst`, `enc`, and `verify`) should be implemented using the [mirleft](https://github.com/mirleft) libraries (tls, asn.1, nocrypto, x.509) as standalone Unix executables (using [cmdliner](http://erratique.ch/software/cmdliner)).  Plus points for drop-in replacement (full argument compatibility where applicable).  This is also applicable for other, non-security, libraries as well (e.g. [Syndic](https://github.com/Cumulus/Syndic)), please contact the mailing-list if you'd like to work on any of these.
-
-Mentor: [Hannes Mehnert](https://github.com/hannesm)
-
 Difficulty: ★☆☆☆☆
-
-## Storage
 
 ### Encryption layer for Irmin
 
@@ -130,16 +141,6 @@ Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Difficulty: ★★★★☆
 
-### Local synchronisation between Git repositories
-
-[ocaml-git](https://github.com/mirage/ocaml-git) is an implementation of Git in pure OCaml. It currently supports only a subset of the Git protocols. It would be nice to extend it to support synchronisation between local repositories.
-
-Related issue: [mirage/ocaml-git#27](https://github.com/mirage/ocaml-git/issues/27)
-
-Mentor: [Thomas Gazagnaire](https://github.com/samoht)
-
-Difficulty: ★☆☆☆☆
-
 ## Network
 
 ### HTTP Performance and Profiling Harness
@@ -160,14 +161,6 @@ Mentor: [Richard Mortier](https://github.com/mor1)
 
 Difficulty: ★★☆☆☆
 
-### SSH Server
-
-[SSH](https://tools.ietf.org/html/rfc4251) is a common protocol used for secure shell access to remote machines. It would be very useful to have an implementation for Mirage, enabling unikernels to provide simple, secure command-line access. An early implementation by @avsm exists at @avsm/ocaml-ssh but requires considerable updating: swapping out `ounix` for `Lwt`, removing the MPL extensions in favour of `Cstruct`, using modules in preference to objects, and a number of other items.
-
-Mentor: [Richard Mortier](https://github.com/mor1)
-
-Difficulty: ★★★★★
-
 ### Syslogd Unikernel
 
 [Syslog](https://tools.ietf.org/html/rfc5424) is a standard protocol used to convey event notification messages. It would be nice to have a unikernel that could act as a `syslogd` receiver. The unikernel would listen appropriately (initially in cleartext though SSL/TLS support is also desirable), receive and verify syslog messages, and then write them into an Irmin store.
@@ -183,6 +176,14 @@ Difficulty: ★★☆☆☆
 Mentor: [Hannes Mehnert](https://github.com/hannesm)
 
 Difficulty: ★★★☆☆
+
+### SSH Server
+
+[SSH](https://tools.ietf.org/html/rfc4251) is a common protocol used for secure shell access to remote machines. It would be very useful to have an implementation for Mirage, enabling unikernels to provide simple, secure command-line access. An early implementation by @avsm exists at @avsm/ocaml-ssh but requires considerable updating: swapping out `ounix` for `Lwt`, removing the MPL extensions in favour of `Cstruct`, using modules in preference to objects, and a number of other items.
+
+Mentor: [Richard Mortier](https://github.com/mor1)
+
+Difficulty: ★★★★★
 
 ## Foreign function interface
 
