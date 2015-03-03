@@ -26,9 +26,9 @@ Difficulty: ★★★★☆
 
 ### Command-line utilities
 
-Basically all the utilities known from `openssl` (being it `s_client`, `s_server`, `asn1parse`, `dgst`, `enc`, and `verify`) should be implemented using the [mirleft](https://github.com/mirleft) libraries (tls, asn.1, nocrypto, x.509) as standalone Unix executables (using [cmdliner](http://erratique.ch/software/cmdliner)).  Plus points for drop-in replacement (full argument compatibility where applicable).  This is also applicable for other, non-security, libraries as well (e.g. [Syndic](https://github.com/Cumulus/Syndic)), please contact the mailing-list if you'd like to work on any of these.
+Basically all the utilities known from `openssl` (being it `s_client`, `s_server`, `asn1parse`, `dgst`, `enc`, and `verify`) should be implemented using the [mirleft](https://github.com/mirleft) libraries (tls, asn.1, nocrypto, x.509) as standalone Unix executables (using [cmdliner](http://erratique.ch/software/cmdliner)).  Plus points for drop-in replacement (full argument compatibility where applicable).  This is also applicable for other, non-security, libraries as well (e.g. [Syndic](https://github.com/Cumulus/Syndic)). Please contact the mailing-list if you'd like to work on any of these.
 
-Mentor: [Hannes Mehnert](https://github.com/hannesm)
+Mentor: [Hannes Mehnert](https://github.com/hannesm) (and others)
 
 Difficulty: ★☆☆☆☆
 
