@@ -16,7 +16,9 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - 3.0 Planning
 
 #### 11 Mar ####
-- TBC
+- GitHub Org cleanup
+- Improve documentation
+
 
 #### 25 Mar ####
 - TBC
