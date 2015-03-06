@@ -12,6 +12,7 @@ This list is curated every month as part of a [Mirage Fortnightly Call][calls].
 - Quality (improved testing and bug-fixes)
 - Docs (have more/better written material and API docs)
 - End-to-end- deployment story (from code to production cf. docs)
+- Full Javascript support
 
 ****
 
