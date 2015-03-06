@@ -5,13 +5,7 @@ find their way onto relevant repos (linked to from here).
 
 This list is curated every month as part of a [Mirage Fortnightly Call][calls].
 
-### Next Major release (3.0) ###
-
-*These are the items we expect to make part of the next major release.*
-
-****
-
-### Beyond next release ###
+### Long term suggestions ###
 
 *This is where items start off.*
 
@@ -19,7 +13,11 @@ This list is curated every month as part of a [Mirage Fortnightly Call][calls].
 - Docs (have more/better written material and API docs)
 - End-to-end- deployment story (from code to production cf. docs)
 
+****
 
+### Next Major release (3.0) ###
+
+*These are the items we expect to make part of the next major release.*
 
 
 [calls]: https://github.com/mirage/mirage-www/wiki/Call-Agenda
