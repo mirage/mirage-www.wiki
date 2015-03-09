@@ -6,15 +6,6 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------
 
-#### 25 Feb ####
-- mirage-net-xen 1.3.0 dead-lock/race [issue](https://github.com/mirage/mirage-net-xen/issues/20)
-- Quality and Test Infra
-- Automate all the things
-- Mirage.io
-- Irmin progress
-- Pioneer Projects
-- 3.0 Planning
-
 #### 11 Mar ####
 - Networking stack
 - GitHub Org cleanup
