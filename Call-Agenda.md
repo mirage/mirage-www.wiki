@@ -7,6 +7,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 ------
 
 #### 11 Mar ####
+- Xen netback race condition
 - Quality and Test
 - Networking stack
 - Outstanding Merges (TLS and DEVICE)
