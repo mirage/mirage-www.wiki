@@ -4,15 +4,7 @@ http://openmirage.org/wiki/#Weeklycallsandreleasenotes
 
 Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/mailman/listinfo/mirageos-devel) so dates listed here should be considered provisional.
 
-------
-
-#### 11 Mar ####
-- Xen netback race condition
-- Quality and Test
-- Networking stack
-- Outstanding Merges (TLS and DEVICE)
-- GitHub Org cleanup
-- Improve documentation
+------ 
 
 #### 25 Mar ####
 - TBC
