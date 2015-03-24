@@ -7,7 +7,6 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 ------ 
 
 #### 25 Mar ####
-- TBC
 - Quality and Test
 - Mirage.io status
 - 3.0 Planning
