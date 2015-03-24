@@ -7,6 +7,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 ------ 
 
 #### 25 Mar ####
+- Release security advisories (and TLS release in MirageOS)
 - Quality and Test
 - Mirage.io status
 - 3.0 Planning
