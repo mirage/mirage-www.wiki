@@ -10,6 +10,7 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 - Quality and Test
 - Irmin update
 - Handling constraints in the Mirage tool (ie. decoupling the releases of libraries and the tool)
+- MirageOS Public Hangout/FAQ session
 - AoB
 
 #### 15 Apr ####
