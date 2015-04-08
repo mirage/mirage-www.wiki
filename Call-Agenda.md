@@ -6,15 +6,10 @@ Calls are announced on the [mailing list](http://lists.xenproject.org/cgi-bin/ma
 
 ------ 
 
-#### 25 Mar ####
-- Release security advisories (and TLS release in MirageOS)
+#### 9 Apr (Thu) ####
 - Quality and Test
-- Mirage.io status
-- 3.0 Planning
-
-#### 8 Apr ####
-- TBC
-- Quality and Test
+- Irmin update
+- AoB
 
 #### 15 Apr ####
 - TBC
