@@ -13,20 +13,20 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - MirageOS Public Hangout/FAQ session
 - AoB
 
-#### 15 Apr ####
+#### 22 Apr ####
 - TBC
 - Quality and Test
 - 3.0 Planning
 
-#### 29 Apr ####
+#### 6 May ####
 - TBC
 - Quality and Test
 
-#### 13 May ####
+#### 20 May ####
 - TBC
 - Quality and Test
 - 3.0 Planning
 
-#### 27 May ####
+#### 3 June ####
 - TBC
 - Quality and Test
