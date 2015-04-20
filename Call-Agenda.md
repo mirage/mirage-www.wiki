@@ -19,6 +19,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 6 May ####
 - TBC
 - Quality and Test
+- Mirage Q&A hangout?
 
 #### 20 May ####
 - TBC
