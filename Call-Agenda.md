@@ -12,6 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - TLS status
 - Quality and Test
 - Jitsu/NSDI
+- Handling constraints in the mirage tool
 - Mirage.io
 - 3.0 Planning
 
