@@ -8,6 +8,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 23 Apr (Thu) ####
 - Mirage 2.4.0 released
+- Irmin updates
 - TLS status
 - Quality and Test
 - Jitsu/NSDI
