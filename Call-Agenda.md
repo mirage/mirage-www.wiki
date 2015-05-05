@@ -8,6 +8,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 6 May ####
 - Quality and Test
+ - load balancing mir-www across supported backends (x86/ARM, Unix/Xen)
 - TLS support
 - Mirage Q&A hangout?
 
