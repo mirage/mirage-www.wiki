@@ -6,16 +6,12 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
-#### 6 May ####
-- Quality and Test
- - load balancing mir-www across supported backends (x86/ARM, Unix/Xen)
-- TLS support
-- Mirage Q&A hangout?
-- IndexedDB / Irmin-in-the-browser
-
 #### 20 May ####
 - TBC
 - Quality and Test
+- TLS release planning
+- Mirage.io status
+- Jitsu status update
 - 3.0 Planning
 
 #### 3 June ####
