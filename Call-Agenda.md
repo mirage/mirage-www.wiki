@@ -12,6 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - TLS release planning
 - Mirage.io status
 - Jitsu status update
+- Irmin sync from browser
 - 3.0 Planning
 
 #### 3 June ####
