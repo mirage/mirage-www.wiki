@@ -6,15 +6,6 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
-#### 20 May ####
-- TBC
-- Quality and Test
-- TLS release planning
-- Mirage.io status
-- Jitsu status update
-- Irmin sync from browser
-- 3.0 Planning
-
 #### 3 June ####
-- TBC
 - Quality and Test
+- TLS release status
