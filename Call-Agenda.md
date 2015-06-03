@@ -6,8 +6,25 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
-#### 3 June ####
+#### 17 Jun ####
 - Quality and Test
-- TLS release status
-- Documentation (do we know what 'best practice' is? nice ocamldoc, iocamljs notebooks, gh-pages?)
-- TCP debugging, profiling and stats
+- Mirage.io
+- 3.0 Planning
+
+#### 1 Jul ####
+- Quality and Test
+
+#### 8 Jul ####
+- Quality and Test
+- 3.0 Planning
+
+#### 22 Jul ####
+- Quality and Test
+
+
+#### 5 Aug ####
+- Quality and Test
+- 3.0 Planning
+
+#### 19 Aug ####
+- Quality and Test
