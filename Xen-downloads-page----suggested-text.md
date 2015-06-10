@@ -6,7 +6,7 @@
 
 All MirageOS libraries are released via the [OCaml Package Manager][opam] (OPAM), which makes it easy for developers to obtain the libraries, with OPAM managing the dependencies. To being using MirageOS, you must first [install OPAM][opam-install]. Once OPAM is installed, obtaining the latest release of MirageOS is as simple as `opam install mirage`.
 
-Although we do not recommend using outdated package sets, below are links on how to obtain previous versions.  These outdated versions of the MirageOS packages set are *unsupported* and we encourage all users to remain up to date.  Keeping your package set up to date is as as easy as `opam update`, followed by `opam upgrade`. We recommend you do this on a regular basis to benefit from frequent bug fixes and new features.   
+Although we do not recommend using outdated package sets, below are links on how to obtain previous versions.  These outdated versions of the MirageOS packages set are *unsupported* and we encourage all users to remain up to date.  Keeping your package set up to date is as easy as `opam update`, followed by `opam upgrade`. We recommend you do this on a regular basis to benefit from frequent bug fixes and new features.   
 
 ## MirageOS 2.x
 
