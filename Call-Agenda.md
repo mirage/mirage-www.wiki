@@ -8,7 +8,11 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 17 Jun ####
 - Quality and Test
+- TLS Releases and blog train
 - Mirage.io
+ - canonical URL
+ - multiple backends
+ - Keeping things in sync
 - 3.0 Planning
 
 #### 1 Jul ####
