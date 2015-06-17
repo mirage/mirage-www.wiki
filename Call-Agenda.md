@@ -13,6 +13,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
  - canonical URL
  - multiple backends
  - Keeping things in sync
+- API breakage log
 - 3.0 Planning
 
 #### 1 Jul ####
