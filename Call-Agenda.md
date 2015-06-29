@@ -20,6 +20,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - Quality and Test
   - Networking Stack
 - 2.5 release, move to mirage.io
+- Blog posts
 - live stats on the website
 
 #### 8 Jul ####
