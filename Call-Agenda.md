@@ -21,7 +21,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - Networking Stack
 - 2.5 release, move to mirage.io
 - Blog posts
-- live stats on the website
+- live stats on the website: which other stats would be useful? For example should we make a 'total_retransmits' in the tcpip stack and graph that?
 
 #### 8 Jul ####
 - Quality and Test
