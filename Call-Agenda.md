@@ -23,17 +23,17 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - Blog posts
 - live stats on the website: which other stats would be useful? For example should we make a 'total_retransmits' in the tcpip stack and graph that?
 
-#### 8 Jul ####
+#### 15 Jul ####
 - Quality and Test
 - 3.0 Planning
 
-#### 22 Jul ####
+#### 29 Jul ####
 - Quality and Test
 
 
-#### 5 Aug ####
+#### 12 Aug ####
 - Quality and Test
 - 3.0 Planning
 
-#### 19 Aug ####
+#### 26 Aug ####
 - Quality and Test
