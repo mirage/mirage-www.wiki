@@ -6,7 +6,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
-#### 15 Jul ####
+#### 15 Jul -- skipped ####
 - Quality and Test
 
 #### 29 Jul ####
