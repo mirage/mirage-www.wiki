@@ -9,6 +9,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 29 Jul ####
 - Quality and Test
   - Bug review
+- Mirage.io infrastructure
+- Pioneer Projects
 - 3.0 Planning
 
 #### 12 Aug ####
