@@ -11,12 +11,11 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - Bug review
 - Mirage.io infrastructure
 - Pioneer Projects
-- 3.0 Planning
 - Rust
 
 #### 12 Aug ####
 - Quality and Test
+- 3.0 Planning
 
 #### 26 Aug ####
 - Quality and Test
-- 3.0 Planning
