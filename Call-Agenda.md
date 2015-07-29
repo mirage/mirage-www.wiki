@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - Irmin/Xen
   - TCP/IP patches
   - Drup combinator patches
+  - ARM/minios patch status
 - Quality and Test
   - Do Bug review on these calls in future?
 - Mirage.io infrastructure
