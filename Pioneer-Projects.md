@@ -30,6 +30,8 @@ Basically all the utilities known from `openssl` (being it `s_client`, `s_server
 
 Mentor: [Hannes Mehnert](https://github.com/hannesm) (and others)
 
+Work which has been done: [rand](https://github.com/qlai/ocaml-rand) [certify](https://github.com/yomimono/ocaml-certify) [tlsclient](https://github.com/hannesm/tlsclient) [tlstunnel](https://github.com/hannesm/tlstunnel)
+
 Difficulty: ★☆☆☆☆
 
 ### Deflate (zlib) in pure OCaml
@@ -117,7 +119,7 @@ Difficulty: ★☆☆☆☆
 
 [Irmin](https://github.com/mirage/ocaml-git) is a library for creating Git-like stores. It provides a nice abstraction on top of various lower-level backend (such as the Git format) and it is (relatively) easy to add new ones. It would be nice to design a new backend to support encryption.
 
-Related issue: [mirage/irmin#96](https://github.com/mirage/irmin/issues/96)
+Related issue: [mirage/irmin#96](https://github.com/mirage/irmin/issues/96), [work done](https://github.com/mirage/irmin/pull/213)
 
 Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
