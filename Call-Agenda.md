@@ -7,11 +7,20 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 ------ 
 
 #### 29 Jul ####
+- Outstanding patches
+  - Irmin/Xen
+  - TCP/IP patches
+  - Drup combinator patches
 - Quality and Test
-  - Bug review
+  - Do Bug review on these calls in future?
 - Mirage.io infrastructure
+  - Rackspace VMs keep rebooting, hence downtime.
 - Pioneer Projects
-- Rust
+  - review status?
+  - add OCaml Labs intern projects (DHCP+SSL cmdline tools) to this list?
+- New backends
+  - Rust
+  - Rump+Mirage upstreaming
 
 #### 12 Aug ####
 - Quality and Test
