@@ -115,24 +115,6 @@ Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Difficulty: ★☆☆☆☆
 
-### Encryption layer for Irmin
-
-[Irmin](https://github.com/mirage/ocaml-git) is a library for creating Git-like stores. It provides a nice abstraction on top of various lower-level backend (such as the Git format) and it is (relatively) easy to add new ones. It would be nice to design a new backend to support encryption.
-
-Related issue: [mirage/irmin#96](https://github.com/mirage/irmin/issues/96), [work done](https://github.com/mirage/irmin/pull/213)
-
-Mentor: [Thomas Gazagnaire](https://github.com/samoht)
-
-Difficulty: ★★★☆☆
-
-### Semantics of mergeable data-structures
-
-See [online](http://gazagnaire.org/pub/merge-semantics.pdf)
-
-Mentor: [Thomas Gazagnaire](https://github.com/samoht)
-
-Difficulty: ★★★★☆
-
 ### Garbage collector for Irmin
 
 `git gc` is an efficient command which compress "live" objects in Git repositories and remove unused ones. It consists at going through the graph of object in one go to find the live objects (the roots being pointed out byt the references) and then use an efficient sliding-window compression method to generate a pack file. It would be nice to (i) re-implement the same algorithm to be used on any kind of Irmin store (not only Git ones) and evaluate it against `git gc`; and (ii) explore alternative GC strategies with different trade-offs.
@@ -292,3 +274,21 @@ Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 Difficulty: ★★☆☆☆
 
 See Thomas Leonard's **[email to the list](http://lists.xenproject.org/archives/html/mirageos-devel/2015-02/msg00108.html)**
+
+### Encryption layer for Irmin
+
+[Irmin](https://github.com/mirage/ocaml-git) is a library for creating Git-like stores. It provides a nice abstraction on top of various lower-level backend (such as the Git format) and it is (relatively) easy to add new ones. It would be nice to design a new backend to support encryption.
+
+Related issue: [mirage/irmin#96](https://github.com/mirage/irmin/issues/96), [work done](https://github.com/mirage/irmin/pull/213)
+
+Mentor: [Thomas Gazagnaire](https://github.com/samoht)
+
+Difficulty: ★★★☆☆
+
+### Semantics of mergeable data-structures
+
+See [online](http://gazagnaire.org/pub/merge-semantics.pdf)
+
+Mentor: [Thomas Gazagnaire](https://github.com/samoht)
+
+Difficulty: ★★★★☆
