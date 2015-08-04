@@ -199,6 +199,8 @@ There are currently two ways of generating OCaml code from within OCaml programs
 
 We have a design for an OCaml extension which combines advantages of the two approaches.  The system will allow users to write type MetaOCaml-style code generators that both interact cleanly with the language abstractions like modules and run entirely during compilation.  There are various applications within Mirage and more widely, including generic programming, HTML templates, foreign function interface generation and embedded DSLs.
 
+There's an [abstract with further details about the design](http://www.lpw25.net/ocaml2015-abs1.pdf), which is to be presented at [OCaml 2015](https://ocaml.org/meetings/ocaml/2015/).
+
 Mentor: [Jeremy Yallop](https://www.github.com/yallop)
 
 Difficulty: ★★★★☆
