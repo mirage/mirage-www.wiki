@@ -26,6 +26,8 @@ In no particular order, from the e-mail thread:
   have "gatekeepers" for all of our projects. If you are a gatekeeper, having a view for 
   all issues/PR for these projects would be useful.
 
+- various (@dbuenzli, @talex5, @samoht): figure out changelog handling, ideally independently of GitHub and from either OPAM or Git metadata.
+
 ## OPAM model
 
 ### Tags
