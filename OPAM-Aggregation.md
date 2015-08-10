@@ -18,6 +18,14 @@ In no particular order, from the e-mail thread:
 - @djs55: I always forget to modify TROVE, but it’s hard to forget the tags in the 
   opam metadata when you’re in the middle of releasing and they’re right in front of you.
 
+- @samoht: the ability to see lagged releases (ie. repo with commits but without a release).
+  And maybe a one-click release button. Highlight high-level/multi-repo tracking issues 
+  (such as error handling, irmin/mirage integration, API updates). 
+  Lint release: check that all tags on a repo have a non-empty GitHub release, check that
+  there's a CHANGES{.md} file, check that we have some tests.  Ideally, we should start to
+  have "gatekeepers" for all of our projects. If you are a gatekeeper, having a view for 
+  all issues/PR for these projects would be useful.
+
 ## OPAM model
 
 ### Tags
