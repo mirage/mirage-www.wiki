@@ -28,6 +28,8 @@ In no particular order, from the e-mail thread:
 
 - various (@dbuenzli, @talex5, @samoht): figure out changelog handling, ideally independently of GitHub and from either OPAM or Git metadata.
 
+- various (@dsheets @samoht @avsm): Gitter integration is working well for Cohttp/Opium but needs careful signalling to make sure that GitHub issues don't disappear into a chat melange.  But something along the lines of "Have an issue? Click here to post it and here to chat about it." in the documentation for every library would go a long way.
+
 ## OPAM model
 
 ### Tags
