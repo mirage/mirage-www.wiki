@@ -2,15 +2,6 @@ This is an area to gather suggestions for projects involving Mirage and OCaml, s
 
 ## Build and Project Description
 
-### Fix warnings in Xen C code
-
-[mirage-platform](https://github.com/mirage/mirage-platform/) contains C code that produces various warnings when compiled (`make xen-build`). An easy but useful way to increase our 
-confidence in the code would be to go through these and fix them.
-
-Mentor: [Thomas Leonard](https://github.com/talex5/)
-
-Difficulty: ★☆☆☆☆
-
 ### Assemblage
 
 The Assemblage toolbox provides an API and a set of binaries to setup, manage, and use OCaml projects. The goal is to have a simple yet powerful tool to package Mirage libraries. We already done quite a bit of work with Assemblage: most of the core projection description API is complete but we are still missing a good build-system driver to build the projects. The task would be to improve the current Makefile driver to make it usable.
@@ -294,3 +285,14 @@ See [online](http://gazagnaire.org/pub/merge-semantics.pdf)
 Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Difficulty: ★★★★☆
+
+### Fix warnings in Xen C code
+
+[mirage-platform](https://github.com/mirage/mirage-platform/) contains C code that produces various warnings when compiled (`make xen-build`). An easy but useful way to increase our 
+confidence in the code would be to go through these and fix them.
+
+Done by Len Maxwell; see https://github.com/mirage/mirage-platform/pull/141
+
+Mentor: [Thomas Leonard](https://github.com/talex5/)
+
+Difficulty: ★☆☆☆☆
