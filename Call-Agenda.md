@@ -6,14 +6,9 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
-#### 12 Aug ####
-- Quality and Test
-- Comms for Mirage library projects
-- Rust
-- 3.0 Planning
-
 #### 26 Aug ####
 - Quality and Test
+- Rust progress
 
 #### 9 Sep ####
 - Quality and Test
