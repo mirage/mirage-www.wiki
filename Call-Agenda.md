@@ -9,6 +9,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 26 Aug ####
 - Quality and Test
 - Rust progress
+- Irmin API changes
 
 #### 9 Sep ####
 - Quality and Test
