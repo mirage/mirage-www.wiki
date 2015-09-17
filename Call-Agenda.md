@@ -6,9 +6,19 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
-#### 9 Sep ####
-- Quality and Test
-- Docs for an end-to-end system (can we get a full description in <1000 words?)
-
 #### 23 Sep ####
 - Quality and Test
+- Refresh Pioneer Projects
+
+#### 7 Oct ####
+- Quality and Test
+
+#### 21 Oct ####
+- Quality and Test
+ 
+#### 11 Nov ####
+- Quality and Test
+ 
+#### 25 Nov ####
+- Quality and Test
+ 
