@@ -25,6 +25,14 @@ Work which has been done: [rand](https://github.com/qlai/ocaml-rand) [certify](h
 
 Difficulty: ★☆☆☆☆
 
+### ANSI Terminal emulation
+
+Currently, a Xen console is available.  For interactive unikernels (network configuration as a terminal shell), a terminal emulation is useful.  Once this is finished, a telnet server is straightforward to implement, and we can interactively explore unikernels!!  A [recent mail thread](http://lists.xenproject.org/archives/html/mirageos-devel/2015-08/msg00095.html) already contains some advice.
+
+Mentor: [Hannes Mehnert](https://github.com/hannesm) (and others)
+
+Difficulty: ★★☆☆☆
+
 ### Deflate (zlib) in pure OCaml
 
 Multiple pure-OCaml implementations of the `zlib` inflate algorithm already exist: for instance, in [extlib](https://github.com/ygrek/ocaml-extlib/blob/master/src/unzip.ml) or [here](http://www.elliottoti.com/code/zlib/zlib.ml.html). A pure implementation in Haskell of both inflate and deflate also exists and is available [here](https://github.com/GaloisInc/pure-zlib). What is missing is a non-blocking, streaming implementation of both inflate and deflate in pure OCaml, in a style similar to [jsonm](http://erratique.ch/software/jsonm) and [ocaml-imap](https://github.com/nojb/ocaml-imap). This is an independent project which will be useful on its own -- it will also allow to use `lzip` in the browser with `js_of_ocaml`.
@@ -151,6 +159,22 @@ Difficulty: ★★☆☆☆
 Mentor: [Hannes Mehnert](https://github.com/hannesm)
 
 Difficulty: ★★★☆☆
+
+### Network Time Protocol (NTP)
+
+The [Network Time Protocol (NTP)](https://en.wikipedia.org/wiki/Network_Time_Protocol) is used to synchronise clocks on the Internet.  A pure OCaml implementation of the protocol itself, as well as integration into MirageOS would benefit unikernels to not rely on dom0 for clock information.  This includes to extend the current Clock API to be able to set the current time (offset).
+
+Mentor: [Hannes Mehnert](https://github.com/hannesm)
+
+Difficulty: ★★☆☆☆
+
+### Simple Network Management Protocol (SNMP)
+
+To monitor unikernels, statistics should be gathered (byte throughput etc.).  The [Simple Network Management Protocol (SNMP)](https://en.wikipedia.org/wiki/Simple_Network_Management_Protocol) is an established protocol to provide such information, and additionally defines so called traps which can be triggered when the system is under heavy pressure or in an alert state.  A first prototype should hook up to [MRTG](https://en.wikipedia.org/wiki/Multi_Router_Traffic_Grapher) or to [rrdtool](https://en.wikipedia.org/wiki/RRDtool) to graph monitored data.
+
+Mentor: [Hannes Mehnert](https://github.com/hannesm)
+
+Difficulty: ★★☆☆☆
 
 ### SSH Server
 
