@@ -8,7 +8,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 30 Sep ####
 - Quality and Test
-- Refresh Pioneer Projects
+- Versioning (see the [email](http://lists.xenproject.org/archives/html/mirageos-devel/2015-09/msg00021.html))
+- Refresh [[Pioneer Projects]]
 
 #### 14 Oct ####
 - Quality and Test
