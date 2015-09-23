@@ -6,14 +6,14 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
-#### 23 Sep ####
+#### 30 Sep ####
 - Quality and Test
 - Refresh Pioneer Projects
 
-#### 7 Oct ####
+#### 14 Oct ####
 - Quality and Test
 
-#### 21 Oct ####
+#### 28 Oct ####
 - Quality and Test
  
 #### 11 Nov ####
