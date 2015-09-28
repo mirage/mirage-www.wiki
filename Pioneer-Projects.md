@@ -8,6 +8,8 @@ The Assemblage toolbox provides an API and a set of binaries to setup, manage, a
 
 Related issue: [samoht/assemblage#151](https://github.com/samoht/assemblage/issues/151)
 
+Status: Work-in-Progress
+
 Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Difficulty: ★★★★☆
@@ -39,6 +41,7 @@ Multiple pure-OCaml implementations of the `zlib` inflate algorithm already exis
 
 Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
+Status: Work-in-Progress: https://github.com/oklm-wsh/Decompress
 Difficulty: ★★☆☆☆
 
 ### WebIDL
