@@ -42,6 +42,7 @@ Multiple pure-OCaml implementations of the `zlib` inflate algorithm already exis
 Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 
 Status: Work-in-Progress: https://github.com/oklm-wsh/Decompress
+
 Difficulty: ★★☆☆☆
 
 ### WebIDL
