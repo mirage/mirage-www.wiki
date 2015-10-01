@@ -6,14 +6,9 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
-#### 30 Sep ####
-- Quality and Test
-- Versioning (see the [email](http://lists.xenproject.org/archives/html/mirageos-devel/2015-09/msg00021.html))
-- Irmin roadmap
-- Refresh [[Pioneer Projects]]
-
 #### 14 Oct ####
 - Quality and Test
+- Irmin roadmap
 
 #### 28 Oct ####
 - Quality and Test
