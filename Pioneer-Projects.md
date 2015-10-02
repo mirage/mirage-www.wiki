@@ -102,9 +102,13 @@ Difficulty: ★★★☆☆
 
 An OCaml equivalent that uses Cstruct under the hood to do zero-copy parsing would permit a big speed boost in Mirage's protocol stacks.
 
-Mentor: [Rudi Grinberg](https://github.com/rgrinberg) or [Anil Madhavapeddy](https://github.com/avsm/)
+Mentor: [Jeremy Yallop](https://github.com/yallop) or [Anil Madhavapeddy](https://github.com/avsm/)
+
+Mentee: [Runhang Li](https://github.com/marklrh)
 
 Difficulty: ★★★★☆
+
+Status : working in progress
 
 ## Storage
 
