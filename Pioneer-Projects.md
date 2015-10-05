@@ -144,14 +144,6 @@ Mentor: [Anil Madhavapeddy](https://github.com/avsm/)
 
 Difficulty: ★★☆☆☆
 
-### DHCP Server
-
-[DHCP](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol) is a common protocol for automatically discovering and managing network settings.  Mirage already includes a minimal DHCP client in the `mirage-tcpip` repository (for configuring network settings on unikernels on networks that have a working DHCP server), but currently there is no implementation which allows Mirage to serve and manage DHCP leases for other hosts on a network.  Even a minimal IPv4 implementation would be helpful for demonstration purposes.
-
-Mentor: [Richard Mortier](https://github.com/mor1)
-
-Difficulty: ★★☆☆☆
-
 ### Syslogd Unikernel
 
 [Syslog](https://tools.ietf.org/html/rfc5424) is a standard protocol used to convey event notification messages. It would be nice to have a unikernel that could act as a `syslogd` receiver. The unikernel would listen appropriately (initially in cleartext though SSL/TLS support is also desirable), receive and verify syslog messages, and then write them into an Irmin store.
