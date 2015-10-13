@@ -7,8 +7,12 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 ------ 
 
 #### 14 Oct ####
-- Quality and Test
+- Functoria
 - Irmin roadmap
+- Pioneer Projects
+  - DHCP
+- Blog posts and videos
+- OPAM cross-compilation discussion
 
 #### 28 Oct ####
 - Quality and Test
