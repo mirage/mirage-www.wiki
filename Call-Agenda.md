@@ -16,6 +16,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 28 Oct ####
 - Quality and Test
+- Logging
  
 #### 11 Nov ####
 - Quality and Test
