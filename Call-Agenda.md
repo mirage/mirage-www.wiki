@@ -9,7 +9,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 28 Oct ####
 - Quality and Test
 - Logging
-- Pioneer Projects
+- Pioneer Projects  
+  [Cosmin Boaca](http://lists.xenproject.org/archives/html/mirageos-devel/2015-10/msg00073.html) is getting started with multi-process/vm ocaml-ctypes.
  
 #### 11 Nov ####
 - Quality and Test
