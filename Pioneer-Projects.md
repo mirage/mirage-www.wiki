@@ -194,6 +194,10 @@ Bindings to C code written using [ctypes](https://www.github.com/ocamllabs/ocaml
 
 Mentor: [Jeremy Yallop](https://www.github.com/yallop)
 
+Mentee: [Kenneth Adam Miller](https://github.com/KennethAdamMiller)
+
+Status: Work-in-Progress
+
 Difficulty: ★★★☆☆
 
 ### Multi-process/vm support for ocaml-ctypes
@@ -203,6 +207,10 @@ OCaml code that interfaces with C typically involves combining two runtimes in a
 We have a prototype of this multi-process linking strategy, but work is needed to turn it into a fully usable system which supports easy switching between IPC mechanisms, robust error handling, etc.
 
 Mentor: [Jeremy Yallop](https://www.github.com/yallop)
+
+Mentee: Cosmin Boaca
+
+Status: Work-in-Progress
 
 Difficulty: ★★★★☆
 
