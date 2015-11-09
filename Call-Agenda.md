@@ -10,6 +10,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - Quality and Test
 - Functoria release
 - Logging
+- Pioneer Projects
+  - Charrua PR (DHCP) and Blog post?
 
  
 #### 25 Nov ####
