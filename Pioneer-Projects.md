@@ -134,6 +134,20 @@ Difficulty: ★★★★☆
 
 ## Network
 
+### Qubes FirewallVM
+
+[QubesOS][] is a desktop operating system that runs applications in different Linux VMs for added security. It also uses a separate Linux VM to implement the firewall. This VM is large and slow and runs a lot of C code. It would be interesting to replace this with a small, simple Mirage unikernel.
+
+You'll probably also need to implement [qrexec][] support so that Qubes can manage MirageOS unikernels (this would be useful for running other unikernels too, not just firewalls).
+
+Mentor: [Thomas Leonard](https://github.com/talex5)
+
+Difficulty: ★★★☆☆
+
+[QubesOS]: https://www.qubes-os.org/
+[qrexec]: https://www.qubes-os.org/doc/qrexec3/
+
+
 ### HTTP Performance and Profiling Harness
 
 Cohttp is a very flexible implementation of the HTTP protocol, but we lack confidence in some of the edges of the implementation when it comes to clients and servers issuing odd requests.  It would be useful to use some existing projects to issue a sequence of bad requests or responses and ensure that our Cohttp logic does something sensible.
