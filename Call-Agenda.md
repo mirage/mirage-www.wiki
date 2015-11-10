@@ -14,6 +14,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - Charrua PR (DHCP) and Blog post?
 - Creating a list of implemented protocols and their status 
 - `mirage-www` deployment fixes (see #404)
+- unikernel logo contest
 
  
 #### 25 Nov ####
