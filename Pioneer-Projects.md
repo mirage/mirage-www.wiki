@@ -144,6 +144,8 @@ Mentor: [Thomas Leonard](https://github.com/talex5)
 
 Difficulty: ★★★☆☆
 
+See discussion [Unikernels and Qubes](https://groups.google.com/forum/#!topic/qubes-users/h03-1hiNMCc) on the qubes-users list.
+
 [QubesOS]: https://www.qubes-os.org/
 [qrexec]: https://www.qubes-os.org/doc/qrexec3/
 
