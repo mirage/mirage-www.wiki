@@ -6,17 +6,19 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
-#### 11 Nov ####
-- Quality and Test
-- Functoria release
-- Logging
-- Pioneer Projects
-  - Charrua PR (DHCP) and Blog post?
-- Creating a list of implemented protocols and their status 
-- `mirage-www` deployment fixes (see #404)
-- unikernel logo contest
-
- 
 #### 25 Nov ####
 - Quality and Test
  
+
+#### 9 Dec ####
+- Quality and Test
+- Last call of 2015!
+
+
+#### HAPPY HOLIDAYS! ####
+- Quality and Test
+
+
+#### 6 or 13 Jan ####
+- Quality and Test
+
