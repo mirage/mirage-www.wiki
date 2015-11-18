@@ -16,9 +16,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 
 #### HAPPY HOLIDAYS! ####
-- Quality and Test
 
-
+****
 #### 6 or 13 Jan ####
 - Quality and Test
 
