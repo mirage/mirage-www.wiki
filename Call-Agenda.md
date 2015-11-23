@@ -9,8 +9,16 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 25 Nov ####
 - Quality and Test
 - Functoria
+  - typ as an abstract (yallop)
 - End of year review post?
 - ocamlclean?
+- Blog post about Irmin  (TG)
+- Email threads
+  - OSCON submission
+  - mirage-tcpip checksum (pioneer project?)
+
+
+
  
 
 #### 9 Dec ####
