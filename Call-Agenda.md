@@ -8,6 +8,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 25 Nov ####
 - Quality and Test
+- Functoria
+- End of year review post?
 - ocamlclean?
  
 
