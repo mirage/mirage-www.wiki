@@ -6,7 +6,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
-#### 25 Nov ####
+#### 2 Dec ####
 - Quality and Test
 - Functoria
   - typ as an abstract (yallop)
