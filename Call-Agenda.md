@@ -16,6 +16,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - Email threads
   - OSCON submission
   - mirage-tcpip checksum (pioneer project?)
+  - unikernel size reduction?
 
 
 
