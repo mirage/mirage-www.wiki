@@ -19,6 +19,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - unikernel size reduction?
 - Is mirage broken (see email from ThomasL)
 - MirageOS AppVMs on Qubes (ThomasL - summary)
+- Local unikernel hackathon
 
  
 
