@@ -8,20 +8,23 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 2 Dec ####
 - Quality and Test
+  - mirage-www reliability
+  - Is mirage broken (see email from ThomasL)
 - Functoria
   - typ as an abstract (yallop)
-- End of year review post?
-- ocamlclean?
-- Blog post about Irmin  (TG)
+- Blog posts
+  - Blog post about Irmin  (TG)
+  - End of year review post?
 - Email threads
-  - OSCON submission
+  - OSCON submissions
   - mirage-tcpip checksum (pioneer project?)
-  - unikernel size reduction?
-- Is mirage broken (see email from ThomasL)
+  - unikernel size reduction? (ocamlclean?)
 - MirageOS AppVMs on Qubes (ThomasL - summary)
 - Local unikernel hackathon
-- mirage-www reliability
-
+- Pioneer Projects
+  - review of list
+  - outreachy
+  - 'first-timers' tag & 1-star projects
  
 
 #### 9 Dec ####
@@ -34,4 +37,3 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 ****
 #### 6 or 13 Jan ####
 - Quality and Test
-
