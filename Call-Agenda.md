@@ -27,7 +27,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - 'first-timers' tag & 1-star projects
  
 
-#### 9 Dec ####
+#### 16 Dec ####
 - Quality and Test
 - Last call of 2015!
 
