@@ -9,7 +9,6 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 2 Dec ####
 - Quality and Test
   - mirage-www reliability
-  - Is mirage broken (see email from ThomasL)
 - Functoria
   - typ as an abstract (yallop)
 - Blog posts
@@ -29,6 +28,15 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 16 Dec ####
 - Quality and Test
+  - Is mirage broken (see email from ThomasL)
+- Blog posts
+  - Blog post about Irmin  (TG)
+  - End of year review post?
+- mirage-tcpip checksum (pioneer project?)
+- Pioneer Projects
+  - review of list
+  - outreachy
+  - 'first-timers' tag & 1-star projects
 - Last call of 2015!
 
 
