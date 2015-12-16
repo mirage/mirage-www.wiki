@@ -27,3 +27,4 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 ****
 #### 6 or 13 Jan ####
 - Quality and Test
+- Irmin blog posts?
