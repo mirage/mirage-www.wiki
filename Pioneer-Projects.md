@@ -1,20 +1,5 @@
 This is an area to gather suggestions for projects involving Mirage and OCaml, suitable for different skill levels.  Drop a line to <mirageos-devel@lists.xenproject.org> if you're interested in starting on one of these.
 
-## Build and Project Description
-
-### Assemblage
-
-The Assemblage toolbox provides an API and a set of binaries to setup, manage, and use OCaml projects. The goal is to have a simple yet powerful tool to package Mirage libraries. We already done quite a bit of work with Assemblage: most of the core projection description API is complete but we are still missing a good build-system driver to build the projects. The task would be to improve the current Makefile driver to make it usable.
-
-Related issue: [samoht/assemblage#151](https://github.com/samoht/assemblage/issues/151)
-
-Status: Work-in-Progress
-
-Mentor: [Thomas Gazagnaire](https://github.com/samoht)
-
-Difficulty: ★★★★☆
-
-
 ## New Libraries
 
 ### SSL Command-line utilities
