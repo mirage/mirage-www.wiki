@@ -2,19 +2,11 @@ This is an area to gather suggestions for projects involving Mirage and OCaml, s
 
 ## New Libraries
 
-### SSL Command-line utilities
-
-Basically all the utilities known from `openssl` (being it `s_client`, `s_server`, `asn1parse`, `dgst`, `enc`, and `verify`) should be implemented using the [mirleft](https://github.com/mirleft) libraries (tls, asn.1, nocrypto, x.509) as standalone Unix executables (using [cmdliner](http://erratique.ch/software/cmdliner)).  Plus points for drop-in replacement (full argument compatibility where applicable).  This is also applicable for other, non-security, libraries as well (e.g. [Syndic](https://github.com/Cumulus/Syndic)). Please contact the mailing-list if you'd like to work on any of these.
-
-Mentor: [Hannes Mehnert](https://github.com/hannesm) (and others)
-
-Work which has been done: [rand](https://github.com/qlai/ocaml-rand) [certify](https://github.com/yomimono/ocaml-certify) [tlsclient](https://github.com/hannesm/tlsclient) [tlstunnel](https://github.com/hannesm/tlstunnel)
-
-Difficulty: ★☆☆☆☆
-
 ### ANSI Terminal emulation
 
 Currently, a Xen console is available.  For interactive unikernels (network configuration as a terminal shell), a terminal emulation is useful.  Once this is finished, a telnet server is straightforward to implement, and we can interactively explore unikernels!!  A [recent mail thread](http://lists.xenproject.org/archives/html/mirageos-devel/2015-08/msg00095.html) already contains some advice.
+
+Status: [declarative terminal graphics library](https://github.com/pqwy/notty)
 
 Mentor: [Hannes Mehnert](https://github.com/hannesm) (and others)
 
@@ -158,6 +150,8 @@ Difficulty: ★★★☆☆
 The [Network Time Protocol (NTP)](https://en.wikipedia.org/wiki/Network_Time_Protocol) is used to synchronise clocks on the Internet.  A pure OCaml implementation of the protocol itself, as well as integration into MirageOS would benefit unikernels to not rely on dom0 for clock information.  This includes to extend the current Clock API to be able to set the current time (offset).
 
 Mentor: [Hannes Mehnert](https://github.com/hannesm)
+
+Status: Kia is working on it via [Outreachy](https://wiki.gnome.org/Outreachy/2015/DecemberMarch) at [mirage-ntp](https://github.com/matildah/mirage-ntp)
 
 Difficulty: ★★☆☆☆
 
@@ -351,3 +345,13 @@ Mentor: [Thomas Gazagnaire](https://github.com/samoht)
 Status: https://github.com/oklm-wsh/Decompress
 
 Difficulty: ★★☆☆☆
+
+### SSL Command-line utilities
+
+Basically all the utilities known from `openssl` (being it `s_client`, `s_server`, `asn1parse`, `dgst`, `enc`, and `verify`) should be implemented using the [mirleft](https://github.com/mirleft) libraries (tls, asn.1, nocrypto, x.509) as standalone Unix executables (using [cmdliner](http://erratique.ch/software/cmdliner)).  Plus points for drop-in replacement (full argument compatibility where applicable).  This is also applicable for other, non-security, libraries as well (e.g. [Syndic](https://github.com/Cumulus/Syndic)). Please contact the mailing-list if you'd like to work on any of these.
+
+Mentor: [Hannes Mehnert](https://github.com/hannesm) (and others)
+
+Work which has been done: [rand](https://github.com/qlai/ocaml-rand) [certify](https://github.com/yomimono/ocaml-certify) [tlsclient](https://github.com/hannesm/tlsclient) [tlstunnel](https://github.com/hannesm/tlstunnel)
+
+Difficulty: ★☆☆☆☆
