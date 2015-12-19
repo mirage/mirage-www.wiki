@@ -20,16 +20,6 @@ Mentor: [Hannes Mehnert](https://github.com/hannesm) (and others)
 
 Difficulty: ★★☆☆☆
 
-### Deflate (zlib) in pure OCaml
-
-Multiple pure-OCaml implementations of the `zlib` inflate algorithm already exist: for instance, in [extlib](https://github.com/ygrek/ocaml-extlib/blob/master/src/unzip.ml) or [here](http://www.elliottoti.com/code/zlib/zlib.ml.html). A pure implementation in Haskell of both inflate and deflate also exists and is available [here](https://github.com/GaloisInc/pure-zlib). What is missing is a non-blocking, streaming implementation of both inflate and deflate in pure OCaml, in a style similar to [jsonm](http://erratique.ch/software/jsonm) and [ocaml-imap](https://github.com/nojb/ocaml-imap). This is an independent project which will be useful on its own -- it will also allow to use `lzip` in the browser with `js_of_ocaml`.
-
-Mentor: [Thomas Gazagnaire](https://github.com/samoht)
-
-Status: Work-in-Progress: https://github.com/oklm-wsh/Decompress
-
-Difficulty: ★★☆☆☆
-
 ### WebIDL
 
 The modern web is becoming an application platform in addition to its
@@ -351,3 +341,13 @@ Done by Christiano Haesbaert, https://github.com/haesbaert/charrua-core and rela
 Mentor: [Richard Mortier](https://github.com/mor1)
 
 Difficulty: ★★☆☆☆ 
+
+### Deflate (zlib) in pure OCaml
+
+Multiple pure-OCaml implementations of the `zlib` inflate algorithm already exist: for instance, in [extlib](https://github.com/ygrek/ocaml-extlib/blob/master/src/unzip.ml) or [here](http://www.elliottoti.com/code/zlib/zlib.ml.html). A pure implementation in Haskell of both inflate and deflate also exists and is available [here](https://github.com/GaloisInc/pure-zlib). What is missing is a non-blocking, streaming implementation of both inflate and deflate in pure OCaml, in a style similar to [jsonm](http://erratique.ch/software/jsonm) and [ocaml-imap](https://github.com/nojb/ocaml-imap). This is an independent project which will be useful on its own -- it will also allow to use `lzip` in the browser with `js_of_ocaml`.
+
+Mentor: [Thomas Gazagnaire](https://github.com/samoht)
+
+Status: https://github.com/oklm-wsh/Decompress
+
+Difficulty: ★★☆☆☆
