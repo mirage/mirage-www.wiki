@@ -77,6 +77,14 @@ Difficulty: ★★★★☆
 
 Status : working in progress
 
+### Password based key derivation
+
+How to encrypt some private data using a human-enterable and human-memorable password?  The answer is to derive a key from a given password (because passwords are biased towards printable alphanumerical ASCII characters).  This also increases the required computational power for brute-forcing passwords, because the derivation function is computationally expensive.  More details about [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2), [spec in RFC 2898](https://tools.ietf.org/html/rfc2898#section-5.2), also [bcrypt](https://en.wikipedia.org/wiki/Bcrypt) and [scrypt](https://en.wikipedia.org/wiki/Scrypt) are of interest (best would be to implement all of them :).
+
+Mentor: [Hannes Mehnert](https://github.com/hannesm)
+
+Difficulty: ★★☆☆☆
+
 ## Storage
 
 ### Local synchronisation between Git repositories
