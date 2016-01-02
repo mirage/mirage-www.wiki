@@ -111,19 +111,19 @@ Difficulty: ★★★★☆
 
 ### Qubes FirewallVM
 
-[QubesOS][] is a desktop operating system that runs applications in different Linux VMs for added security. It also uses a separate Linux VM to implement the firewall. This VM is large and slow and runs a lot of C code. It would be interesting to replace this with a small, simple Mirage unikernel.
-
-Initial Qubes support can be found in [mirage-qubes][].
+[QubesOS][] is a desktop operating system that runs applications in different Linux VMs for added security. [mirage-firewall][] can be used to provide firewalling, routing and NAT for the application VMs.
+There are lots of ways this could be extended: see [A Unikernel Firewall for QubesOS][] for some suggestions.
 
 Mentor: [Thomas Leonard](https://github.com/talex5)
 
 Difficulty: ★★★☆☆
 
-See discussion [Unikernels and Qubes](https://groups.google.com/forum/#!topic/qubes-users/h03-1hiNMCc) on the qubes-users list.
+See also: the discussion [Unikernels and Qubes](https://groups.google.com/forum/#!topic/qubes-users/h03-1hiNMCc) on the qubes-users list.
 
 [QubesOS]: https://www.qubes-os.org/
 [mirage-qubes]: https://github.com/talex5/mirage-qubes
-
+[mirage-firewall]: https://github.com/talex5/qubes-mirage-firewall
+[A Unikernel Firewall for QubesOS]: http://roscidus.com/blog/blog/2016/01/01/a-unikernel-firewall-for-qubesos/
 
 ### HTTP Performance and Profiling Harness
 
