@@ -22,9 +22,29 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - Last call of 2015!
 
 
-#### HAPPY HOLIDAYS! ####
+#### HAPPY 2016! ####
 
-****
-#### 6 or 13 Jan ####
+#### 13 Jan ####
 - Quality and Test
+- Functoria release status
+- MirageOS hackathon status
+- LICENSE files
+- MirageOS talks at SCALEx14
 - Irmin blog posts?
+
+#### 27 Jan ####
+- Quality and Test
+
+#### 10 Feb ####
+- Quality and Test
+
+#### 24 Feb ####
+- Quality and Test
+
+#### 9 Mar ####
+- Quality and Test
+- MirageOS Hackathon this week!
+
+#### 23 Mar ####
+- Quality and Test
+- MirageOS Hackathon review
