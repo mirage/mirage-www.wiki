@@ -15,6 +15,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - LICENSE files
 - MirageOS talks at SCALEx14
 - Irmin blog posts?
+- Logging
 
 #### 27 Jan ####
 - Quality and Test
