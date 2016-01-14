@@ -1,5 +1,22 @@
 This is an area to gather suggestions for projects involving Mirage and OCaml, suitable for different skill levels.  Drop a line to <mirageos-devel@lists.xenproject.org> if you're interested in starting on one of these.
 
+## Logging
+
+Many Mirage libraries use `printf` or similar to write log messages (e.g. [mirage-net-xen][net-xen-printf]). Others (e.g. [tcpip][tcpip-console]) take a Mirage `CONSOLE` and write to that. They should be updated to use the new [Logs][] library. When combined with [mirage-logs][] this allows fine control of which messages to display at runtime, the ability to dump debug-level messages only when an error occurs, and integration with tracing.
+
+[net-xen-printf]: https://github.com/mirage/mirage-net-xen/blob/995bcf518b7c8e41e7db79050948bb7ecc1046b2/lib/frontend.ml#L106
+[Logs]: http://erratique.ch/software/logs
+[tcpip-console]: https://github.com/mirage/mirage-tcpip/blob/185172167d5ccd86e2d725eab4aa68f1d760fa2c/lib/tcpip_stack_direct.mli#L25
+[mirage-logs]: https://github.com/talex5/mirage-logs
+
+See [mirage-qubes][] for an example library that uses Logs.
+
+Note that Logs by default discards errors and warnings until configured. This may be a problem for messages generated during connect or for users not using logging. Therefore it may be best to start with debug and info level messages generated after connection (and perhaps discuss how to initialise logging sooner on the list).
+
+Mentor: [Thomas Leonard](https://github.com/talex5)
+
+Difficulty: ★☆☆☆☆
+
 ## New Libraries
 
 ### ANSI Terminal emulation
