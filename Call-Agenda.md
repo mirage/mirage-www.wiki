@@ -6,30 +6,20 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
-#### HAPPY 2016! ####
-
-#### 13 Jan ####
-- Quality and Test
-- Functoria release status
-- MirageOS hackathon status
-- LICENSE files
-- MirageOS talks at SCALEx14
-- Irmin blog posts?
-- Logging
-
-#### 27 Jan ####
+#### 3 Feb ####
 - Quality and Test
 
-#### 10 Feb ####
+#### 17 Feb ####
 - Quality and Test
 
-#### 24 Feb ####
+#### 2 Mar ####
 - Quality and Test
+- MirageOS Hackathon next week!
 
-#### 9 Mar ####
+#### 16 Mar ####
 - Quality and Test
-- MirageOS Hackathon this week!
+- MirageOS Hackathon progress
 
-#### 23 Mar ####
+#### 30 Mar ####
 - Quality and Test
 - MirageOS Hackathon review
