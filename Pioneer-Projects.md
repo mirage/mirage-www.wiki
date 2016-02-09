@@ -220,9 +220,9 @@ We have a prototype of this multi-process linking strategy, but work is needed t
 
 Mentor: [Jeremy Yallop](https://www.github.com/yallop)
 
-Mentee: Cosmin Boaca
+Mentee:
 
-Status: Work-in-Progress
+Status:
 
 Difficulty: ★★★★☆
 
