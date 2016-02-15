@@ -6,14 +6,11 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
-#### 3 Feb ####
+#### 17 Feb ####
 - Quality and Test
 - Functoria status
 - Outreachy status
 - MirageOS Hackathon status
-
-#### 17 Feb ####
-- Quality and Test
 
 #### 2 Mar ####
 - Quality and Test
