@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - Functoria status
 - Outreachy status
 - MirageOS Hackathon status
+- Persistent storage on Xen (FAT/btree/...)
 
 #### 2 Mar ####
 - Quality and Test
