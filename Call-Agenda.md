@@ -13,7 +13,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - MirageOS Hackathon next week!
   + Functoria-related projects for pioneer page?
 - GSoC / Xen
-- Basic deploy CI setup? Very helpful to have advanced notice for issues like https://github.com/mirage/mirage/pull/497 that are only noticed when deploying to e.g. EC2/Linode/etc.
+- Basic deploy CI setup? Very helpful to have advanced notice for issues like https://github.com/mirage/mirage/pull/497 that are only noticed when deploying to e.g. EC2/Linode/etc. This is untested currently for every PR.
 - Suggested solutions for https://github.com/mirage/mirage/issues/499 (pinned packages with Mirage's config.ml) for a unikernel workshop at the next SF OCaml meetup.
 
 #### 16 Mar ####
