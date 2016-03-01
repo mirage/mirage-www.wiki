@@ -12,6 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - MirageOS 2.7 released!
 - MirageOS Hackathon next week!
   + Functoria-related projects for pioneer page?
+- GSoC / Xen
 
 #### 16 Mar ####
 - Quality and Test
