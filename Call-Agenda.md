@@ -10,6 +10,10 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - Quality and Test
 - MirageOS Hackathon summary
   - Write a blog post?
+- Follow up some items from previous minutes:
+  - Unikernel install party
+  - MirageOS end-of-year review
+  - Dropping 4.01 support
 
 #### 6 Apr ####
 - Quality and Test
