@@ -8,7 +8,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 23 Mar ####
 - Quality and Test
-- MirageOS Hackathon progress
+- MirageOS Hackathon summary
+  - Write a blog post?
 
 #### 6 Apr ####
 - Quality and Test
