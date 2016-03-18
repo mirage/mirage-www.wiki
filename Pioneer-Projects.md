@@ -220,7 +220,9 @@ We have a design for an OCaml extension which combines advantages of the two app
 
 There's an [abstract with further details about the design](http://www.lpw25.net/ocaml2015-abs1.pdf), which was presented at [OCaml 2015](https://ocaml.org/meetings/ocaml/2015/).
 
-Mentor: [Jeremy Yallop](https://www.github.com/yallop)
+Mentors: [Jeremy Yallop](https://www.github.com/yallop) and [Leo White](https://www.github.com/lpw25)
+
+Mentee: Olivier Nicole
 
 Difficulty: ★★★★☆
 
