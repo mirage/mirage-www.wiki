@@ -172,14 +172,6 @@ Status: Kia is working on it via [Outreachy](https://wiki.gnome.org/Outreachy/20
 
 Difficulty: ★★☆☆☆
 
-### Simple Network Management Protocol (SNMP)
-
-To monitor unikernels, statistics should be gathered (byte throughput etc.).  The [Simple Network Management Protocol (SNMP)](https://en.wikipedia.org/wiki/Simple_Network_Management_Protocol) is an established protocol to provide such information, and additionally defines so called traps which can be triggered when the system is under heavy pressure or in an alert state.  A first prototype should hook up to [MRTG](https://en.wikipedia.org/wiki/Multi_Router_Traffic_Grapher) or to [rrdtool](https://en.wikipedia.org/wiki/RRDtool) to graph monitored data.
-
-Mentor: [Hannes Mehnert](https://github.com/hannesm)
-
-Difficulty: ★★☆☆☆
-
 ### SSH Server
 
 [SSH](https://tools.ietf.org/html/rfc4251) is a common protocol used for secure shell access to remote machines. It would be very useful to have an implementation for Mirage, enabling unikernels to provide simple, secure command-line access. An early implementation by @avsm exists at @avsm/ocaml-ssh but requires considerable updating: swapping out `ounix` for `Lwt`, removing the MPL extensions in favour of `Cstruct`, using modules in preference to objects, and a number of other items.
