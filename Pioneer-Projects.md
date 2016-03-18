@@ -80,20 +80,6 @@ Mentor: [Amir Chaudhry](https://github.com/amirmc) and
 
 Difficulty: ★★★☆☆
 
-### Bigarray parser generator
-
-[FastParsers](https://github.com/begeric/FastParsers) is a Scala parser library which uses macros to transform easy-to-write parser combinators into efficient recursive-descent backtracking parsers. The generated parsers are about 20x faster than Scala's parser combinator library even though its interface stay about the same.
-
-An OCaml equivalent that uses Cstruct under the hood to do zero-copy parsing would permit a big speed boost in Mirage's protocol stacks.
-
-Mentor: [Jeremy Yallop](https://github.com/yallop), [Anil Madhavapeddy](https://github.com/avsm/), and [Rudi Grinberg](https://github.com/rgrinberg)
-
-Mentee: [Runhang Li](https://github.com/marklrh)
-
-Difficulty: ★★★★☆
-
-Status : working in progress
-
 ## Storage
 
 ### Local synchronisation between Git repositories
@@ -210,22 +196,6 @@ Status:
 
 Difficulty: ★★★★☆
 
-## Metaprogramming
-
-### Macros for OCaml
-
-There are currently two ways of generating OCaml code from within OCaml programs: [camlp4](https://github.com/ocaml/camlp4) (and its successor, ppx), which produces untyped syntax, and [MetaOCaml](http://okmij.org/ftp/ML/MetaOCaml.html), which produces typed code.
-
-We have a design for an OCaml extension which combines advantages of the two approaches.  The system will allow users to write type MetaOCaml-style code generators that both interact cleanly with the language abstractions like modules and run entirely during compilation.  There are various applications within Mirage and more widely, including generic programming, HTML templates, foreign function interface generation and embedded DSLs.
-
-There's an [abstract with further details about the design](http://www.lpw25.net/ocaml2015-abs1.pdf), which was presented at [OCaml 2015](https://ocaml.org/meetings/ocaml/2015/).
-
-Mentors: [Jeremy Yallop](https://www.github.com/yallop) and [Leo White](https://www.github.com/lpw25)
-
-Mentee: Olivier Nicole
-
-Difficulty: ★★★★☆
-
 ## Testing
 
 ### Create a tiny VM for easy load testing
@@ -279,6 +249,38 @@ Mentor: [Amir Chaudhry](https://github.com/amirmc)
 Difficulty: ★☆☆☆☆
 
 ****
+
+## Projects in progress
+
+### Bigarray parser generator
+
+[FastParsers](https://github.com/begeric/FastParsers) is a Scala parser library which uses macros to transform easy-to-write parser combinators into efficient recursive-descent backtracking parsers. The generated parsers are about 20x faster than Scala's parser combinator library even though its interface stay about the same.
+
+An OCaml equivalent that uses Cstruct under the hood to do zero-copy parsing would permit a big speed boost in Mirage's protocol stacks.
+
+Mentor: [Jeremy Yallop](https://github.com/yallop), [Anil Madhavapeddy](https://github.com/avsm/), and [Rudi Grinberg](https://github.com/rgrinberg)
+
+Mentee: [Runhang Li](https://github.com/marklrh)
+
+Difficulty: ★★★★☆
+
+Status : working in progress
+
+### Macros for OCaml
+
+There are currently two ways of generating OCaml code from within OCaml programs: [camlp4](https://github.com/ocaml/camlp4) (and its successor, ppx), which produces untyped syntax, and [MetaOCaml](http://okmij.org/ftp/ML/MetaOCaml.html), which produces typed code.
+
+We have a design for an OCaml extension which combines advantages of the two approaches.  The system will allow users to write type MetaOCaml-style code generators that both interact cleanly with the language abstractions like modules and run entirely during compilation.  There are various applications within Mirage and more widely, including generic programming, HTML templates, foreign function interface generation and embedded DSLs.
+
+There's an [abstract with further details about the design](http://www.lpw25.net/ocaml2015-abs1.pdf), which was presented at [OCaml 2015](https://ocaml.org/meetings/ocaml/2015/).
+
+Mentors: [Jeremy Yallop](https://www.github.com/yallop) and [Leo White](https://www.github.com/lpw25)
+
+Mentee: Olivier Nicole
+
+Difficulty: ★★★★☆
+
+Status: due to start in May
 
 ## Completed projects!
 
