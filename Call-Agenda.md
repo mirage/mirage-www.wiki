@@ -8,8 +8,6 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 23 Mar ####
 
-From Canopy:
-
 - Quality
   - Bulk builds: [http://canopy.mirage.io/Posts/Bulk-build] (avsm)
   - Windows support: Appveyor now [active](http://canopy.mirage.io/Posts/ppx-core) on several repos (djs55 and others).
