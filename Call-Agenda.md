@@ -19,6 +19,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - [Purging camlp4](http://canopy.mirage.io/Posts/Nocamlp4) and [moving to ppx](http://canopy.mirage.io/Posts/ppx-core) means we drop <4.02.0 support.
   - [Xen ARM builder](http://canopy.mirage.io/Posts/Cubieboard2.md) and what to do with it.
   - Mirleft hacking: [SWIM](http://canopy.mirage.io/Posts/swim), [password key derivation](http://canopy.mirage.io/Posts/pbkdf) and of course [secure telnet](http://canopy.mirage.io/Posts/telnet). IPSec?
+  - New release(s) of the mirage command-line tool
 - Follow up some items from previous minutes:
   - Unikernel install party
   - MirageOS end-of-year review
