@@ -9,7 +9,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 23 Mar ####
 
 - Quality
-  - Bulk builds: [http://canopy.mirage.io/Posts/Bulk-build] (avsm)
+  - Bulk builds: [http://canopy.mirage.io/Posts/Bulk-build](http://canopy.mirage.io/Posts/Bulk-build) (avsm)
   - Windows support: Appveyor now [active](http://canopy.mirage.io/Posts/ppx-core) on several repos (djs55 and others).
   - Improving errors and logging: [http://canopy.mirage.io/Posts/Errors] (talex5)
   - Error reporting and logging in Functoria: not booting on EC2 right now due to [mirage-bootvar-xen#17](https://github.com/mirage/mirage-bootvar-xen/issues/17#issuecomment-198149112) -- cut urgent release?
