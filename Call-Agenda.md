@@ -8,6 +8,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 23 Mar ####
 - Quality and Test
+- Error reporting and logging in Functoria
 - MirageOS Hackathon summary
   - Write a blog post?
 - Follow up some items from previous minutes:
