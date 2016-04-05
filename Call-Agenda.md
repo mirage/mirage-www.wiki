@@ -6,24 +6,20 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
-#### 23 Mar ####
-
-- Quality
-  - Bulk builds: [http://canopy.mirage.io/Posts/Bulk-build](http://canopy.mirage.io/Posts/Bulk-build) (avsm)
-  - Windows support: Appveyor now [active](http://canopy.mirage.io/Posts/ppx-core) on several repos (djs55 and others).
-  - Improving errors and logging: [http://canopy.mirage.io/Posts/Errors](http://canopy.mirage.io/Posts/Errors) (talex5)
-  - Error reporting and logging in Functoria: not booting on EC2 right now due to [mirage-bootvar-xen#17](https://github.com/mirage/mirage-bootvar-xen/issues/17#issuecomment-198149112) -- cut urgent release?
-- MirageOS Hackathon summary
-  - [Media and stories from hackathon](http://canopy.mirage.io/Posts/Notes)
-  - [Canopy future](http://canopy.mirage.io/Posts/CanopyFuture) and the [Mirage dashboard](http://canopy.mirage.io/Posts/dashboard)
-  - [Purging camlp4](http://canopy.mirage.io/Posts/Nocamlp4) and [moving to ppx](http://canopy.mirage.io/Posts/ppx-core) means we drop <4.02.0 support.
-  - [Xen ARM builder](http://canopy.mirage.io/Posts/Cubieboard2.md) and what to do with it.
-  - Mirleft hacking: [SWIM](http://canopy.mirage.io/Posts/swim), [password key derivation](http://canopy.mirage.io/Posts/pbkdf) and of course [secure telnet](http://canopy.mirage.io/Posts/telnet). IPSec?
-  - New release(s) of the mirage command-line tool
-- Follow up some items from previous minutes:
-  - Unikernel install party
-  - MirageOS end-of-year review
-
 #### 6 Apr ####
 - Quality and Test
-- MirageOS Hackathon review
+- TODO Bytcode-only tests for each PR
+- Improving errors and logging: [http://canopy.mirage.io/Posts/Errors](http://canopy.mirage.io/Posts/Errors) (@talex5)
+   - How to merge before bitrot
+   - Adding Logs support requires changes in Functoria (https://github.com/mirage/functoria/pull/55)
+- TODO: EC2: ignore command line https://github.com/mirage/mirage/pull/497
+- mirage-skeleton now executes built unikernels (and something is broken?)
+- tcp/ip: icmp module type (@yomimono)
+- Canopy status (user-provided markdown data) -- (now with tags and feeds!?) -- make a plan to move mirage.io to canopy?
+- Dashboard status (git repo overview)
+- arm images (Dave Tucker working on Alpine-based image which may remove maintenance burden of large image)
+- camlp4: release cstruct-2.0 (ppx only)?
+- syslog reporter for logs library (@verbosemode @wiredsister)
+- Unikernel install party
+   - ideas about applications
+- MirageOS end-of-year review
