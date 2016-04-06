@@ -17,8 +17,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
    - https://github.com/mirage/mirage-dev/pull/107
    - solo5 status?
    - rumprun bitrot https://github.com/mirage/mirage/issues/524
-- missing strtod https://github.com/mirage/mirage-platform/issues/118
 - status EC2: ignore command line https://github.com/mirage/mirage/pull/497
+- missing strtod https://github.com/mirage/mirage-platform/issues/118
 - libraries
    - mirage-skeleton now executes built unikernels (and something is broken?)
    - tcp/ip: icmp module type https://github.com/mirage/mirage/pull/523 https://github.com/mirage/mirage/pull/531 https://github.com/mirage/mirage-tcpip/pull/193 https://github.com/mirage/mirage-tcpip/pull/197 (@yomimono)
