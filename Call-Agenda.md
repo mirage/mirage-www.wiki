@@ -12,6 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - Improving errors and logging: [http://canopy.mirage.io/Posts/Errors](http://canopy.mirage.io/Posts/Errors) (@talex5)
    - How to merge before bitrot
    - Adding Logs support requires changes in Functoria (https://github.com/mirage/functoria/pull/55)
+   - https://github.com/mirage/mirage-dev/pull/107
 - TODO: EC2: ignore command line https://github.com/mirage/mirage/pull/497
 - mirage-skeleton now executes built unikernels (and something is broken?)
 - tcp/ip: icmp module type (@yomimono)
