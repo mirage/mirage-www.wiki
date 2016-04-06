@@ -19,6 +19,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - Dashboard status (git repo overview)
 - arm images (Dave Tucker working on Alpine-based image which may remove maintenance burden of large image)
 - camlp4: release cstruct-2.0 (ppx only)?
+  - related: `cow.syntax` appears to have gone, is there a functional equivalent to port all that content to?
 - syslog reporter for logs library (@verbosemode @wiredsister)
 - Unikernel install party
    - ideas about applications
