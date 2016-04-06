@@ -8,20 +8,26 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 6 Apr ####
 - Quality and Test
-- TODO Bytcode-only tests for each PR
+   - bulk builds: Needs volunteer to work on nice HTML
+   - status of Bytecode-only tests for each PR
+   - any 4.03 (flambda) experience/testing?
 - Improving errors and logging: [http://canopy.mirage.io/Posts/Errors](http://canopy.mirage.io/Posts/Errors) (@talex5)
    - How to merge before bitrot
    - Adding Logs support requires changes in Functoria (https://github.com/mirage/functoria/pull/55)
    - https://github.com/mirage/mirage-dev/pull/107
-- TODO: EC2: ignore command line https://github.com/mirage/mirage/pull/497
-- mirage-skeleton now executes built unikernels (and something is broken?)
-- tcp/ip: icmp module type (@yomimono)
-- Canopy status (user-provided markdown data) -- (now with tags and feeds!?) -- make a plan to move mirage.io to canopy?
-- Dashboard status (git repo overview)
-- arm images (Dave Tucker working on Alpine-based image which may remove maintenance burden of large image)
-- camlp4: release cstruct-2.0 (ppx only)?
-  - related: `cow.syntax` appears to have gone, is there a functional equivalent to port all that content to?
-- syslog reporter for logs library (@verbosemode @wiredsister)
+   - solo5 status?
+   - rumprun bitrot https://github.com/mirage/mirage/issues/524
+- missing strtod https://github.com/mirage/mirage-platform/issues/118
+- status EC2: ignore command line https://github.com/mirage/mirage/pull/497
+- libraries
+   - mirage-skeleton now executes built unikernels (and something is broken?)
+   - tcp/ip: icmp module type https://github.com/mirage/mirage/pull/523 https://github.com/mirage/mirage/pull/531 https://github.com/mirage/mirage-tcpip/pull/193 https://github.com/mirage/mirage-tcpip/pull/197 (@yomimono)
+   - Canopy status (user-provided markdown data) -- (now with tags and feeds!?) -- make a plan to move mirage.io to canopy?
+   - Dashboard status (git repo overview)
+   - arm images (Dave Tucker working on Alpine-based image which may remove maintenance burden of large image)
+   - camlp4: release cstruct-2.0 (ppx only)?
+     - related: `cow.syntax` appears to have gone, is there a functional equivalent to port all that content to?
+   - syslog reporter for logs library (@verbosemode @wiredsister)
 - Unikernel install party
-   - ideas about applications
+   - ideas about applications: deployment matrix? EC2? home router?
 - MirageOS end-of-year review
