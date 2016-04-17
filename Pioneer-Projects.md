@@ -19,16 +19,6 @@ Difficulty: ★☆☆☆☆
 
 ## New Libraries
 
-### ANSI Terminal emulation
-
-Currently, a Xen console is available.  For interactive unikernels (network configuration as a terminal shell), a terminal emulation is useful.  Once this is finished, a telnet server is straightforward to implement, and we can interactively explore unikernels!!  A [recent mail thread](http://lists.xenproject.org/archives/html/mirageos-devel/2015-08/msg00095.html) already contains some advice.
-
-Status: [declarative terminal graphics library](https://github.com/pqwy/notty)
-
-Mentor: [Hannes Mehnert](https://github.com/hannesm) (and others)
-
-Difficulty: ★★☆☆☆
-
 ### WebIDL
 
 The modern web is becoming an application platform in addition to its
@@ -378,3 +368,14 @@ Mentor: [Hannes Mehnert](https://github.com/hannesm)
 Work which has been done: [PBKDF](https://github.com/abeaumont/ocaml-pbkdf) [SCRYPT](https://github.com/abeaumont/ocaml-scrypt-kdf)
 
 Difficulty: ★★☆☆☆
+
+### ANSI Terminal emulation
+
+Currently, a Xen console is available.  For interactive unikernels (network configuration as a terminal shell), a terminal emulation is useful.  Once this is finished, a telnet server is straightforward to implement, and we can interactively explore unikernels!!  A [recent mail thread](http://lists.xenproject.org/archives/html/mirageos-devel/2015-08/msg00095.html) already contains some advice.
+
+Status: [notty - a declarative terminal graphics library](https://github.com/pqwy/notty) ; [telnet](https://github.com/hannesm/telnet)
+
+Mentor: [Hannes Mehnert](https://github.com/hannesm) (and others)
+
+Difficulty: ★★☆☆☆
+
