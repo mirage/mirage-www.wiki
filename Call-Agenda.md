@@ -8,6 +8,33 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 20 Apr ####
 
+* Information retrieval
+
+* Quality and Test
+  - Bulk builds
+  - Bytecode-only tests status
+  - flambda 4.03 testing
+
+* Improving errors and logging
+  - Logs vs error handling support - separated and merged?
+  - Solo5 status - released :)
+  - EC2 status - STARTED https://github.com/mirage/mirage/pull/497
+
+* Missing strtod
+    - Annoying bug https://github.com/mirage/mirage-platform/issues/118
+
+* Mirage 2.8.0 release with tcp/ip
+
+* Libraries
+  - mirage-dashboard some progress. Hannes set up an account to watch Mirage-related projects on GitHub in the meantime
+  - canopy status - has language specific highlighting and RSS. Tags?
+  - ARM images for Alpine Linux status
+  - camlp4 - any remaining libraries?
+  - mirage-rump port started?
+
+* ocaml-git and irmin new release?
+
+* SSL expiration - switch to letsencrypt?
 
 #### 6 Apr ####
 - about those calls (information retrieval) http://lists.xenproject.org/archives/html/mirageos-devel/2016-04/msg00006.html
