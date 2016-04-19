@@ -35,6 +35,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - ARM images for Alpine Linux status
   - camlp4 - any remaining libraries?
   - mirage-rump port started?
+  - topkg status?
 
 * ocaml-git and irmin new release?
 
