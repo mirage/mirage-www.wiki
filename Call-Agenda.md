@@ -21,9 +21,12 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - EC2 status - STARTED https://github.com/mirage/mirage/pull/497
 
 * Missing strtod
-    - Annoying bug https://github.com/mirage/mirage-platform/issues/118
+  - Annoying bug https://github.com/mirage/mirage-platform/issues/118
 
 * Mirage 2.8.0 release with tcp/ip
+
+* Hackathon blogs
+  - Got various trip reports/blog posts from members - thanks!
 
 * Libraries
   - mirage-dashboard some progress. Hannes set up an account to watch Mirage-related projects on GitHub in the meantime
