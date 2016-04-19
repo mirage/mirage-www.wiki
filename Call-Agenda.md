@@ -24,6 +24,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - Annoying bug https://github.com/mirage/mirage-platform/issues/118
 
 * Mirage 2.8.0 release with tcp/ip
+  - possible memory iopage problem that hannes is looking into?
 
 * Hackathon blogs
   - Got various trip reports/blog posts from members - thanks!
