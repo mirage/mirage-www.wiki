@@ -6,6 +6,44 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
+#### 4 May ####
+
+**Releases:** 
+
+* Release of 2.9.0 - mirage command-line tool (improving tooling around logging)  
+  - extension of the work started by Thomas Leonard at MirageOS hackathon and Drup's comments  
+
+* mirage-net-xen releases and implications 
+
+* OCaml 4.03 porting progress and flambda tests
+
+**Updates:**   
+
+* Mirage-dashboard update:  
+  - mirage-dashboard update - now has a homepage, json and cli app. Hoping to wrap in own unikernel soon. http://rudenoise.github.io/mirage-dashboard/
+
+* Canopy: Engil worked on improving CSS, bugfixes and PR reviews
+
+* Solo5 Release - gone well?
+
+* Security
+
+**General:**  
+
+* Information retrieval  
+  - OCaml Labs wiki ocaml.io: short blog updates pointing to larger/maintained wiki pages. Not taking over mirage.io but will link to relevant ocaml-mirage related projects/updates.  
+  - mirage.io  
+  - unikernel wiki? To account for non-ocaml specific updates/projects  
+
+* Blog posts:  
+  - Hackathon blog post - Mindy - going on mirage.io? Waiting on one final post  
+  - Pre-OSCON mirage post for Hacker News... AFL? HardCaml?  
+  - HardCaml blog added to ocaml.io  
+  - blog post re. improved logging? Thomas G and Thomas L? (see below)  
+  - are we going to link to others' blog posts e.g . Arnaud http://abailly.github.io/posts/mirage-os-newbie.html  
+
+----
+
 #### 20 Apr ####
 
 * Information retrieval
