@@ -36,7 +36,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - unikernel wiki? To account for non-ocaml specific updates/projects  
 
 * Blog posts:  
-  - Hackathon blog post - Mindy - going on mirage.io? Waiting on one final post  
+  - Hackathon blog post - Mindy - PR in progress for mirage.io
   - Pre-OSCON mirage post for Hacker News... AFL? HardCaml?  
   - HardCaml blog added to ocaml.io  
   - blog post re. improved logging? Thomas G and Thomas L? (see below)  
