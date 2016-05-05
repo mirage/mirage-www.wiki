@@ -228,6 +228,14 @@ Mentor: [Hannes Mehnert](https://github.com/hannesm)
 
 Difficulty: ★★★☆☆
 
+### LetsEncrypt compliant DNS server
+
+[LetsEncrypt](https://letsencrypt.org) is a free certificate registry with an awesome CLI interface to generate TLS certificates.  It is possible to automate the generation of certificates behind a library so that any Mirage service can obtain TLS without requiring human generation.  See [the notes](http://canopy.mirage.io/Wiki/Letsencrypt) on how mirage.io's certificate was generated for more information.
+
+Mentor: [Anil Madhavapeddy](http://anil.recoil.org)
+
+Difficulty: ★★★☆☆
+
 ## Documentation and Outreach
 
 ### Screencasts
@@ -378,4 +386,3 @@ Status: [notty - a declarative terminal graphics library](https://github.com/pqw
 Mentor: [Hannes Mehnert](https://github.com/hannesm) (and others)
 
 Difficulty: ★★☆☆☆
-
