@@ -25,6 +25,11 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 **Logging support**
 * small wiki page with examples/details about features? Thomas L
 
+**MirageOS 3.0**
+* breaking all the APIs
+* logging and error reporting - is this sufficient?
+* schedule? release engineer? press release via xenproject/LF?
+
 **Future hacking evening**
 * pick a driver/document and understand/add tests to it
 * Code review - combined with a hacking evening - during June when Daniel is visiting Cambridge?
