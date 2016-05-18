@@ -11,7 +11,7 @@ Many Mirage libraries use `printf` or similar to write log messages (e.g. [mirag
 
 See [mirage-qubes][] for an example library that uses Logs.
 
-Note that Logs by default discards errors and warnings until configured. This may be a problem for messages generated during connect or for users not using logging. Therefore it may be best to start with debug and info level messages generated after connection (and perhaps discuss how to initialise logging sooner on the list).
+Note that Logs by default discards errors and warnings until configured. This may be a problem for users not using the mirage tool (which now enables logging automatically by default). Therefore it may be best to start with debug and info level messages generated after connection.
 
 Mentor: [Thomas Leonard](https://github.com/talex5)
 
