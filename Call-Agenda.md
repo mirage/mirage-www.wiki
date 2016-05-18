@@ -6,6 +6,39 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------ 
 
+#### 18 May ####
+
+**Reproducible Builds**
+* Hannes' suggestion: https://reproducible-builds.org/who/  
+  - experiments validating that we generate reproducible virtual machine images  
+  - website: https://mirage.io/wiki/reproducible  
+  - MirageOS and QubesOS integration -> ppx_sexp_conv removal -> updated to support 4.03  
+
+**Mirage Dashboard**  
+* Handling lwt exceptions  
+  - example/tutorial (Joel had trouble finding one)  
+
+**MirageOS security advisory**
+* upgrade to mirage-net-xen>=1.4.2  
+  Anything further to add?
+
+**Logging support**
+* small wiki page with examples/details about features? Thomas L
+
+**Future hacking evening**
+* pick a driver/document and understand/add tests to it
+* Code review - combined with a hacking evening - during June when Daniel is visiting Cambridge?
+
+**4.03 flambda testing?**
+* Shell issue https://github.com/ocaml/opam/issues/2255
+
+**topckg beta**
+* testing and thoughts?
+
+**Outreachy**
+* starting from 30th May so will have some more blog posts soon
+
+
 #### 4 May ####
 
 **Releases:** 
