@@ -29,6 +29,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * breaking all the APIs
 * logging and error reporting - is this sufficient?
 * schedule? release engineer? press release via xenproject/LF?
+* via @samoht https://github.com/pulls?page=1&q=is%3Aopen+is%3Apr+user%3Amirage+sort%3Acreated-asc https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Amirage+sort%3Acreated-asc
 
 **Future hacking evening**
 * pick a driver/document and understand/add tests to it
