@@ -32,11 +32,11 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 **4.03 flambda testing?**
 * Shell issue https://github.com/ocaml/opam/issues/2255
 
-**topckg beta**
+**topkg beta**
 * testing and thoughts?
 
 **Outreachy**
-* starting from 30th May so will have some more blog posts soon
+* starting from 23rd May so will have some more blog posts soon
 
 
 #### 4 May ####
