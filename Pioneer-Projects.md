@@ -206,6 +206,20 @@ Mentor: [Anil Madhavapeddy](https://github.com/avsm)
 Difficulty: ★★★☆☆
 
 
+### Testing Parsers with AFL
+
+[Stephen Dolan](https://github.com/stedolan) released a fork of the OCaml version 4.02.3 compiler with support for [American Fuzzy Lop](http://lcamtuf.coredump.cx/afl/).  (It's available in opam with `opam install 4.02.3+afl`.)   It would be very useful to test the various parsers in use throughout MirageOS libraries with AFL.  For an example of what this work is like, see [a post on finding and fixing a bug in mirage-net-pcap](http://canopy.mirage.io/Posts/Fuzzing).  Some particularly interesting parsers include:
+
+* [ocaml-dns](https://github.com/mirage/ocaml-dns)
+* [charrua-core](https://github.com/haesbaert/charrua-core)
+* [cohttp](http://github.com/mirage/cohttp)
+
+...in addition to the parsers in [the tcpip library](https://github.com/mirage/mirage-tcpip).
+
+Mentor: [Mindy Preston](https://github.com/yomimono)
+
+Difficulty: ★★☆☆☆
+
 ### Fuzz testing Xen with Mirage
 
 We would like to use the Mirage/Xen libraries to fuzz test all levels of a typical cloud toolstack. Mirage has low-level bindings for Xen hypercalls, mid-level bindings for domain management, and high-level bindings to XCP for cluster management. This project would build a QuickCheck-style fuzzing mechanism that would perform millions of random operations against a real cluster, and identify bugs with useful backtraces.
