@@ -9,6 +9,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 * Quality and Test
   - Docker container builds: OPAM2 and DataKit
+  - Twiopam WIP for tracking releases
 
 * Mirage 3.0 - breaking APIs
   - `V1` and `V1_LWT` module renaming
