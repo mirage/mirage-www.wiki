@@ -5,6 +5,40 @@ https://mirage.io/wiki/#Weeklycallsandreleasenotes
 Calls are open to all and announced on the [mailing list](http://lists.xenproject.org/cgi-bin/mailman/listinfo/mirageos-devel). Dates listed here should be considered provisional.
 
 ------ 
+#### 1 June ####
+
+* Quality and Test
+
+* Mirage 3.0 - breaking APIs
+  - `V1` and `V1_LWT` module renaming
+  - `error` types with Result.result
+  - break up `mirage-types` into a package-per-module type
+  - API changes: include multiple versions of an API in 'mirage-types'
+  - changes to semantics of functions in low-level module type defs
+
+* Solo5 - structure of mirage-platform
+  - https://github.com/mato/ocaml-freestanding
+
+* 4.03 flambda testing
+
+* Pioneer Projects/Outreachy
+  - Outreachy starting this week
+  - Theo working on logging
+
+* Releases
+  - topkg
+  - bos
+  - fpath
+  - tyxml
+
+* Updates
+  - rresult
+  - fmt
+  - logs
+
+* MirageOS Hackathon
+  - Cambridge, mid June
+  - 20ish people
 
 #### 18 May ####
 
