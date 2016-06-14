@@ -23,7 +23,7 @@ Mirage 3.0
 Solo5   
 * ocaml-freestanding
 * sync up with OPAM 2.0 plans
-* Upcoming combined blog post: "porting mirage to a new platform"
+* Upcoming combined blog post: "porting mirage to a new platform" - to time with MirageOS hackathon in July?
 
 4.03 flambda testing   
 * Upcoming steps/docs from thomasg?
