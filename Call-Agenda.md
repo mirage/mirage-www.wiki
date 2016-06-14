@@ -5,6 +5,36 @@ https://mirage.io/wiki/#Weeklycallsandreleasenotes
 Calls are open to all and announced on the [mailing list](http://lists.xenproject.org/cgi-bin/mailman/listinfo/mirageos-devel). Dates listed here should be considered provisional.
 
 ------ 
+#### 15 June ####
+
+Quality and Test   
+* Docker containers
+* Datakit prototype progress
+* Windows support https://github.com/fdopen/opam-repository-mingw/   
+  native mirage on Windows is now quite easy - CI via datakit in long term
+* TWiOPAM: changelogs, integrate into Dashboard, Canopy
+
+Mirage 3.0   
+* mirage minor release that places upper bounds on packages during the OPAM install, and then work on breaking up the mirage-types into the new revisions.
+* release manager?
+* mirage-types - implement 2 versions of an interface simultaneously?
+* Split API definitions out from mirage/mirage repo and depend on mirage-block and mirage-flow
+
+Solo5   
+* ocaml-freestanding
+* sync up with OPAM 2.0 plans
+* Upcoming combined blog post: "porting mirage to a new platform"
+
+4.03 flambda testing   
+* Upcoming steps/docs from thomasg?
+
+Hackathon   
+* Doodle favours the day of Friday 15th July
+* Booking venue this week - will post to mailing list
+
+Outreachy  
+
+
 #### 1 June ####
 
 * Quality and Test
