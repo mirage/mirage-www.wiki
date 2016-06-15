@@ -29,7 +29,7 @@ Solo5
 * Upcoming steps/docs from thomasg?
 
 Hackathon   
-* Doodle favours the day of Friday 15th July (closely followed by Thursday and Wednesday). Thoughts?
+* Doodle favours the day of Friday 15th July (closely followed by Thursday and Wednesday). Thoughts on having a 2 day hackathon?
 * Booking venue this week - will post to mailing list
 
 Outreachy  
