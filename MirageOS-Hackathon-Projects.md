@@ -14,12 +14,11 @@ Please add details of any projects you would like to work on during the hackatho
 
 **Schedule for hackathon day/evening:**
 
-9am start - 11pm finish
 Richard King room at Darwin College
-
-Tea, coffee, biscuits and snacks mid morning
-Lunch through the servery
-More tea, coffee, biscuits and snacks mid afternoon
-Dinner plans are open-ended...
+* 9am start - 11pm finish
+* Tea, coffee, biscuits and snacks mid morning
+* Lunch through the servery
+* More tea, coffee, biscuits and snacks mid afternoon
+* Dinner plans are open-ended...
 
 
