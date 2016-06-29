@@ -36,11 +36,13 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * Pioneer Projects - up to date, can we add some relevant projects there?
 * Projects being worked on for event: 
   - Solo5/unikernel/Mirage integration
+  - NickB would like to work on uboot+ocaml+mirage for the Pine64
+  - Qi Li - might demo his unikernel with tls for ARM cubietruck
   - Lots of Docker-related projects:
     - Dave wants to work on VPNkit/Windows/Mirage via a new Lwt engine that is Windows friendly
     - ThomasG/L and the interns and Anil will continue to make progress on the CI system, tailored for Mirage
     - IanC has been helping retire mirage-xen-arm-builder in favour of an Alpine/Moby-based ARM distro, which now works on the Cubieboards.
-  - NickB would like to work on uboot+ocaml+mirage for the Pine64
+  
 
 **Outreachy**
 * how's syslog?
