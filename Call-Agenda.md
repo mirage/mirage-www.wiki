@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 **Mirage 3.0**
 * numerous breaking changes merged since last call 
+* implemented but yet to merge: removing CLOCK in favor of PCLOCK/MCLOCK
 * some desired features still up in the air -- it's not clear (to yomimono, anyway) how to implement them
   - specification of version numbers for dependencies
   - removing the need to invoke opam from the mirage front-end tool
