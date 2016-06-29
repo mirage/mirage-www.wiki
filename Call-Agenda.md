@@ -14,9 +14,6 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 **Solo5**
 * on track?
 
-**Canopy**
-* still down :(
-
 **Hackathon**
 * Weds 13th July, 25 people signed up for day - please sign up if you haven't yet
 * Demos for event itself?
