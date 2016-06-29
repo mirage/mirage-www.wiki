@@ -11,12 +11,19 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 **Mirage 3.0**
 * numerous breaking changes merged since last call 
-* some desired features still up in the air
+* some desired features still up in the air -- it's not clear (to yomimono, anyway) how to implement them
   - specification of version numbers for dependencies
   - removing the need to invoke opam from the mirage front-end tool
+  - get entropy (and seed randomness) *once*
+* some features may or may not be a good idea
+  - pulling the source of ultimate truth on APIs out of `mirage/mirage` and into implementation libraries
 * some features have a clear path, but aren't yet implemented
   - result types and pp's instead of polyvars and unprintable error types
   - the resultant log changes
+  - efficiency improvements like `read_into` for input functions
+  - removing unneeded dependencies (CLOCK, CONSOLE, id)
+* some metaissues
+  - it's difficult to do large breaking changes, which some items above are attempts to address
 
 **Solo5**
 * on track?
