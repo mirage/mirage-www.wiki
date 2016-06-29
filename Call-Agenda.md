@@ -16,6 +16,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - specification of version numbers for dependencies
   - removing the need to invoke opam from the mirage front-end tool
   - get entropy (and seed randomness) *once*
+  - related: random interface (proposal [here](https://github.com/mirage/mirage/pull/551))
 * some features may or may not be a good idea
   - pulling the source of ultimate truth on APIs out of `mirage/mirage` and into implementation libraries
 * some features have a clear path, but aren't yet implemented
