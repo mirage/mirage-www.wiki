@@ -5,6 +5,32 @@ Notes from previous calls are at http://canopy.mirage.io/irclogs
 Calls are open to all and announced on the [mailing list](http://lists.xenproject.org/cgi-bin/mailman/listinfo/mirageos-devel). Dates listed here should be considered provisional.
 
 ------ 
+#### 29 June ####
+
+**Quality and Test**
+
+**Mirage 3.0**
+
+**Solo5**
+* on track?
+
+**Canopy**
+* still down :(
+
+**Hackathon**
+* Weds 13th July, 25 people signed up for day - please sign up if you haven't yet
+* Demos for event itself?
+* Pioneer Projects - up to date, can we add some relevant projects there?
+* Projects being worked on for event: 
+  - Solo5/unikernel/Mirage integration
+  - Lots of Docker-related projects:
+    - Dave wants to work on VPNkit/Windows/Mirage via a new Lwt engine that is Windows friendly
+    - ThomasG/L and the interns and me will continue to make progress on the CI system, tailored for Mirage
+    - IanC has been helping retire mirage-xen-arm-builder in favour of an Alpine/Moby-based ARM distro, which now works on the Cubieboards.
+
+**Outreachy**
+* how's syslog?
+
 #### 15 June ####
 
 Quality and Test   
