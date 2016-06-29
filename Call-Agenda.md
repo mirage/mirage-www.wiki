@@ -15,8 +15,6 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * some desired features still up in the air -- it's not clear (to yomimono, anyway) how to implement them
   - specification of version numbers for dependencies
   - removing the need to invoke opam from the mirage front-end tool
-  - get entropy (and seed randomness) *once*
-  - related: random interface (proposal [here](https://github.com/mirage/mirage/pull/551))
 * some features may or may not be a good idea
   - pulling the source of ultimate truth on APIs out of `mirage/mirage` and into implementation libraries
 * some features have a clear path, but aren't yet implemented
@@ -24,6 +22,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - the resultant log changes
   - efficiency improvements like `read_into` for input functions
   - removing unneeded dependencies (CLOCK, CONSOLE, id)
+  - get entropy (and seed randomness) *once* (related: random interface (proposal [here](https://github.com/mirage/mirage/pull/551)))
 * some metaissues
   - it's difficult to do large breaking changes, which some items above are attempts to address
 
