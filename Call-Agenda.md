@@ -10,6 +10,13 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 **Quality and Test**
 
 **Mirage 3.0**
+* numerous breaking changes merged since last call 
+* some desired features still up in the air
+  - specification of version numbers for dependencies
+  - removing the need to invoke opam from the mirage front-end tool
+* some features have a clear path, but aren't yet implemented
+  - result types and pp's instead of polyvars and unprintable error types
+  - the resultant log changes
 
 **Solo5**
 * on track?
