@@ -13,3 +13,13 @@ Please add details of any projects you would like to work on during the hackatho
   * IanC has been helping retire mirage-xen-arm-builder in favour of an Alpine/Moby-based ARM distro, which now works on the Cubieboards.
 
 **Schedule for hackathon day/evening:**
+
+9am start - 11pm finish
+Richard King room at Darwin College
+
+Tea, coffee, biscuits and snacks mid morning
+Lunch through the servery
+More tea, coffee, biscuits and snacks mid afternoon
+Dinner plans are open-ended...
+
+
