@@ -1,4 +1,7 @@
-This is an area to gather suggestions for projects involving Mirage and OCaml, suitable for different skill levels.  Drop a line to <mirageos-devel@lists.xenproject.org> if you're interested in starting on one of these.
+This is an area to gather suggestions for projects involving MirageOS and OCaml, suitable for different skill levels.
+The intent is that these are projects with well-defined boundaries, a mentor, and which someone could contribute to without getting overwhelmed in dependencies or wider systems.
+
+Drop a line to <mirageos-devel@lists.xenproject.org> if you're interested in starting on one of these.
 
 ## Logging
 
