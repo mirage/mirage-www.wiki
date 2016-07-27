@@ -12,9 +12,9 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 **Quality and Test**
 
 **Mirage 3.0**
+* ocamlfind predicates; support for stuff like https://github.com/pqwy/mirage-os-shim
 * tracking issue should be up by the meeting, or shortly after
 * solo5 merged!! good job, everyone!
-* ocamlfind predicates; support for stuff like https://github.com/pqwy/mirage-os-shim
 
 **Hackathon Recap**
 * what's ongoing and needs attention?
