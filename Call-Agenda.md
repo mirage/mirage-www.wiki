@@ -22,6 +22,9 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 **Library tracking**
 * [TWiOPAM](https://github.com/avsm/twiopam) (This Week in OPAM) is working better now and publishing [Gists](https://gist.github.com/bactrian)
 
+**Mirage.io updates/improvements**
+* Added a few points that could be tackled: https://github.com/mirage/mirage/issues/569 
+
 ------ 
 #### 29 June ####
 
