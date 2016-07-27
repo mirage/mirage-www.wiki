@@ -9,6 +9,15 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 ------
 #### 27 July ####
 
+**Quality and Test**
+
+**Mirage 3.0**
+* tracking issue should be up by the meeting, or shortly after
+* solo5 merged!! good job, everyone!
+
+**Hackathon Recap**
+* what's ongoing and needs attention?
+
 ------ 
 #### 29 June ####
 
