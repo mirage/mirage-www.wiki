@@ -19,6 +19,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 **Hackathon Recap**
 * what's ongoing and needs attention?
+* PCLOCK / MCLOCK DEVICE + merge
 
 **Library tracking**
 * [TWiOPAM](https://github.com/avsm/twiopam) (This Week in OPAM) is working better now and publishing [Gists](https://gist.github.com/bactrian)
