@@ -166,9 +166,9 @@ Bindings to C code written using [ctypes](https://www.github.com/ocamllabs/ocaml
 
 Mentor: [Jeremy Yallop](https://www.github.com/yallop)
 
-Mentee: [Kenneth Adam Miller](https://github.com/KennethAdamMiller)
+Mentee:
 
-Status: Work-in-Progress
+Status: 
 
 Difficulty: ★★★☆☆
 
@@ -292,7 +292,7 @@ Mentee: Olivier Nicole
 
 Difficulty: ★★★★☆
 
-Status: due to start in May
+Status: working in progress
 
 ## Completed projects!
 
