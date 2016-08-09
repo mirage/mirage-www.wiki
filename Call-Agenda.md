@@ -7,6 +7,19 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### NEWS 2016-07-13: Hannes suggests to use https://wiki.debian.org/MeetBot for future meetings
 
 ------
+#### 10 August ####
+
+**Quality and Test**
+
+**Mirage 3.0**
+* Solo5/mirage-www
+
+**Library Tracking**
+* [TWiOPAM](https://github.com/avsm/twiopam)
+
+**Mirage.io Updates**
+* mirage.io letsencrypt certificate - automate this via ACME?
+
 #### 27 July ####
 
 **Quality and Test**
