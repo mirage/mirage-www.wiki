@@ -9,11 +9,23 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 ------
 #### 24 August ####
 
-**Pioneer Project Propositions**
+**Mirage 3.0**  
+* items for consideration: https://github.com/mirage/mirage/issues/571
+
+**Solo5**   
+* Wishlist for Mirage 3.0 - where best to put these?
+
+**Pioneer Projects**  
+
+* Placement and details: 
+  - Move wiki content to canopy/other page that is easier to see? https://github.com/mirage/mirage/issues/569#issuecomment-235851380. @engil looking at some canopy updates relating to ICFP liveblogging in next few weeks - could add these features too (`wanted`, `in progress` or similar)
+  - Move projects to issue trackers and track them that way?
+
+Propositions for new projects from @drup:   
 * Unikernel gallery:
-  - js_of_ocaml + Functoria
-* High level devices: Flexible API to cover all use cases for high level tasks 
-Some suggestions for specific levels include:
+  - js_of_ocaml + Functoria  
+* High level devices: Flexible API to cover all use cases for high level tasks   
+Some suggestions for specific levels include:  
   - deprecate mirage-seal
   - DNS server
   - syslogd device
