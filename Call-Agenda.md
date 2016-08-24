@@ -9,6 +9,15 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 ------
 #### 24 August ####
 
+**Pioneer Project Propositions**
+* Unikernel gallery:
+  - js_of_ocaml + Functoria
+* High level devices: Flexible API to cover all use cases for high level tasks 
+Some suggestions for specific levels include:
+  - deprecate mirage-seal
+  - DNS server
+  - syslogd device
+
 
 ----
 #### 10 August ####
