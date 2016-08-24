@@ -10,7 +10,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 24 August ####
 
 
-
+----
 #### 10 August ####
 
 **Quality and Test**
@@ -24,6 +24,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 **Mirage.io Updates**
 * mirage.io letsencrypt certificate - automate this via ACME?
 
+----
 #### 27 July ####
 
 **Quality and Test**
