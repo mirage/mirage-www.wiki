@@ -13,7 +13,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * items for consideration: https://github.com/mirage/mirage/issues/571
 
 **Solo5**   
-* Wishlist for Mirage 3.0 - where best to put these?
+* Wishlist for Mirage 3.0 - where best to put these? Add to above issue?
 
 **Pioneer Projects**  
 
