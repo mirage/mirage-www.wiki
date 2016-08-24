@@ -33,7 +33,7 @@ Some suggestions for specific levels include:
   - DNS server
   - syslogd device
 
-**General management/tracking of projects** @GemmaG 
+**General management/tracking of projects** @GemmaG   
 Difficult to follow which issues are most important/short term/longer term - Could use labels, assignees and milestones more effectively. See very very initial/basic example of how I'm going to start tracking OCaml Labs projects: https://github.com/ocamllabs/Projects/issues
 
 Will be easier to surface easy skill-level tasks for others in community to work on etc.
