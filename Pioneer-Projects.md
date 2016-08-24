@@ -1,4 +1,4 @@
-## NEWS: moved to https://canopy.mirage.io/Projects ([active ones](http://canopy.mirage.io/tags/active%20project)
+## NEWS: moved to https://canopy.mirage.io/Projects ([active ones](http://canopy.mirage.io/tags/active%20project))
 
 This is an area to gather suggestions for projects involving MirageOS and OCaml, suitable for different skill levels.
 The intent is that these are projects with well-defined boundaries, a mentor, and which someone could contribute to without getting overwhelmed in dependencies or wider systems.
