@@ -38,6 +38,10 @@ Difficult to follow which issues are most important/short term/longer term - Cou
 
 Will be easier to surface easy skill-level tasks for others in community to work on etc.
 
+**ICFP**
+* Not Mirage-specific, but anyone heading to ICFP/OCaml Workshop/ML etc etc might want to add info to this very large schedule (WIP) spreadsheet so we can all make sure we meet up/help eachother where we can with talks/workshops https://github.com/ocamllabs/Projects/issues/9
+
+
 ----
 #### 10 August ####
 
