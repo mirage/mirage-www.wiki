@@ -40,6 +40,8 @@ Will be easier to surface easy skill-level tasks for others in community to work
 
 **ICFP**
 * Not Mirage-specific, but anyone heading to ICFP/OCaml Workshop/ML etc etc might want to add info to this very large schedule (WIP) spreadsheet so we can all make sure we meet up/help eachother where we can with talks/workshops https://github.com/ocamllabs/Projects/issues/9 @sgrove
+* Mirage meet at ICFP!
+* Beginners tutorial for those interested... perhaps during OCaml workshop/CUFP sometime...
 
 
 ----
