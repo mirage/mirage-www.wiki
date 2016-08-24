@@ -12,7 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 **Mirage 3.0**  
 * items for consideration: https://github.com/mirage/mirage/issues/571
 
-**Solo5**   
+**Solo5** @DJWillia @mato
 * Wishlist for Mirage 3.0 - where best to put these? Add to above issue?
 
 **Library tracker**
@@ -39,7 +39,7 @@ Difficult to follow which issues are most important/short term/longer term - Cou
 Will be easier to surface easy skill-level tasks for others in community to work on etc.
 
 **ICFP**
-* Not Mirage-specific, but anyone heading to ICFP/OCaml Workshop/ML etc etc might want to add info to this very large schedule (WIP) spreadsheet so we can all make sure we meet up/help eachother where we can with talks/workshops https://github.com/ocamllabs/Projects/issues/9
+* Not Mirage-specific, but anyone heading to ICFP/OCaml Workshop/ML etc etc might want to add info to this very large schedule (WIP) spreadsheet so we can all make sure we meet up/help eachother where we can with talks/workshops https://github.com/ocamllabs/Projects/issues/9 @sgrove
 
 
 ----
