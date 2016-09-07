@@ -14,6 +14,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * items for consideration: https://github.com/mirage/mirage/issues/571 
 * versioning of library dependencies - can someone work on this? https://github.com/mirage/mirage/issues/499
 * tracking contributors - updated TROVE list to get stats
+* rethinking runtime information passing?
 
 **Solo5**
 * Solo5 tasks relevant for Mirage 3.0: https://github.com/Solo5/solo5/issues/82
