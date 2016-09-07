@@ -36,6 +36,8 @@ Some suggestions for specific levels include:
     - DNS server
     - syslogd device
 
+**Canopy use at ICFP**
+* Features/elements we need for liveblogging/using Canopy during ICFP
 
 **Library Tracker**
 
