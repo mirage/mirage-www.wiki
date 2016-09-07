@@ -22,8 +22,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 **Pioneer Projects**
 * Thanks for moving them over to Canopy, Hannes! (they are now here http://canopy.mirage.io/Projects)
 * Can everyone check any projects that they are mentoring to ensure they are up to date if not?
-* Can someone check tags? I used [active project](http://canopy.mirage.io/tags/active%20project), [head wanted](http://canopy.mirage.io/tags/head%20wanted) for open ones, [project done](http://canopy.mirage.io/tags/project%20done) for finished ones
-* Do we need more metadata in there?  atm the `author` is either the person proposing/mentoring that project or the person doing that project, clearly we should record both.  I removed `Difficulty`.
+* Can someone check tags? I used [active project](http://canopy.mirage.io/tags/active%20project), [head wanted](http://canopy.mirage.io/tags/head%20wanted) for open ones, [project done](http://canopy.mirage.io/tags/project%20done) for finished ones.  I also grouped some (like interfacing C and Irmin) which should be ungrouped and each subproject should have a slightly longer description.
+* Do we need more metadata in there?  atm the `author` is either the person proposing/mentoring that project or the person doing that project, clearly we should record both.  I removed `Difficulty`. See https://github.com/Engil/Canopy/issues/60 for feature requests
 * Time to add newly proposed projects? 
 Propositions for new projects from @drup:   
   * Unikernel gallery:
