@@ -7,6 +7,36 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### NEWS 2016-07-13: Hannes suggests to use https://wiki.debian.org/MeetBot for future meetings
 
 ------
+#### 7 September ####
+
+**Mirage 3.0**
+* Late Sep release... 
+* items for consideration: https://github.com/mirage/mirage/issues/571 
+* versioning of library dependencies - can someone work on this? https://github.com/mirage/mirage/issues/499
+* tracking contributors - updated TROVE list to get stats
+
+**Solo5**
+* Solo5 tasks relevant for Mirage 3.0: https://github.com/Solo5/solo5/issues/82
+* @djwillia: Upcoming blog post about UKVM mentioning Solo5? Demonstrating how easy it is to add new backends with Mirage 3.0...
+
+**Pioneer Projects**
+* Thanks for moving them over to Canopy, Hannes!
+* Can everyone check any projects that they are mentoring to ensure they are up to date if not?
+* Time to add newly proposed projects? 
+Propositions for new projects from @drup:   
+  * Unikernel gallery:
+    - js_of_ocaml + Functoria  
+  * High level devices: Flexible API to cover all use cases for high level tasks   
+Some suggestions for specific levels include:  
+    - deprecate mirage-seal
+    - DNS server
+    - syslogd device
+
+
+**Library Tracker**
+
+----
+
 #### 24 August ####
 
 **Mirage 3.0**  
@@ -16,7 +46,6 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * Wishlist for Mirage 3.0 - where best to put these? Add to above issue?
 
 **Library tracker**
-* https://github.com/mirage/mirage/issues/570
 
 **Pioneer Projects**  
 
