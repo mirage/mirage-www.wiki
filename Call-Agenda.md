@@ -12,9 +12,11 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - MirageOS 3 API changes:
   - error handling
   - standardise on rresult?
-  - hannes notes: result in mirage-types, define polyvar of error at top level (outside the module types) including a pp_error; rresult in implementation libraries
+  - hannes notes: `result` in mirage-types, define polyvar of error at top level (outside the module types) including a `pp_error`; `rresult` good for implementation libraries
   - device connect
 - Mirage-dev status
+  - 32bit testing anyone (on ARM)?  Travis scripts using a 32bit compiler?
+
 
 #### 7 September ####
 
