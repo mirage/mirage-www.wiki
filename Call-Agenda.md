@@ -14,6 +14,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - error handling
   - standardise on rresult?
   - hannes notes: `result` in mirage-types, define polyvar of error at top level (outside the module types) including a `pp_error`; `rresult` good for implementation libraries
+     - yomimono: would be great to see proposals for specific polyvars there from someone who's used this style in a similarly general context
   - device connect
 - Mirage-dev status
   - 32bit testing anyone (on ARM)?  Travis scripts using a 32bit compiler?
