@@ -18,6 +18,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - Mirage-dev status
   - 32bit testing anyone (on ARM)?  Travis scripts using a 32bit compiler?
   - anyone already using 4.04?
+    - (plan as yomimono understands it is to move support from 4.02/4.03 to 4.03/4.04 when 4.04 is released; it would be great to shake the bugs out early)
 
 
 #### 7 September ####
