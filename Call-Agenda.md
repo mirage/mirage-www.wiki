@@ -16,7 +16,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - device connect
 - Mirage-dev status
   - 32bit testing anyone (on ARM)?  Travis scripts using a 32bit compiler?
-
+  - anyone already using 4.04?
 
 #### 7 September ####
 
