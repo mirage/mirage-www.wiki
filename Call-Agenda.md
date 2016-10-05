@@ -9,6 +9,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 ------
 #### 5 October ####
 
+- Update on MirageOS announcement activity
 - MirageOS 3 API changes:
   - error handling
   - standardise on rresult?
@@ -17,7 +18,6 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - Mirage-dev status
   - 32bit testing anyone (on ARM)?  Travis scripts using a 32bit compiler?
   - anyone already using 4.04?
-- Update on MirageOS announcement activity
 
 
 #### 7 September ####
