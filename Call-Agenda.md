@@ -12,6 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - MirageOS 3 API changes:
   - error handling
   - standardise on rresult?
+  - hannes notes: use result in mirage-types, define polyvar of error outside the module types (thus at top level), and provide a pp_error in the same go (yes, a piece of code in mirage-types to not duplicate pp_errors): ``type network_error = [ `Unknown of string | `Unimplemented | `Disconnected ] val pp_error : Format.formatter -> network_error -> unit``
   - device connect
 - Mirage-dev status
 
