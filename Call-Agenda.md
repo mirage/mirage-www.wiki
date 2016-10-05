@@ -7,6 +7,14 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### NEWS 2016-07-13: Hannes suggests to use https://wiki.debian.org/MeetBot for future meetings
 
 ------
+#### 5 October ####
+
+- MirageOS 3 API changes:
+  - error handling
+  - standardise on rresult?
+  - device connect
+- Mirage-dev status
+
 #### 7 September ####
 
 **Mirage 3.0**
