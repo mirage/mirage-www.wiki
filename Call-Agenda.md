@@ -15,6 +15,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * MirageOS 3 API
   - fruitful mailing list conversation on errors: https://lists.xenproject.org/archives/html/mirageos-devel/2016-10/threads.html#00072
   - in the absence of other concrete proposals @yomimono will add to @hannesm's PRs for network-error & attempt to make a usable package set this week
+  - hannesm: some more thinking regarding exact/open/closed variants, also private comes to mind, see https://lists.xenproject.org/archives/html/mirageos-devel/2015-02/msg00063.html (I recently added `>` to functions [here](https://github.com/hannesm/conex/commit/c4c7d327e43adf05b7ab4d93e6709b16e05b51f8), then `>>=` worked again)
+  - hannesm: `DEVICE` lifecycle, esp. who calls `disconnect`? switch to Lwt_switch? see [ml](https://lists.xenproject.org/archives/html/mirageos-devel/2016-10/msg00026.html)
 * MirageOS 3 targets
   - FreeBSD support via bhyve is coming along great thanks to @mato, @hannes, and @ricarkol's hard work
   - QubesOS currently stalled as @yomimono is distracted
