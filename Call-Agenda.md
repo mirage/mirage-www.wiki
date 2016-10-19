@@ -12,6 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 * Community
   - please fill in the [anonymous google form](https://goo.gl/forms/N62k7u1aRpHNwLCt2) with your feedback on the mirage call/catchup and general mirage issues. It will be closed on Monday 24th October. (from GemmaG)
+* compilers to target for MirageOS 3
 * MirageOS 3 API
   - fruitful mailing list conversation on errors: https://lists.xenproject.org/archives/html/mirageos-devel/2016-10/threads.html#00072
   - in the absence of other concrete proposals @yomimono will add to @hannesm's PRs for network-error & attempt to make a usable package set this week
