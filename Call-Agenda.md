@@ -15,6 +15,9 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * MirageOS 3 API
   - fruitful mailing list conversation on errors: https://lists.xenproject.org/archives/html/mirageos-devel/2016-10/threads.html#00072
   - in the absence of other concrete proposals @yomimono will add to @hannesm's PRs for network-error & attempt to make a usable package set this week
+* MirageOS 3 targets
+  - FreeBSD support via bhyve is coming along great thanks to @mato, @hannes, and @ricarkol's hard work
+  - QubesOS currently stalled as @yomimono is distracted
 
 #### 5 October ####
 
