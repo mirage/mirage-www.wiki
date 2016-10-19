@@ -7,6 +7,12 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### NEWS 2016-07-13: Hannes suggests to use https://wiki.debian.org/MeetBot for future meetings
 
 ------
+
+#### 19 October ####
+
+* Community
+  - please fill in the [anonymous google form](https://goo.gl/forms/N62k7u1aRpHNwLCt2) with your feedback on the mirage call/catchup and general mirage issues. It will be closed on Monday 24th October. (from GemmaG)
+
 #### 5 October ####
 
 - Update on MirageOS announcement activity
