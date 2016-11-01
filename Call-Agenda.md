@@ -8,6 +8,11 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 2 November ####
+
+* Community
+- please fill in the [anonymous google form](https://goo.gl/forms/N62k7u1aRpHNwLCt2) with your feedback on the mirage call/catchup and general mirage issues. We've had 11 responses so far (thank you to those who participated!) but I have reopened it in the hope that we might get some more - tell me your views! (GemmaG)
+
 #### 19 October ####
 
 * Community
