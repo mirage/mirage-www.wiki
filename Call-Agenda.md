@@ -16,7 +16,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * Release:
   - ocb-stubblr, coinstallability now possible?
   - http://docs.mirage.io in good shape
-  - twiopam refreshed - URL to follow
+  - twiopam refreshed - https://gist.github.com/avsm/ac486f007c7ab2803b6838c97fedd07c
 * Community
 - please fill in the [anonymous google form](https://goo.gl/forms/N62k7u1aRpHNwLCt2) with your feedback on the mirage call/catchup and general mirage issues. We've had 11 responses so far (thank you to those who participated!) but I have reopened it in the hope that we might get some more - tell me your views! (GemmaG)
 
