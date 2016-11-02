@@ -11,8 +11,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 2 November ####
 
 * Solo5
-- TL;DR FreeBSD/bhyve is stable, Google Compute Engine support via `solo5-mkimage`
-- Consider doing a speculative refresh of the Solo5 C interfaces now, so that we go through any churn before 3.0 release rather than after?
+  - TL;DR FreeBSD/bhyve is stable, Google Compute Engine support via `solo5-mkimage`
+  - Consider doing a speculative refresh of the Solo5 C interfaces now, so that we go through any churn before 3.0 release rather than after?
 * Community
 - please fill in the [anonymous google form](https://goo.gl/forms/N62k7u1aRpHNwLCt2) with your feedback on the mirage call/catchup and general mirage issues. We've had 11 responses so far (thank you to those who participated!) but I have reopened it in the hope that we might get some more - tell me your views! (GemmaG)
 
