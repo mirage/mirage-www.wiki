@@ -14,6 +14,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - TL;DR FreeBSD/bhyve is stable, Google Compute Engine support via `solo5-mkimage`
   - Consider doing a speculative refresh of the Solo5 C interfaces now, so that we go through any churn before 3.0 release rather than after?
 * Release:
+  - 3.0 schedule?
   - ocb-stubblr, coinstallability now possible?
   - http://docs.mirage.io in good shape
   - twiopam refreshed - https://gist.github.com/avsm/ac486f007c7ab2803b6838c97fedd07c
