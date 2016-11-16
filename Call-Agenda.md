@@ -10,6 +10,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 16 November ####
 
 * Release schedule
+  - @yomimono had hoped to tag a beta on Tuesday, but is still working on API-breaking changes.  Please keep eyes open for message before the end of the week.  (If you want to help, see discussions on moving errors to result types and propagating them up and down chains of functors.)
 
 #### 2 November ####
 
