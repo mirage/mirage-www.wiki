@@ -15,8 +15,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - current master of backends should be able to handle 4.04; please report bugs
 * Tests
   - travis was erroneously testing only unix backend for mirage repo; now does container builds for unix/xen/virtio/ukvm
-  - @mato is working on end-to-end tests for solo5
-  - progress on using datakit-ci for mirage? (@avsm was working on this, I think? - @yomimono)
+  - progress on using datakit-ci for mirage?
+    + @yomimono: I see that https://github.com/avsm/mirage-ci exists, would be nice to hear from @avsm about its status
 * Compiler hacking - see http://reynard.io/2016/11/16/CompHack.html for a writeup
   - anything that needs more work that participants want to draw attention to?
 
