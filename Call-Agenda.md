@@ -15,7 +15,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - current master of backends should be able to handle 4.04; please report bugs
 * Tests
   - travis was erroneously testing only unix backend for mirage repo; now does container builds for unix/xen/virtio/ukvm
-  - mato is working on end-to-end tests for solo5
+  - @mato is working on end-to-end tests for solo5
   - progress on datakit-ci for mirage?
 
 #### 2 November ####
