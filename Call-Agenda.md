@@ -16,7 +16,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * Tests
   - travis was erroneously testing only unix backend for mirage repo; now does container builds for unix/xen/virtio/ukvm
   - @mato is working on end-to-end tests for solo5
-  - progress on datakit-ci for mirage?
+  - progress on using datakit-ci for mirage? (@avsm was working on this, I think? - @yomimono)
 
 #### 2 November ####
 
