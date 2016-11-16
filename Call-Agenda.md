@@ -12,7 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * Release schedule
   - @yomimono had hoped to tag a beta on Tuesday, but is still working on API-breaking changes.  Please keep eyes open for message before the end of the week.  (If you want to help, see discussions on moving errors to result types and propagating them up and down chains of functors.)
 * Compilers
-  - current master of backends should be able to handle 4.04; please report bugs
+  - current master of mirage-xen and mirage-solo5 should be able to handle 4.04; please report bugs
 * Tests
   - travis was erroneously testing only unix backend for mirage repo; now does container builds for unix/xen/virtio/ukvm
   - progress on using datakit-ci for mirage?
