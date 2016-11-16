@@ -17,8 +17,10 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - travis was erroneously testing only unix backend for mirage repo; now does container builds for unix/xen/virtio/ukvm
   - progress on using datakit-ci for mirage?
     + @yomimono: I see that https://github.com/avsm/mirage-ci exists, would be nice to hear from @avsm about its status
+    + @avsm: infrastructure fails everywhere, am provisioning new bare metal machines for the CI to run reliably, via Scaleway (x86) and packet.net (ARM)
 * Compiler hacking - see http://reynard.io/2016/11/16/CompHack.html for a writeup
   - anything that needs more work that participants want to draw attention to?
+* Performance harness - Takayuki Imada, Richard Mortier, @avsm to work on this for Mirage3 to run on an ongoing basis (issue to follow)
 
 #### 2 November ####
 
