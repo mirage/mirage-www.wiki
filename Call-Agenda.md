@@ -7,6 +7,11 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### NEWS 2016-07-13: Hannes suggests to use https://wiki.debian.org/MeetBot for future meetings
 
 ------
+
+#### 30 November ####
+
+* MirageOS 3 Update (@yomimono0
+
 #### 16 November ####
 
 * Release schedule
