@@ -10,7 +10,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 30 November ####
 
-* MirageOS 3 Update (@yomimono0
+* MirageOS 3 Update (@yomimono)
 
 #### 16 November ####
 
