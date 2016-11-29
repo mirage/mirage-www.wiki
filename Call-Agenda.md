@@ -11,6 +11,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 30 November ####
 
 * MirageOS 3 Update (@yomimono)
+* Do we open our FLOW error type? <https://github.com/mirage/mirage/issues/698>
+* MirageOS is now live(ish) @avsm
 
 #### 16 November ####
 
