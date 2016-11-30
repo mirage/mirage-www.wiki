@@ -14,6 +14,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * Review new workflow patches with `opam` generation (@mato requested)
 * Do we open our FLOW error type? <https://github.com/mirage/mirage/issues/698>
 * MirageOS CI is now live(ish) @avsm
+* Performance harness work started with Takayuki Imada, @avsm @mor1 
 
 #### 16 November ####
 
