@@ -1,4 +1,4 @@
-Upcoming agenda items for the fortnightly Mirage calls.  
+Upcoming agenda items for the fortnightly Mirage catchups.  
 Notes from previous calls are at http://canopy.mirage.io/irclogs
 (since April 2016, earlier are located at https://mirage.io/wiki/#Weeklycallsandreleasenotes)
 
