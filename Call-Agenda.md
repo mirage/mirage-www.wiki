@@ -15,6 +15,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * MirageOS CI is now live(ish) @avsm
 * Performance harness work started with Takayuki Imada, @avsm @mor1 (@avsm)
 * Aarch64 interest? (@avsm)
+* Ideas for new logo (@gemma-gordon)
 * MirageOS 3 Update (@yomimono)
 
 #### 16 November ####
