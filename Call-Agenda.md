@@ -8,6 +8,11 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 14 December ####
+
+* MirageOS 3 Update (@yomimono)
+* Mirage disk storage library RFC (@g2p)
+
 #### 30 November ####
 
 * Review new workflow patches with `opam` generation (@mato requested)
