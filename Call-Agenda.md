@@ -10,7 +10,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 14 December ####
 
-* MirageOS 3 Update (@yomimono)
+* mirage-types API changes update & discussion (see https://github.com/mirage/mirage/issues/698) (@yomimono)
 * Mirage disk storage library RFC (@g2p)
 
 #### 30 November ####
