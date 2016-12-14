@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 14 December ####
 
 * mirage-types API changes update & discussion (see https://github.com/mirage/mirage/issues/698). the ongoing work around improving the interface's exposure of errors via result types is our last blocker for releasing MirageOS 3, and I (@yomimono) would greatly appreciate a sense of consensus around this issue.
+  - FLOW.disconnect seems like a reasonable idea and unless there are objections @yomimono will attempt to include it this week.
 * CI: https://ci.mirage.io now active and tracking mirage-dev and mirage/opam-repository. (@avsm)
   - Transient build breakage due to https://github.com/mirage/mirage/pull/735
 * Mirage disk storage library RFC (@g2p)
