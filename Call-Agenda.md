@@ -12,6 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 * mirage-types API changes update & discussion (see https://github.com/mirage/mirage/issues/698). the ongoing work around improving the interface's exposure of errors via result types is our last blocker for releasing MirageOS 3, and I (@yomimono) would greatly appreciate a sense of consensus around this issue.
 * Mirage disk storage library RFC (@g2p)
+* Mirage feedback outcomes: I'm writing up a post about the results (https://gist.github.com/GemmaG/d7ad4149138548a622a4db2a16883cc5 - still a rough WIP) but will use the feedback to generate some actions we might want to consider in the new year. Feedback welcome! Thanks again to those who participated.
 
 #### 30 November ####
 
