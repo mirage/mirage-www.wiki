@@ -13,7 +13,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * MirageOS 3
   - outstanding pins to forks in mirage-dev: see http://pastebin.com/kG1U8xj2
   - status of V1 split
-  - new error scheme is merged!
+  - new error scheme is merged! https://github.com/mirage/mirage/pull/743
   - docs wishlist & blog post volunteers
 * IRC logs missing from last several meetings - last one up is from 16 November.
 * CI is looking rad - check it out at https://ci.mirage.io and https://ci.ocaml.io
