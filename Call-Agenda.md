@@ -8,7 +8,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
-#### 3 January 2017 ####
+#### 4 January 2017 ####
 
 * MirageOS 3
   - outstanding pins to forks in mirage-dev: see http://pastebin.com/kG1U8xj2
