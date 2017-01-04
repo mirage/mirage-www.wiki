@@ -13,6 +13,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * MirageOS 3
   - docs wishlist & blog post volunteers
 * IRC logs missing from last several meetings - last one up is from 16 November.
+* CI is looking rad - check it out at https://ci.mirage.io
 
 #### 14 December ####
 
