@@ -8,6 +8,10 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 16 January 2017 ####
+
+* MirageOS 3 - see https://github.com/mirage/mirageos-3-beta/issues/1
+
 #### 4 January 2017 ####
 
 * MirageOS 3
