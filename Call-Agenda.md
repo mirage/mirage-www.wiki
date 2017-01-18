@@ -8,7 +8,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
-#### 16 January 2017 ####
+#### 18 January 2017 ####
 
 * MirageOS 3 - module types rename is done, beta release in progress - see https://github.com/mirage/mirageos-3-beta/issues/1
 * CI update: bulk builds now have diffs, adding a dedicated machine for it soon.
