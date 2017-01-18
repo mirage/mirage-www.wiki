@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 16 January 2017 ####
 
 * MirageOS 3 - see https://github.com/mirage/mirageos-3-beta/issues/1
+* IRC call feedback - see the TL;DR for suggested changes: http://reynard.io/2017/01/18/MirageIRCFeedback.html and associated issue here: https://github.com/mirage/mirage-www/issues/512
 
 #### 4 January 2017 ####
 
