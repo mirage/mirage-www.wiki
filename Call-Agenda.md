@@ -12,6 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 * MirageOS 3 - module types rename is done, beta release in progress - see https://github.com/mirage/mirageos-3-beta/issues/1
 * IRC call feedback - see the TL;DR for suggested changes: http://reynard.io/2017/01/18/MirageIRCFeedback.html and associated issue here: https://github.com/mirage/mirage-www/issues/512
+* Hack retreat: http://marrakech2017.mirage.io it will be fun (30 people so far); still some open spots available!
 
 #### 4 January 2017 ####
 
