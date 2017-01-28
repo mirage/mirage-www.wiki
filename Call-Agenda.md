@@ -8,6 +8,11 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 1 February 2017 ####
+
+* mirageos 3 beta - it's so great!
+* revisions to introductory materials for mirageos (@yomimono)
+
 #### 18 January 2017 ####
 
 * MirageOS 3 - module types rename is done, beta release in progress - see https://github.com/mirage/mirageos-3-beta/issues/1
