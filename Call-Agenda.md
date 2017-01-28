@@ -10,8 +10,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 1 February 2017 ####
 
-* mirageos 3 beta - it's so great!
-* revisions to introductory materials for mirageos (@yomimono)
+* MirageOS 3 beta - it's so great!
+* revisions to introductory materials (@yomimono)
 
 #### 18 January 2017 ####
 
