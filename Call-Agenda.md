@@ -12,6 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 * MirageOS 3 beta - it's so great and extant!
 * revisions to introductory materials (@yomimono with thanks to @mor1)
+* `opam build` in opam2 fits nicely with workflow once you've done `mirage configure` - see https://github.com/ocaml/opam/pull/2822
 * Migration docs for 2.x users (@avsm, as per [mirage/mirage#592](https://github.com/mirage/mirage/issues/592))
 
 #### 18 January 2017 ####
