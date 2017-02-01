@@ -11,7 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 1 February 2017 ####
 
 * MirageOS 3 beta - it's so great and extant!
-* revisions to introductory materials (@yomimono)
+* revisions to introductory materials (@yomimono with thanks to @mor1)
 * Migration docs for 2.x users (@avsm, as per [mirage/mirage#592](https://github.com/mirage/mirage/issues/592))
 
 #### 18 January 2017 ####
