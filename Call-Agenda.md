@@ -4,7 +4,7 @@ Notes from previous calls are at http://canopy.mirage.io/irclogs
 
 Calls are open to all and announced on the [mailing list](http://lists.xenproject.org/cgi-bin/mailman/listinfo/mirageos-devel). Dates listed here should be considered provisional.
 
-## Hannes suggests to use https://wiki.debian.org/MeetBot for future meetings or an imaginaryfriend with some topic features (and maybe voting)?
+*TODO: Hannes suggests to use https://wiki.debian.org/MeetBot for future meetings or an imaginaryfriend with some topic features (and maybe voting)?*
 
 ------
 
