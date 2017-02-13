@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 15 February 2017 ####
 
 * hack retreat!
+* docs & blog posts for MirageOS 3: see https://github.com/mirage/mirage/issues/592 for progress
 
 #### 1 February 2017 ####
 
