@@ -8,6 +8,10 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 15 February 2017 ####
+
+* hack retreat!
+
 #### 1 February 2017 ####
 
 * MirageOS 3 beta - it's so great and extant!
