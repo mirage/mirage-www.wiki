@@ -12,6 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 * hack retreat!
 * docs & blog posts for MirageOS 3: see https://github.com/mirage/mirage/issues/592 for progress
+* progress on Irmin 1.0
 
 #### 1 February 2017 ####
 
