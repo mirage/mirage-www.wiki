@@ -13,6 +13,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - mirageos 3 was released on Thursday 23 Feb!!!
 - irmin 1.0 was released on Friday 24 Feb!!
 - hack retreat: many people are traveling today
+- Blog posts: who can write some and by when? (See [mirage/mirage-www#513](https://github.com/mirage/mirage-www/issues/513))
 
 #### 15 February 2017 ####
 
