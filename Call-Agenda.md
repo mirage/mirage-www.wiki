@@ -8,6 +8,12 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 1 March 2017 ####
+
+- mirageos 3 was released on Thursday 23 Feb!!!
+- irmin 1.0 was released on Friday 24 Feb!!
+- hack retreat: many people are traveling today
+
 #### 15 February 2017 ####
 
 * hack retreat!
