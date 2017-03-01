@@ -14,6 +14,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 * docs & blog posts for MirageOS 3: see https://github.com/mirage/mirage/issues/592 for progress
 * progress on Irmin 1.0
 
+gjaldon took notes for this meeting and made them available at https://gist.github.com/gjaldon/3e29791405390c72ee19eb91a9585554 .  Thanks, gjaldon!
+
 #### 1 February 2017 ####
 
 * MirageOS 3 beta - it's so great and extant!
