@@ -8,6 +8,13 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 15 March 2017 ####
+
+- hack retreat was great! thanks @hannesm :) writeups?
+- mentoring and projects - please review http://canopy.mirage.io/tags/help%20needed and:
+  - remove anything you know is outdated/not mentored
+  - add anything you're interested in mentoring
+
 #### 1 March 2017 ####
 
 - mirageos 3 was released on Thursday 23 Feb!!!
