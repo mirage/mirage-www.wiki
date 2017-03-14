@@ -12,7 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 - recent releases: mirage 3.0.1, tcpip 3.1.0
 - hack retreat was great! thanks @hannesm :) writeups?
-- mentoring and projects - please review http://canopy.mirage.io/tags/help%20needed and:
+- mentoring and projects - please review http://canopy.mirage.io/tags/help%20needed (data at https://github.com/mirage/canopy-data) and:
   - remove anything you know is outdated/not mentored
   - add anything you're interested in mentoring
 
