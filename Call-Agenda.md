@@ -10,7 +10,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 15 March 2017 ####
 
-- recent releases: mirage 3.0.1, tcpip 3.1.0
+- recent releases: mirage 3.0.1, mirage 3.0.2, tcpip 3.1.0, charrua 0.5
 - hack retreat was great! thanks @hannesm :) writeups?
 - mentoring and projects - please review http://canopy.mirage.io/tags/help%20needed (data at https://github.com/mirage/canopy-data) and:
   - remove anything you know is outdated/not mentored
