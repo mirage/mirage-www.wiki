@@ -16,6 +16,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - remove anything you know is outdated/not mentored
   - add anything you're interested in mentoring
 - MeetBot, can someone set this up?
+- GSoC/Outreachy candidates
 
 #### 1 March 2017 ####
 
