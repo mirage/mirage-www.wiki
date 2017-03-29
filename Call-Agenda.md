@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 28 March 2017 ####
 
 - Build system RFC (see [mirage/mirage#818](https://github.com/mirage/mirage/issues/818) and the [email thread](https://lists.xenproject.org/archives/html/mirageos-devel/2017-03/msg00035.html))
+- MeetBot: no progress
 
 #### 15 March 2017 ####
 
