@@ -8,6 +8,10 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 13 April 2017 ####
+
+- canopy.mirage.io: fix updates by 19 April or revert to GitHub wiki for pioneer projects (@yomimono)
+
 #### 28 March 2017 ####
 
 - Build system RFC (see [mirage/mirage#818](https://github.com/mirage/mirage/issues/818) and the [email thread](https://lists.xenproject.org/archives/html/mirageos-devel/2017-03/msg00035.html))
