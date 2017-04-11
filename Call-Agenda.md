@@ -8,9 +8,9 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
-#### 13 April 2017 ####
+#### 12 April 2017 ####
 
-- canopy.mirage.io: fix updates by 19 April or revert to GitHub wiki for pioneer projects (@yomimono)
+- canopy.mirage.io: fix updates by 14 April or revert to GitHub wiki for pioneer projects (@yomimono)
 
 #### 28 March 2017 ####
 
