@@ -12,6 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 - canopy.mirage.io: fix updates by 14 April or revert to GitHub wiki for pioneer projects (@yomimono)
 - docs.mirage.io: almost building again, how to notify people of breakage?
+- hackathon writeup blog post: https://github.com/mirage/mirage-www/pull/549
 
 #### 28 March 2017 ####
 
