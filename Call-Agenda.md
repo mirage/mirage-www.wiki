@@ -11,6 +11,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 26 April 2017 ####
 
 - canopy.mirage.io is live and is now hosted on a unikernel!  Thanks, @mato! :tada:
+- TCP is broken https://github.com/mirage/mirage-tcpip/pull/309 @hannesm (since 3.1.0)
+- anyone maintaining DNS? https://github.com/mirage/ocaml-dns/issues/137 @hannesm
 - issue runthrough and tagging party on 9 May 2017, time TBA (constraints welcome) (@yomimono)
 - what even is miragesdk (@yomimono)
 - mirage-tcpip needs a rebase to reconstruct past history, is everyone ok with [mirage-tcpip#270](https://github.com/mirage/mirage-tcpip/issues/270)? (@avsm)
