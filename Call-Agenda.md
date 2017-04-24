@@ -8,6 +8,12 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 26 April 2017 ####
+
+- canopy.mirage.io is live and is now hosted on a unikernel!  Thanks, @mato! :tada:
+- issue runthrough and tagging party on 9 May 2017, time TBA (constraints welcome) (@yomimono)
+- what even is miragesdk (@yomimono)
+
 #### 12 April 2017 ####
 
 - canopy.mirage.io: fix updates by 14 April or revert to GitHub wiki for pioneer projects (@yomimono)
