@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 26 April 2017 ####
 
 - canopy.mirage.io is live and is now hosted on a unikernel!  Thanks, @mato! :tada:
+- could run our very own authoritative nameserver [as unikernel] - @avsm could you give us a zone dump? (@hannesm, after talking with @mato) 
 - TCP is broken https://github.com/mirage/mirage-tcpip/pull/309 @hannesm (since 3.1.0)
 - anyone maintaining DNS? https://github.com/mirage/ocaml-dns/issues/137 @hannesm
 - issue runthrough and tagging party on 9 May 2017, time TBA (constraints welcome) (@yomimono)
