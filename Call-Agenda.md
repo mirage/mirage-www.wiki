@@ -17,6 +17,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - issue runthrough and tagging party on 9 May 2017, time TBA (constraints welcome) (@yomimono)
 - mirage-tcpip needs a rebase to reconstruct past history, is everyone ok with [mirage-tcpip#270](https://github.com/mirage/mirage-tcpip/issues/270)? (@avsm)
 - we have POWER and ARM hosting now -- thanks IBM and packet.net! (@avsm)
+- Mindy and Amir will be at [OSCON talking about MirageOS 3.0](https://conferences.oreilly.com/oscon/oscon-tx/public/schedule/detail/57013) - spread the love!
 
 #### 12 April 2017 ####
 
