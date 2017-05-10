@@ -7,6 +7,13 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 *TODO: Hannes suggests to use https://wiki.debian.org/MeetBot for future meetings or an imaginaryfriend with some topic features (and maybe voting)?*
 
 ------
+#### 10 May 2017 ####
+
+- Been experimenting with dev reports for some Moby projects using [hesternus](https://github.com/avsm/hesternus). See: [datakit](https://github.com/moby/datakit/tree/master/reports) and [vpnkit](https://github.com/moby/vpnkit/tree/master/reports) ones. Would this be useful for Mirage repo clusters? @avsm is happy to start them off and do bi-weekly. (@avsm)
+- The jbuilder shift continues and more libraries are shifting. Any comments on https://github.com/mirage/mirage/issues/818 about this?  The topkg/jbuilder integration now exists so releases of big things like datakit are pretty easy. (@avsm @samoht)
+- welcome David Udelson from GSoc! Working on Irmin HTTP REST API. (@samoht)
+- Solo5 multiarch status update. We have access to POWER hardware now thanks to IBM.  (@mato @djwillia)
+- Mindy and Amir are at OSCON giving lots of Miragey talks!
 
 #### 26 April 2017 ####
 
