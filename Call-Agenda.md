@@ -1,4 +1,4 @@
-Upcoming agenda items for the fortnightly Mirage catchups.  
+Upcoming agenda items for the fortnightly Mirage catchups on #mirage on FreeNode IRC.  
 Notes from previous calls are at http://canopy.mirage.io/irclogs
 (since April 2016, earlier are located at https://mirage.io/wiki/#Weeklycallsandreleasenotes)
 
