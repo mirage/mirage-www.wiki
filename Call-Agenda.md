@@ -10,7 +10,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 24 May 2017 ####
 
-- your item here!
+- AFL branches are now easy to obtain for 4.04.0, which means testing Mirage libraries with AFL and Crowbar just got much easier.  @yomimono suggests testing your favorite library - see https://github.com/stedolan/crowbar/issues/2 for inspiration!
 
 #### 10 May 2017 ####
 
