@@ -11,7 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 7 June 2017 ####
 
 - project updates
-  + solo5 refactor (arm?)
+  + solo5 refactor (arm? muenSK?)
   + jbuilder ports?
   + capnp?
   + fuzzing all the things?
