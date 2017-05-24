@@ -13,11 +13,13 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - AFL branches are now easy to obtain for 4.04.0, which means testing Mirage libraries with AFL and Crowbar just got much easier.  @yomimono suggests testing your favorite library - see https://github.com/stedolan/crowbar/issues/2 for inspiration!
 - Please help review https://github.com/ocsigen/lwt/pull/354 \o/ - @drup
 
-- Jbuilder working on multiple repositories now (@avsm)
+- Jbuilder working on multiple repositories now (@avsm) 
 
 - cstruct 3.0 merging is continuing -- tedious but steady (@avsm)
 
 - capnp ocaml progressing (@talex5) https://github.com/pelzlpj/capnp-ocaml
+
+- https://discuss.ocaml.org -- use it more?
 
 #### 10 May 2017 ####
 
