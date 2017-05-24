@@ -8,6 +8,15 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 7 June 2017 ####
+
+- project updates
+  + solo5 refactor (arm?)
+  + jbuilder ports?
+  + capnp?
+  + fuzzing all the things?
+  + irmin (and rest api)?
+
 #### 24 May 2017 ####
 
 - AFL branches are now easy to obtain for 4.04.0, which means testing Mirage libraries with AFL and Crowbar just got much easier.  @yomimono suggests testing your favorite library - see https://github.com/stedolan/crowbar/issues/2 for inspiration!
