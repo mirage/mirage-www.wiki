@@ -17,6 +17,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 - cstruct 3.0 merging is continuing -- tedious but steady (@avsm)
 
+- capnp ocaml progressing (@talex5) https://github.com/pelzlpj/capnp-ocaml
+
 #### 10 May 2017 ####
 
 - Been experimenting with dev reports for some Moby projects using [hesternus](https://github.com/avsm/hesternus). See: [datakit](https://github.com/moby/datakit/tree/master/reports) and [vpnkit](https://github.com/moby/vpnkit/tree/master/reports) ones. Would this be useful for Mirage repo clusters? @avsm is happy to start them off and do bi-weekly. (@avsm)
