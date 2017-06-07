@@ -17,6 +17,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   + fuzzing all the things?
   + irmin (and rest api)?
   + dev reports: datakit, vpnkit, can we do mirage?
+- AOB item (@dstolfa)
 
 #### 24 May 2017 ####
 
