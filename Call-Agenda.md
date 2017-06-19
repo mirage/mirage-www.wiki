@@ -12,6 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 - project updates
   + your item here!
+- other items, like yours!
 
 #### 7 June 2017 ####
 
