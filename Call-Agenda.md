@@ -8,6 +8,11 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 21 June 2017 ####
+
+- project updates
+  + your item here!
+
 #### 7 June 2017 ####
 
 - project updates
