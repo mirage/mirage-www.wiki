@@ -13,6 +13,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - project updates
   + Solo5 status [update](https://gist.github.com/mato/3fd3dce942befb5b428b54820aa1a194) - @mato
   + your item here!
+- Netmap on Solo5-ukvm status [update](http://www.cl.cam.ac.uk/~ti259/temp/netmap_v01.pdf) @TImada
 - other items, like yours!
 
 #### 7 June 2017 ####
