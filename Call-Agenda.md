@@ -13,6 +13,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - project updates
   + Solo5 status [update](https://gist.github.com/mato/3fd3dce942befb5b428b54820aa1a194) - @mato
   + massive jbuildering is reaping rewards in the form of opam-less builds - https://github.com/mirage/mirage/pull/839 @avsm @djs55
+  + [capnp-rpc](https://github.com/mirage/capnp-rpc) is starting to stabilise; lots of fuzz testing happening
 - Netmap on Solo5-ukvm status [update](http://www.cl.cam.ac.uk/~ti259/temp/netmap_v01.pdf) @TImada
 - other items, like yours!
 
