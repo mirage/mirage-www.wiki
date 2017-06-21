@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 21 June 2017 ####
 
 - project updates
+  + Solo5 status [update](https://gist.github.com/mato/3fd3dce942befb5b428b54820aa1a194) - @mato
   + your item here!
 - other items, like yours!
 
