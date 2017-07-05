@@ -8,6 +8,13 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 5th July 2017 ####
+
+- jbuilder porting update: (@avsm @djs55 @samoht @rgrinberg)
+  - mega mirage-dev PR for conduit, dns, tcp, cohttp, charrua ready to merge
+  - docs: overhaul based on jbuilder is ongoing (@avsm)
+  - what libs are left?
+
 #### 21 June 2017 ####
 
 - project updates
