@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 5th July 2017 ####
 
 - jbuilder porting update: (@avsm @djs55 @samoht @rgrinberg)
+  - overall progress: https://gist.github.com/avsm/9a7ca626f8fe2154525561d9b196ce47
   - mega mirage-dev PR for conduit, dns, tcp, cohttp, charrua ready to merge (https://github.com/mirage/mirage-dev)
   - https://github.com/mirage/mirage-stable also available as an opam remote (@avsm)
   - docs: overhaul based on jbuilder is ongoing (@avsm)
