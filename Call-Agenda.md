@@ -14,6 +14,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
   - mega mirage-dev PR for conduit, dns, tcp, cohttp, charrua ready to merge
   - docs: overhaul based on jbuilder is ongoing (@avsm)
   - what libs are left?
+- Netmap on Solo5-ukvm status [update](http://www.cl.cam.ac.uk/~ti259/temp/netmap_v02.pdf) @TImada
 
 #### 21 June 2017 ####
 
