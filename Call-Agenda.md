@@ -11,10 +11,12 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 5th July 2017 ####
 
 - jbuilder porting update: (@avsm @djs55 @samoht @rgrinberg)
-  - mega mirage-dev PR for conduit, dns, tcp, cohttp, charrua ready to merge
+  - mega mirage-dev PR for conduit, dns, tcp, cohttp, charrua ready to merge (https://github.com/mirage/mirage-dev)
+  - https://github.com/mirage/mirage-stable also available as an opam remote (@avsm)
   - docs: overhaul based on jbuilder is ongoing (@avsm)
   - what libs are left?
 - Netmap on Solo5-ukvm status [update](http://www.cl.cam.ac.uk/~ti259/temp/netmap_v02.pdf) @TImada
+- Mirage-entropy / ocb-stubblr / nocrypto 
 
 #### 21 June 2017 ####
 
