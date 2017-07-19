@@ -12,7 +12,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 - conduit/dns/tcp/cohttp release progress: forum post going up today, merge later this week. https://github.com/ocaml/opam-repository/pull/9824 - @avsm
 - removal of OS module - @djs55 @avsm have patches to eliminate it entirely, but depends on xen -> ocaml-freestanding and removal of old platform code.
-- https://github.com/mirage/mirage-stable is now building a smaller doc subset with only freshest packages. 
+- https://github.com/mirage/mirage-stable is now building a smaller doc subset with only freshest packages.
+- [capnp-rpc](https://github.com/mirage/capnp-rpc) update - @talex5
 
 #### 5th July 2017 ####
 
