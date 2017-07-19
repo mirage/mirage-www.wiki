@@ -15,7 +15,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - adding end-to-end tests to functoria @samoht
 - removal of OS module - @djs55 @avsm have patches to eliminate it entirely, but depends on xen -> ocaml-freestanding and removal of old platform code.
 - conduit/dns/tcp/cohttp release progress: https://discuss.ocaml.org/t/ann-major-releases-of-cohttp-conduit-dns-tcpip/571, merge later this week. https://github.com/ocaml/opam-repository/pull/9824 - @avsm
-- https://github.com/mirage/mirage-stable is now building a smaller doc subset with only freshest packages.
+- https://github.com/mirage/mirage-stable is now building a smaller doc subset with only freshest packages. See here for temporary url: http://server.mirage-stable-docs.5b43e282.svc.dockerapp.io
 
 #### 5th July 2017 ####
 
