@@ -15,6 +15,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - removal of OS module - @djs55 @avsm have patches to eliminate it entirely, but depends on xen -> ocaml-freestanding and removal of old platform code.
 - https://github.com/mirage/mirage-stable is now building a smaller doc subset with only freshest packages.
 - [`dommage`](https://github.com/mor1/dommage/) and the website(s) - @mor1
+- adding end-to-end tests to functoria @samoht
+
 #### 5th July 2017 ####
 
 - jbuilder porting update: (@avsm @djs55 @samoht @rgrinberg)
