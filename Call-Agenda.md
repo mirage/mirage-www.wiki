@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 2nd August 2017 ####
 
 - forthcoming functoria/mirage releases (pending bugfixes) - @yomimono, but really a request for information from @avsm and @samoht
+- proposal to improve package quality: request for comments on https://github.com/mirage/mirage-www/pull/562 @samoht
 
 #### 19th July 2017 ####
 
