@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 16th August 2017 ####
 
 - [capnp-rpc](https://github.com/mirage/capnp-rpc) update - @talex5
+- moving project infrastructure machines around -- Computer Lab hosting is almost live - @avsm
 
 #### 2nd August 2017 ####
 
