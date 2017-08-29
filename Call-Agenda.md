@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 30th August 2017 ####
 
 - solo5, ARM, and mirage 3.1 (@yomimono hoping for an update from @mato)
+- supporting 4.05.0, deprecating 4.03.1 (@yomimono)
 
 #### 16th August 2017 ####
 
