@@ -8,6 +8,10 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 30th August 2017 ####
+
+- solo5, ARM, and mirage 3.1 (@yomimono hoping for an update from @mato)
+
 #### 16th August 2017 ####
 
 - [capnp-rpc](https://github.com/mirage/capnp-rpc) update - @talex5
