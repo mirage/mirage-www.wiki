@@ -10,6 +10,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 13th September 2017 ####
 
+- upcoming MirageOS hackathon (@hannesm)
 - news from ICFP/CUFP/OCaml Workshop
 
 #### 30th August 2017 ####
