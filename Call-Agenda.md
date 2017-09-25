@@ -8,6 +8,10 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 27th September 2017
+
+- status of 4.05 support (@yomimono hoping for an update from @avsm)
+
 #### 13th September 2017 ####
 
 - upcoming MirageOS hackathon (@hannesm)
