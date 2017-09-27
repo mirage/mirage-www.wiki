@@ -10,10 +10,10 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 27th September 2017
 
-- status of 4.05 support (@yomimono hoping for an update from @avsm)
-- status of nameserver for mirage.io (@hannesm ns0.mirage.io and ns1.mirage.io are up since two months now, but mirage.io still uses gandi. https://github.com/mirage/ns.mirage.io/issues/1#issuecomment-318933393)
 - please sign up for the hack retreat http://marrakech2017.mirage.io (@hannesm)
 - [capnp-rpc](https://github.com/mirage/capnp-rpc) update (@talex5)
+- status of 4.05 support (@yomimono hoping for an update from @avsm)
+- status of nameserver for mirage.io (@hannesm ns0.mirage.io and ns1.mirage.io are up since two months now, but mirage.io still uses gandi. https://github.com/mirage/ns.mirage.io/issues/1#issuecomment-318933393)
 
 #### 13th September 2017 ####
 
