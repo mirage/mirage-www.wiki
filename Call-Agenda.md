@@ -12,6 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 - please sign up for the hack retreat http://marrakech2017.mirage.io (@yomimono on behalf of @hannesm)
 - [capnp-rpc](https://github.com/mirage/capnp-rpc) update (@talex5)
+- [mirage-nat](https://github.com/mirage/mirage-nat) is in mirage org & released now, use it for all your ipv4 masquerading (@yomimono)
 
 #### 27th September 2017
 
