@@ -8,6 +8,10 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 25th October 2017
+
+- your item here!
+
 #### 11th October 2017
 
 - please sign up for the hack retreat http://marrakech2017.mirage.io (@yomimono on behalf of @hannesm)
