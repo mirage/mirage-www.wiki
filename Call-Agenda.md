@@ -8,6 +8,10 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 8 November 2017
+
+- reminder: bug cleaning day 17th November 2017, coordinated on IRC (@hannesm, @yomimono, @djs55)
+
 #### 25th October 2017
 
 - remember https://github.com/mirage/mirage-www/pull/562 ? @yomimono does.
