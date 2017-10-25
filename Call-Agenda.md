@@ -10,7 +10,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 25th October 2017
 
-- your item here!
+- remember https://github.com/mirage/mirage-www/pull/562 ? @yomimono does.
 
 #### 11th October 2017
 
