@@ -11,6 +11,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 22 November 2017
 
 - move old repositories to attic (see https://github.com/mirage/mirage/issues/866) (@yomimono)
+- bug cleaning day: was it good?
+- hack retreat prep
 
 #### 8 November 2017
 
