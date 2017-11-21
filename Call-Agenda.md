@@ -8,6 +8,10 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 22 November 2017
+
+- add items here
+
 #### 8 November 2017
 
 - reminder: bug cleaning day Friday 17th November 2017, coordinated on IRC (@hannesm, @yomimono, @djs55)
