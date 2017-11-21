@@ -10,7 +10,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 22 November 2017
 
-- add items here
+- move old repositories to attic (see https://github.com/mirage/mirage/issues/866) (@yomimono)
 
 #### 8 November 2017
 
