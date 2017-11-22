@@ -8,6 +8,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 6 December 2017
+
 #### 22 November 2017
 
 - hack retreat prep (moved to top since @hannesm has to leave at 16:30)
