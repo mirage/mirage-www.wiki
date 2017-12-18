@@ -8,7 +8,12 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 20 December 2017
+- mirage-www autodeploy (@yomimono)
+- next bug cleaning day is Friday, 5th January 2018 (@yomimono)
+
 #### 6 December 2017
+No meeting today!
 
 #### 22 November 2017
 
