@@ -9,7 +9,6 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 ------
 
 #### 20 December 2017
-- mirage-www autodeploy (@yomimono)
 - meetup at 34c3: (28th December) from 14:00 on in front of the freie congress radio (CCL Ebene 1, Bankettraum 1)
 - next bug cleaning day is Friday, 5th January 2018 (@yomimono)
 
