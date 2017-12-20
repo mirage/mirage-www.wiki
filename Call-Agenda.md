@@ -13,6 +13,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - also at 34c3: yomimono will talk about library operating systems on 30 Dec at 11:30CET in Saal Dijkstra
 - next bug cleaning day is Friday, 5th January 2018 (@yomimono)
 - hack retreat - reports coming in, next is lining up (@hannesm)
+- (ICFP paper: @samoht volunteers to drive this)
 - mirage-firewall: anyone want to [support Qubes 4 rules](https://github.com/talex5/qubes-mirage-firewall/issues/24)? (@talex5)
 
 #### 6 December 2017
