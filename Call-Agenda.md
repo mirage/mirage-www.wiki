@@ -10,6 +10,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 20 December 2017
 - meetup at 34c3: (28th December) from 14:00 on in front of the freie congress radio (CCL Ebene 1, Bankettraum 1)
+- also at 34c3: yomimono will talk about library operating systems on 30 Dec at 11:30CET in Saal Dijkstra
 - next bug cleaning day is Friday, 5th January 2018 (@yomimono)
 
 #### 6 December 2017
