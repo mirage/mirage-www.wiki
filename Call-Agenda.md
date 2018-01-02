@@ -10,6 +10,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 3 January 2018
 - next bug cleaning day: Friday 5 January, 2018 (@yomimono)
+- Netmap-enabled Solo5 available!!: https://github.com/solo5-netmap/solo5/tree/netmap (@TImada)
 - your item here!
 
 #### 20 December 2017
