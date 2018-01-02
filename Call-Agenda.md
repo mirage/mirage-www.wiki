@@ -9,7 +9,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 ------
 
 #### 3 January 2018
-- your items here!
+- next bug cleaning day: Friday 5 January, 2018 (@yomimono)
+- your item here!
 
 #### 20 December 2017
 - meetup at 34c3: (28th December) from 14:00 on in front of the freie congress radio (CCL Ebene 1, Bankettraum 1)
