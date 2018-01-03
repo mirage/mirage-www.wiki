@@ -13,6 +13,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - Netmap-enabled Solo5 available!!: https://github.com/solo5-netmap/solo5/tree/netmap (@TImada)
 - documentation priorities (@mk270)
 - http://retreat.mirage.io (@hannesm) -- next up: 7th - 18th March 2018
+- Generating core dump for Unikernel on solo5/ukvm -- update (@niks3089)
 - your item here!
 
 #### 20 December 2017
