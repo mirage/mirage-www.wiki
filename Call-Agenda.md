@@ -8,6 +8,12 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 17 January 2018
+- GSoC / Pioneer Projects may need to be updated (I recently updated [Canopy](http://canopy.mirage.io/tags/help%20needed), but it seems like https://github.com/mirage/mirage-www/wiki/Pioneer-Projects still contains data) @hannesm (by curtiousity of lars_kurth dropping by on IRC).
+- bug cleaning days!? previous: 5th january, next: 2nd february (@hannesm)
+- FOSDEM 2018 (3 & 4 February in Brussels) (@hannesm)
+- hack retreat 2017: 7-18th March (http://retreat.mirage.io) - pls sign up (@hannesm)
+
 #### 3 January 2018
 - next bug cleaning day: Friday 5 January, 2018 (@yomimono)
 - Netmap-enabled Solo5 available!!: https://github.com/solo5-netmap/solo5/tree/netmap (@TImada)
