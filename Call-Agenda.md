@@ -13,6 +13,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - bug cleaning days!? previous: 5th january, next: 2nd february (@hannesm)
 - FOSDEM 2018 (3 & 4 February in Brussels) (@hannesm)
 - hack retreat 2017: 7-18th March (http://retreat.mirage.io) - pls sign up (@hannesm)
+- Thoughts on providing support for Dpdk and/or SR-IOV for solo5/mirageos (@niks3089) 
 
 #### 3 January 2018
 - next bug cleaning day: Friday 5 January, 2018 (@yomimono)
