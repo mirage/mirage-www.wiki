@@ -13,6 +13,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - [Muen SK v0.9 released](https://groups.google.com/forum/#!topic/muen-dev/FPL9sc4yaBE), which supports MirageOS subjects via solo5 :tada:
 - bug cleaning day on Friday 2nd February, coordinate on IRC (@yomimono)
 - no starch press is looking for an OCaml book author (see https://twitter.com/billpollock/status/958427212293668865) - in case you're interested, it's a fine publisher -- I'd be interested in contributing towards a MirageOS book, anyone else? (@hannesm)
+- fosdem this weekend (@hannesm)
 
 #### 17 January 2018
 - GSoC / Pioneer Projects may need to be updated (hannes recently updated [Canopy](http://canopy.mirage.io/tags/help%20needed), but it seems like https://github.com/mirage/mirage-www/wiki/Pioneer-Projects still contains data) @hannesm (by curtiousity of lars_kurth dropping by on IRC - who updated the xen project wiki to point to canopy for pioneer projects now) -- see also [qubes devel thread](https://groups.google.com/forum/?_escaped_fragment_=msg/qubes-devel/40ImS390sAw/N5NtVs3vAAAJ#!msg/qubes-devel/40ImS390sAw/N5NtVs3vAAAJ) mentioning MirageOS
