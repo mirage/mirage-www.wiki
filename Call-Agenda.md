@@ -11,7 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 - lars_kurth would like to know our official list of repos for MirageOS (is TROVE for https://xen.biterg.io/goto/fbac70861be5f69f07d68753a5ddb120) still up-to-date?
 - [Muen SK v0.9 released](https://groups.google.com/forum/#!topic/muen-dev/FPL9sc4yaBE), which supports MirageOS subjects via solo5 :tada:
-- bug cleaning day on Friday 2nd February, coordinate here (@yomimono)
+- bug cleaning day on Friday 2nd February, coordinate on IRC (@yomimono)
 
 #### 17 January 2018
 - GSoC / Pioneer Projects may need to be updated (hannes recently updated [Canopy](http://canopy.mirage.io/tags/help%20needed), but it seems like https://github.com/mirage/mirage-www/wiki/Pioneer-Projects still contains data) @hannesm (by curtiousity of lars_kurth dropping by on IRC - who updated the xen project wiki to point to canopy for pioneer projects now) -- see also [qubes devel thread](https://groups.google.com/forum/?_escaped_fragment_=msg/qubes-devel/40ImS390sAw/N5NtVs3vAAAJ#!msg/qubes-devel/40ImS390sAw/N5NtVs3vAAAJ) mentioning MirageOS
