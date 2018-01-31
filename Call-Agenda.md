@@ -12,7 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - lars_kurth would like to know our official list of repos for MirageOS (is TROVE for https://xen.biterg.io/goto/fbac70861be5f69f07d68753a5ddb120) still up-to-date?
 - [Muen SK v0.9 released](https://groups.google.com/forum/#!topic/muen-dev/FPL9sc4yaBE), which supports MirageOS subjects via solo5 :tada:
 - bug cleaning day on Friday 2nd February, coordinate on IRC (@yomimono)
-- no starch press is looking for an OCaml book author (see https://twitter.com/billpollock/status/958427212293668865) - in case you're interested, it's a fine publisher -- I'd be interested in contributing towards a MirageOS book, anyone else? (@hannesm)
+- no starch press is looking for an OCaml book author (see https://twitter.com/billpollock/status/958427212293668865) - in case you're interested, it's a fine publisher -- ~~I'd be interested in contributing towards a MirageOS book, anyone else?~~ (@hannesm)
 - fosdem this weekend (@hannesm)
 - Solo5 CI updates (@mato)
 - Discuss the best way to set up Mirage/Solo5 OPAM constraints so that I can start merging breaking PRs (@mato)
