@@ -10,6 +10,9 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 14 February 2018
 
+- update on keepalives in tcp (@djs55)
+- update on solo5 developments (@mato)
+
 #### 31 January 2018
 
 - lars_kurth would like to know our official list of repos for MirageOS (is TROVE for https://xen.biterg.io/goto/fbac70861be5f69f07d68753a5ddb120) still up-to-date?
