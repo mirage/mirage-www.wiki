@@ -10,7 +10,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 28 February 2018
 
-- your item here!
+- incoming splat of ci PRs courtesy of https://github.com/yomimono/autoci (@yomimono)
+- the next bug cleaning day is friday, 2 March (@yomimono)
 
 #### 14 February 2018
 
