@@ -10,8 +10,8 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 28 February 2018
 
-- incoming splat of ci PRs courtesy of https://github.com/yomimono/autoci (@yomimono)
 - the next bug cleaning day is friday, 2 March (@yomimono)
+- incoming splat of ci PRs courtesy of https://github.com/yomimono/autoci (@yomimono)
 - Solo5 upadtes, plus what to call the refactoring/feature branch on mirage/mirage (@mato)
 
 #### 14 February 2018
