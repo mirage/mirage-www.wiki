@@ -11,7 +11,9 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 14 March 2018
 
 - grant table initialization (@reynir)
-- retiring xen configuration generation https://github.com/mirage/mirage/issues/893 (@yomimono, who may not be present but still wants your comments)
+- requests for comments on github issues (@yomimono, who may not be present):
+  - retiring xen configuration generation https://github.com/mirage/mirage/issues/893
+  - discussion of the future of block device configuration https://github.com/mirage/mirage/issues/890 
 
 #### 28 February 2018
 
