@@ -8,7 +8,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
-#### 14 March 2018
+#### 21 March 2018
 
 - grant table initialization (@reynir)
 - requests for comments on github issues (@yomimono, who may not be present):
