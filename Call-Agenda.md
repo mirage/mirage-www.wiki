@@ -14,6 +14,11 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - requests for comments on github issues (@yomimono, who may not be present):
   - retiring xen configuration generation https://github.com/mirage/mirage/issues/893
   - discussion of the future of block device configuration https://github.com/mirage/mirage/issues/890 
+- hack retreat aftermath
+  - we used charrua-dhcp and udns-recursive-resolver for 10 days (they consumed 4 & 6MB memory at the end), looks rather stable
+  - new repositories (mirage-propaganda/mirage-handbook/mirage-unix/mirage-xen)
+  - next marrakesh retreats scheduled
+  - anyone interested in working on GRE
 
 #### 28 February 2018
 
