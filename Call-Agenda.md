@@ -13,12 +13,14 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - grant table initialization (@reynir)
 - requests for comments on github issues (@yomimono, who may not be present):
   - retiring xen configuration generation https://github.com/mirage/mirage/issues/893
-  - discussion of the future of block device configuration https://github.com/mirage/mirage/issues/890 
-- hack retreat aftermath
+  - discussion of the future of block device configuration https://github.com/mirage/mirage/issues/890
+- https://github.com/mirage/mirage-xen/pull/4  (exposing `virt_to_mfn`) (@hannesm)
+- hack retreat aftermath (@hannesm)
   - we used charrua-dhcp and udns-recursive-resolver for 10 days (they consumed 4 & 6MB memory at the end), looks rather stable
   - new repositories (mirage-propaganda/mirage-handbook/mirage-unix/mirage-xen)
   - next marrakesh retreats scheduled
-  - anyone interested in working on GRE
+  - anyone interested in working on GRE?
+  - others also want to know which opam packages are inside a unikernel? see and discuss https://github.com/mirage/mirage/issues/896
 
 #### 28 February 2018
 
