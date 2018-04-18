@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 18 April 2018
 
 - mirage-fs API discussion (@hannesm see https://github.com/mirage/mirage-fs/issues/20)
+- Solo5 development mailing list pre-announcement (@mato)
 
 #### 4 April 2018
 
