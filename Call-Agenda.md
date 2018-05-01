@@ -11,6 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 2 May 2018
 
 - bug cleaning day on Friday 4 May (@yomimono)
+- interest in a mirage-handbook work sprint? (@yomimono)
 
 #### 18 April 2018
 
