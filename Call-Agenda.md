@@ -12,6 +12,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 - bug cleaning day on Friday 4 May (@yomimono)
 - interest in a mirage-handbook work sprint? (@yomimono)
+- `ppx_sexp_conv` v0.11.0 considered harmful (see https://github.com/ocaml/opam-repository/issues/11852 https://github.com/mirleft/ocaml-nocrypto/issues/143) history repeating (you can read the whole thread from March 2017 at https://www.mail-archive.com/mirageos-devel@lists.xenproject.org/msg02638.html (yes, I'm tired of that.  @hannesm) -- what are good ways forward?
 
 #### 18 April 2018
 
