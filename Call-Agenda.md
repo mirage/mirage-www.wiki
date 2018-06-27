@@ -8,11 +8,14 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 11 July 2018
+
+- your item here! (@yourcoolnick)
+
 #### 27 June 2018
 
 - Mirage 3.1.0 released! :)
 - October retreat (3-10th) http://retreat.mirage.io (@hannesm)
-- your item here! (@yourcoolnick)
 
 #### 2 May 2018
 
