@@ -10,6 +10,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 11 July 2018
 
+- Idea: Generating .merlin file from `config.ml` (@reynir)
 - your item here! (@yourcoolnick)
 
 #### 27 June 2018
