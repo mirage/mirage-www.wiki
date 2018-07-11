@@ -8,6 +8,11 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 25 July 2018
+
+- (carried over from July 11th) Idea: Generating .merlin file from `config.ml` (@reynir)
+- your item here!
+
 #### 11 July 2018
 
 - Idea: Generating .merlin file from `config.ml` (@reynir)
