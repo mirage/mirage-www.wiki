@@ -11,7 +11,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 #### 11 July 2018
 
 - Idea: Generating .merlin file from `config.ml` (@reynir)
-- your item here! (@yourcoolnick)
+- OCaml 4.07 is out! :tada: (@yomimono)
 
 #### 27 June 2018
 
