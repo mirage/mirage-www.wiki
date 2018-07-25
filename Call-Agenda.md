@@ -10,6 +10,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 25 July 2018
 
+- visit from a mirage/qubes IRC client! (@reynir)
 - (carried over from July 11th) Idea: Generating .merlin file from `config.ml` (@reynir)
 - your item here!
 
