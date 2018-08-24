@@ -8,7 +8,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
-#### 22 August 2018
+#### 5 September 2018
 
 - your item here! (please @yournick)
 
