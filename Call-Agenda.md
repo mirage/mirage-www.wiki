@@ -8,6 +8,10 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
+#### 19 September 2018
+
+- your item here! (please @yournick)
+
 #### 5 September 2018
 
 - MirageOS retreat early October (see http://retreat.mirage.io, signup still open) (by @hannesm)
