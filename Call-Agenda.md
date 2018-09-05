@@ -14,7 +14,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 - `open Result` considered harmful (deprecate OCaml < 4.03.0 in favour of 4.08.0) (by @hannesm, see https://www.mail-archive.com/mirageos-devel@lists.xenproject.org/msg02967.html)
 - type changes in mirage-{protocols,stack}{,-lwt} (by @hannesm, see https://www.mail-archive.com/mirageos-devel@lists.xenproject.org/msg02965.html)
 - solo5 renaming on the horizon (see https://www.mail-archive.com/mirageos-devel@lists.xenproject.org/msg02961.html)
-- in-progress irmin tutorials (please @samoht)
+- in-progress irmin tutorials: https://zshipko.github.io/irmin-tutorial/ (@samoht)
 - your item here! (please @yournick)
 
 #### 8 August 2018
