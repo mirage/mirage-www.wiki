@@ -10,6 +10,7 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 #### 28 November 2018
 
+- solo5 security hardening in progress (@mato)
 - report from our Marrakesh retreat (@hannesm, others)
 - git 2.0 released
 - MirageOS 3.3.0 released
