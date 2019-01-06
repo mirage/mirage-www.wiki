@@ -8,9 +8,10 @@ Calls are open to all and announced on the [mailing list](http://lists.xenprojec
 
 ------
 
-#### 12 December 2018
+#### 9 January 2019
 
-- MirageOS 4.0!
+- MirageOS 4.0!?!
+- Spring retreat (http://retreat.mirage.io - @hannesm)
 - your item here! (please @yournick)
 
 #### 28 November 2018
